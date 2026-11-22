@@ -187,6 +187,105 @@
     "created_at": "2026-11-21T02:11:05.866641+00:00"
   },
   {
+    "pmid": "43064933",
+    "doi": "10.1186/s12879-026-14285-4",
+    "category": "カテーテル新技術",
+    "title_en": "Healthcare-associated infections in five annual point prevalence surveys at a Chinese tertiary hospital: annual patterns, associated factors, and cumulative healthcare resource use.",
+    "title_ja": "",
+    "authors": "Yao Jin, Wang Pingping, Wang Xinxin, Wang Dandan, Huang Xiaorong",
+    "journal": "BMC infectious diseases",
+    "publication_date": "2026-08-27",
+    "entry_date": "2026-11-20",
+    "study_design": "横断研究",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "BACKGROUND: Repeated point prevalence surveys (PPSs) can characterize healthcare-associated infections (HAIs) and inform infection prevention priorities. This study examined annual HAI patterns, associated factors, antimicrobial use, and cumulative healthcare resource use at the survey date in a Chinese tertiary hospital.\nMETHODS: Five annual PPSs were conducted from 2020 to 2024 using a repeated cross-sectional design. Patient-level trends were assessed using an exact Cochran-Armitage test and episode-level trends using Poisson regression. Factors associated with prevalent HAI were examined using multivariable logistic regression. Cumulative hospital stay and consumer price index-adjusted hospitalization costs were analyzed using generalized linear models with a gamma distribution and log link.\nRESULTS: Among 4,245 surveyed inpatients, 72 patients had 81 HAI episodes, corresponding to patient-level and episode-level prevalence estimates of 1.70% and 1.91%, respectively. Patient-level prevalence decreased from 2.99% in 2020 to 0.93% in 2024 (exact P = 0.001), and episode-level prevalence also declined (rate ratio per one-year increase, 0.735; 95% CI, 0.624-0.867; P < 0.001). Lower respiratory tract and urinary tract infections each accounted for 34.57% of episodes. Antimicrobial use decreased from 38.86% to 30.02% (P for trend = 0.006). Indwelling urinary catheterization (OR, 12.827; 95% CI, 6.545-25.137) and central venous access device placement (CVAD) (OR, 2.223; 95% CI, 1.154-4.284) were associated with prevalent HAI, whereas surgery showed an inverse adjusted association (OR, 0.462; 95% CI, 0.241-0.883). HAI status was associated with adjusted mean ratios of 1.970 (95% CI, 1.616-2.402) for cumulative hospital stay and 2.013 (95% CI, 1.673-2.423) for hospitalization costs at the PPS date (both P < 0.001).\nCONCLUSIONS: Patient-level and episode-level HAI prevalence and antimicrobial use showed overall downward trends across the five annual PPSs. Indwelling urinary catheterization and CVAD placement were associated with prevalent HAI. These findings support continued surveillance of priority infection sites and strengthened management of invasive devices.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "対象数",
+        "value": "72 patients",
+        "source": "RESULTS: Among 4,245 surveyed inpatients, 72 patients had 81 HAI episodes, corresponding to patient-level and episode-level prevalence estimates of 1.70% and 1.91%, respectively."
+      },
+      {
+        "item": "割合",
+        "value": "1.70%",
+        "source": "RESULTS: Among 4,245 surveyed inpatients, 72 patients had 81 HAI episodes, corresponding to patient-level and episode-level prevalence estimates of 1.70% and 1.91%, respectively."
+      },
+      {
+        "item": "割合",
+        "value": "1.91%",
+        "source": "RESULTS: Among 4,245 surveyed inpatients, 72 patients had 81 HAI episodes, corresponding to patient-level and episode-level prevalence estimates of 1.70% and 1.91%, respectively."
+      },
+      {
+        "item": "割合",
+        "value": "2.99%",
+        "source": "Patient-level prevalence decreased from 2.99% in 2020 to 0.93% in 2024 (exact P = 0.001), and episode-level prevalence also declined (rate ratio per one-year increase, 0.735; 95% CI, 0.624-0.867; P < 0.001)."
+      },
+      {
+        "item": "割合",
+        "value": "0.93%",
+        "source": "Patient-level prevalence decreased from 2.99% in 2020 to 0.93% in 2024 (exact P = 0.001), and episode-level prevalence also declined (rate ratio per one-year increase, 0.735; 95% CI, 0.624-0.867; P < 0.001)."
+      },
+      {
+        "item": "割合",
+        "value": "95%",
+        "source": "Patient-level prevalence decreased from 2.99% in 2020 to 0.93% in 2024 (exact P = 0.001), and episode-level prevalence also declined (rate ratio per one-year increase, 0.735; 95% CI, 0.624-0.867; P < 0.001)."
+      },
+      {
+        "item": "割合",
+        "value": "34.57%",
+        "source": "Lower respiratory tract and urinary tract infections each accounted for 34.57% of episodes."
+      },
+      {
+        "item": "割合",
+        "value": "38.86%",
+        "source": "Antimicrobial use decreased from 38.86% to 30.02% (P for trend = 0.006)."
+      },
+      {
+        "item": "割合",
+        "value": "30.02%",
+        "source": "Antimicrobial use decreased from 38.86% to 30.02% (P for trend = 0.006)."
+      },
+      {
+        "item": "P値",
+        "value": "P = 0.001",
+        "source": "Patient-level prevalence decreased from 2.99% in 2020 to 0.93% in 2024 (exact P = 0.001), and episode-level prevalence also declined (rate ratio per one-year increase, 0.735; 95% CI, 0.624-0.867; P < 0.001)."
+      },
+      {
+        "item": "P値",
+        "value": "P < 0.001",
+        "source": "Patient-level prevalence decreased from 2.99% in 2020 to 0.93% in 2024 (exact P = 0.001), and episode-level prevalence also declined (rate ratio per one-year increase, 0.735; 95% CI, 0.624-0.867; P < 0.001)."
+      },
+      {
+        "item": "95%信頼区間",
+        "value": "95% CI, 0",
+        "source": "Patient-level prevalence decreased from 2.99% in 2020 to 0.93% in 2024 (exact P = 0.001), and episode-level prevalence also declined (rate ratio per one-year increase, 0.735; 95% CI, 0.624-0.867; P < 0.001)."
+      },
+      {
+        "item": "95%信頼区間",
+        "value": "95% CI, 6",
+        "source": "Indwelling urinary catheterization (OR, 12.827; 95% CI, 6.545-25.137) and central venous access device placement (CVAD) (OR, 2.223; 95% CI, 1.154-4.284) were associated with prevalent HAI, whereas surgery showed an inverse adjusted association (OR, 0.462; 95% CI, 0.241-0.883)."
+      },
+      {
+        "item": "95%信頼区間",
+        "value": "95% CI, 1",
+        "source": "Indwelling urinary catheterization (OR, 12.827; 95% CI, 6.545-25.137) and central venous access device placement (CVAD) (OR, 2.223; 95% CI, 1.154-4.284) were associated with prevalent HAI, whereas surgery showed an inverse adjusted association (OR, 0.462; 95% CI, 0.241-0.883)."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43064933/",
+    "doi_url": "https://doi.org/10.1186/s12879-026-14285-4",
+    "created_at": "2026-11-22T01:14:55.842935+00:00"
+  },
+  {
     "pmid": "43055719",
     "doi": "10.1177/03915603261498967",
     "category": "尿道カテーテル閉塞",
