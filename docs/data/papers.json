@@ -1,5 +1,103 @@
 [
   {
+    "pmid": "43072423",
+    "doi": "10.1016/j.jped.2026.101650",
+    "category": "カテーテル新技術",
+    "title_en": "Bacterial neonatal conjunctivitis in a neonatal intensive care unit: incidence, aetiology, predictors, and antimicrobial resistance.",
+    "title_ja": "",
+    "authors": "Ferreira Isadora Caixeta da Silveira, Menezes Ralciane de Paula, Lopes Mallu Santos Mendonça, de Araújo Lúcio Borges, Ferreira Daniela Marques de Lima Mota, Röder Denise Von Dolinger de Brito, Pena Geórgia das Graças",
+    "journal": "Jornal de pediatria",
+    "publication_date": "2026-11-23",
+    "entry_date": "2026-11-23",
+    "study_design": "後ろ向き研究",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "OBJECTIVE: To determine the incidence, aetiology, risk factors, and antimicrobial susceptibility profiles of pathogens associated with NC in a Brazilian NICU.\nMETHODS: This retrospective cohort study included neonates admitted to a NICU between January 2015 and June 2022. The research team conducted daily surveillance through systematic medical record reviews using standardized data collection forms and case definitions based on National Healthcare Safety Network criteria.\nRESULTS: Among 1,013 neonates, 12.3% developed bacterial conjunctivitis, with onset occurring at a median of 14 days of life (IQR: 9-19). Multivariable analysis identified prior peripherally inserted central catheter use and prolonged NICU stay as significant predictors of NC. Of the 140 bacterial isolates, 62.1% were Gram-positive bacteria (GPB), predominantly Staphylococcus epidermidis (43.7%), whereas 37.9% were Gram-negative bacteria (GNB), mainly Serratia marcescens (24.5%). Oxacillin resistance was detected in 64.6% of GPB, while multidrug resistance was identified in 5.7% of GNB. Ciprofloxacin eye drops showed high in vitro activity against the tested pathogens and were the most frequently used treatment. Neonates with conjunctivitis had a longer median hospital stay than those without conjunctivitis (30 vs. 9 days).\nCONCLUSIONS: Bacterial conjunctivitis was common among neonates admitted to the NICU and was predominantly associated with GPB, including oxacillin-resistant isolates. Ciprofloxacin showed high in vitro activity against the tested pathogens. Strengthening infection prevention and control measures and surveillance may help reduce the burden of neonatal conjunctivitis.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "割合",
+        "value": "12.3%",
+        "source": "RESULTS: Among 1,013 neonates, 12.3% developed bacterial conjunctivitis, with onset occurring at a median of 14 days of life (IQR: 9-19)."
+      },
+      {
+        "item": "割合",
+        "value": "62.1%",
+        "source": "Of the 140 bacterial isolates, 62.1% were Gram-positive bacteria (GPB), predominantly Staphylococcus epidermidis (43.7%), whereas 37.9% were Gram-negative bacteria (GNB), mainly Serratia marcescens (24.5%)."
+      },
+      {
+        "item": "割合",
+        "value": "43.7%",
+        "source": "Of the 140 bacterial isolates, 62.1% were Gram-positive bacteria (GPB), predominantly Staphylococcus epidermidis (43.7%), whereas 37.9% were Gram-negative bacteria (GNB), mainly Serratia marcescens (24.5%)."
+      },
+      {
+        "item": "割合",
+        "value": "37.9%",
+        "source": "Of the 140 bacterial isolates, 62.1% were Gram-positive bacteria (GPB), predominantly Staphylococcus epidermidis (43.7%), whereas 37.9% were Gram-negative bacteria (GNB), mainly Serratia marcescens (24.5%)."
+      },
+      {
+        "item": "割合",
+        "value": "24.5%",
+        "source": "Of the 140 bacterial isolates, 62.1% were Gram-positive bacteria (GPB), predominantly Staphylococcus epidermidis (43.7%), whereas 37.9% were Gram-negative bacteria (GNB), mainly Serratia marcescens (24.5%)."
+      },
+      {
+        "item": "割合",
+        "value": "64.6%",
+        "source": "Oxacillin resistance was detected in 64.6% of GPB, while multidrug resistance was identified in 5.7% of GNB."
+      },
+      {
+        "item": "割合",
+        "value": "5.7%",
+        "source": "Oxacillin resistance was detected in 64.6% of GPB, while multidrug resistance was identified in 5.7% of GNB."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43072423/",
+    "doi_url": "https://doi.org/10.1016/j.jped.2026.101650",
+    "created_at": "2026-11-24T05:17:47.478165+00:00"
+  },
+  {
+    "pmid": "43069820",
+    "doi": "10.30476/ijms.2026.109346.4460",
+    "category": "カテーテル新技術",
+    "title_en": "Ultrasound-Guided Catheter Drainage of a Large Multiloculated Pediatric Splenic Abscess Caused by Streptococcus anginosus: A Case Report.",
+    "title_ja": "",
+    "authors": "Mokhtarezadeh Mohammadmoein, Karimi Mehran, Ahrar Mohammad Hossein",
+    "journal": "Iranian journal of medical sciences",
+    "publication_date": "2026-11-01",
+    "entry_date": "2026-11-23",
+    "study_design": "動物実験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "While splenic abscesses are rare, they are potentially life-threatening conditions in children, with an estimated incidence of 0.05 to 0.7%. Streptococcus anginosus, a member of the S. anginosus group, is an infrequent yet important etiology in this context due to its pronounced propensity for abscess formation. We reported the successful spleen-preserving management of a large, multiloculated pediatric splenic abscess caused by S. anginosus using ultrasound-guided catheter drainage and targeted antibiotic therapy. A 10-year-5-month-old Iranian boy presented with a 2-week history of persistent fever and left upper quadrant (LUQ) pain. Laboratory studies revealed leukocytosis (12,900/μL), thrombocytosis (699×103/μL), microcytic anemia, and a markedly elevated erythrocyte sedimentation rate (ESR, 125 mm/h). Coronavirus disease 2019 (COVID-19) polymerase chain reaction (PCR) testing was positive despite the absence of respiratory symptoms. Abdominal ultrasound and contrast-enhanced computed tomography (CECT) demonstrated splenomegaly with a large, multiloculated abscess (maximum diameter: 13.5 cm; estimated volume ≈526 mL). Ultrasound-guided pigtail catheter drainage yielded purulent fluid. Gram staining revealed Gram-positive cocci, and culture grew S. anginosus susceptible to penicillin, ampicillin, ceftriaxone, and vancomycin. The patient became afebrile by hospital day 3, and interval ultrasound on day 5 showed marked abscess reduction, allowing for catheter removal. He was discharged after 7 days and completed a 6-week antimicrobial course (2 weeks intravenous, 4 weeks oral). At the 4-week follow-up, he was asymptomatic, with normalization of inflammatory markers (ESR: 2 mm/h, white blood cell [WBC] count: 7,900/μL) and complete radiological resolution on ultrasound, confirming effective spleen preservation without complications. This case illustrated the effectiveness of ultrasound-guided drainage and targeted antibiotics for large pediatric splenic abscesses due to S. anginosus. It highlighted the importance of early recognition, appropriate imaging, microbiological confirmation, and a multidisciplinary approach to optimize clinical outcomes while preserving splenic function.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "割合",
+        "value": "0.7%",
+        "source": "While splenic abscesses are rare, they are potentially life-threatening conditions in children, with an estimated incidence of 0.05 to 0.7%."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43069820/",
+    "doi_url": "https://doi.org/10.30476/ijms.2026.109346.4460",
+    "created_at": "2026-11-24T05:17:51.301805+00:00"
+  },
+  {
     "pmid": "43068329",
     "doi": "10.7759/cureus.118375",
     "category": "カテーテル新技術",
@@ -109,6 +207,60 @@
     "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43068329/",
     "doi_url": "https://doi.org/10.7759/cureus.118375",
     "created_at": "2026-11-23T01:39:23.075509+00:00"
+  },
+  {
+    "pmid": "43068848",
+    "doi": "10.5620/eaht.2026022",
+    "category": "カテーテル新技術",
+    "title_en": "Absorption, Distribution, Metabolism, Excretion, and Toxicity (ADMET) Prediction, Molecular Docking, and In Vitro Evaluation of Curcumin Against Escherichia coli Biofilm on Catheter Surfaces.",
+    "title_ja": "",
+    "authors": "Hamzah Hasyrul, Fitrah Muhammad Aidil, Pratiwi Sylvia Utami Tunjung, Rhatomy Sholahuddin, Jabbar Asriullah, Maulana Riza, Pratama Virgiawan Yoga",
+    "journal": "Environmental analysis, health and toxicology",
+    "publication_date": "2026-09-01",
+    "entry_date": "2026-11-22",
+    "study_design": "in vitro研究",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "Catheter-associated urinary tract infections (CAUTIs) are often related to bacterial adhesion and biofilm formation on catheter surfaces, which may reduce the effectiveness of antimicrobial treatment. Curcumin has been reported to possess antimicrobial and antibiofilm properties; however, its activity against Escherichia coli biofilm biomass on catheter surfaces requires further evaluation. This study aimed to investigate the preliminary antibacterial and antibiofilm activity of curcumin against Escherichia coli ATCC 25922 using in vitro catheter-surface biofilm assays and in silico analysis. Absorption, distribution, metabolism, excretion, and toxicity (ADMET) prediction was performed using pkCSM, while molecular docking was conducted to evaluate possible ligand-target interactions. The in vitro assays evaluated OD595-based bacterial/adherent biomass reduction, mid-phase biofilm inhibition, maturation-phase biofilm inhibition, and preformed biofilm biomass reduction. Curcumin showed favorable predicted intestinal absorption and was not predicted to cause AMES toxicity, hepatotoxicity, or skin sensitization. Molecular docking suggested a possible interaction between curcumin and glutamine phosphoribosylpyrophosphate amidotransferase (1ECJ). Curcumin reduced OD595-based bacterial/adherent biomass by 73.15 ± 1.28% at 1% w/v and reduced mid-phase, maturation-phase, and preformed biofilm biomass by 68.32 ± 0.48%, 64.89 ± 1.95%, and 57.04 ± 1.75%, respectively. These findings suggest that curcumin may reduce E. coli biofilm biomass on catheter surfaces under the tested conditions. Further studies using well-characterized uropathogenic E. coli strains, clinical catheter-associated isolates, corrected raw OD values, viability-based assays, and physiologically relevant catheter models are required to validate its antibiofilm potential.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "割合",
+        "value": "1.28%",
+        "source": "Curcumin reduced OD595-based bacterial/adherent biomass by 73.15 ± 1.28% at 1% w/v and reduced mid-phase, maturation-phase, and preformed biofilm biomass by 68.32 ± 0.48%, 64.89 ± 1.95%, and 57.04 ± 1.75%, respectively."
+      },
+      {
+        "item": "割合",
+        "value": "1%",
+        "source": "Curcumin reduced OD595-based bacterial/adherent biomass by 73.15 ± 1.28% at 1% w/v and reduced mid-phase, maturation-phase, and preformed biofilm biomass by 68.32 ± 0.48%, 64.89 ± 1.95%, and 57.04 ± 1.75%, respectively."
+      },
+      {
+        "item": "割合",
+        "value": "0.48%",
+        "source": "Curcumin reduced OD595-based bacterial/adherent biomass by 73.15 ± 1.28% at 1% w/v and reduced mid-phase, maturation-phase, and preformed biofilm biomass by 68.32 ± 0.48%, 64.89 ± 1.95%, and 57.04 ± 1.75%, respectively."
+      },
+      {
+        "item": "割合",
+        "value": "1.95%",
+        "source": "Curcumin reduced OD595-based bacterial/adherent biomass by 73.15 ± 1.28% at 1% w/v and reduced mid-phase, maturation-phase, and preformed biofilm biomass by 68.32 ± 0.48%, 64.89 ± 1.95%, and 57.04 ± 1.75%, respectively."
+      },
+      {
+        "item": "割合",
+        "value": "1.75%",
+        "source": "Curcumin reduced OD595-based bacterial/adherent biomass by 73.15 ± 1.28% at 1% w/v and reduced mid-phase, maturation-phase, and preformed biofilm biomass by 68.32 ± 0.48%, 64.89 ± 1.95%, and 57.04 ± 1.75%, respectively."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43068848/",
+    "doi_url": "https://doi.org/10.5620/eaht.2026022",
+    "created_at": "2026-11-24T05:17:55.053695+00:00"
   },
   {
     "pmid": "43061015",
