@@ -1,5 +1,355 @@
 [
   {
+    "pmid": "43095705",
+    "doi": "10.7759/cureus.120243",
+    "category": "尿道カテーテル閉塞",
+    "title_en": "Improving Quality of Life: A Case Series and Literature Review of the Long-Term Impact of Bladder Botox Injections in Patients With Suprapubic Catheters.",
+    "title_ja": "",
+    "authors": "Yusuf Abdi Karim M, Moubasher Amr, Wise Katherine, Hassan Mahabub, Nwachukwu Chibuike, Seth Jai, Sharma Davendra",
+    "journal": "Cureus",
+    "publication_date": "2026-11-01",
+    "entry_date": "2026-11-26",
+    "study_design": "コホート研究",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "尿道カテーテル閉塞に関連し、特に「catheter blockage」の観点から確認価値があります。",
+    "relevance_score": 4,
+    "keywords": [
+      "catheter blockage"
+    ],
+    "abstract_en": "Background and aim Suprapubic catheterization (SPC) is an alternative to urethral catheterization for patients requiring long-term urinary drainage when urethral catheterization is unsuitable or undesirable. The aim of this study was to investigate the long-term effects of bladder Botox injections in patients with suprapubic catheters, focusing on symptom relief and the overall impact on quality of life. Methods A cohort of 15 patients with long-term suprapubic catheters received bladder Botox injections following a standardized protocol. The International Consultation on Incontinence Questionnaire-Long-Term Indwelling Catheter Users (ICIQ-LTC) was used to assess changes in several parameters, including leakage, blockage, UTIs, pad usage, pain, and spasms. Results The study found that bladder Botox injections led to meaningful, long-term improvements in patients' experiences and overall quality of life. Although the reduction in urinary leakage was not statistically significant, patients felt significantly less bothered by it. Significant decreases were also seen in catheter blockages, UTIs, pain, bladder spasms, and the extent to which these issues troubled patients. Most notably, patients reported a marked, statistically significant improvement in how their catheter affected their daily lives, suggesting greater social engagement and emotional well-being. Conclusions This study highlights the long-lasting effectiveness of bladder Botox injections in managing complications related to suprapubic catheters, such as leakage, bladder spasms, pain, and discomfort. Further research is recommended to refine these findings and explore broader clinical applications.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "対象数",
+        "value": "15 patients",
+        "source": "Methods A cohort of 15 patients with long-term suprapubic catheters received bladder Botox injections following a standardized protocol."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43095705/",
+    "doi_url": "https://doi.org/10.7759/cureus.120243",
+    "created_at": "2026-11-27T03:37:01.135882+00:00"
+  },
+  {
+    "pmid": "43093430",
+    "doi": "10.3390/ph19111847",
+    "category": "尿道カテーテル閉塞",
+    "title_en": "A Bioactive Lycopene-Coated Catheter Novel Strategy Against Multidrug-Resistant Proteus mirabilis Catheter-Associated Urinary Tract Infections: Biofilm Disruption and rsbA-Mediated Mechanisms.",
+    "title_ja": "",
+    "authors": "Soltane Raya, Nosair Ahmed M, Almulla Nuha, Zahran Eman Maher, Al-Monofy Khaled B",
+    "journal": "Pharmaceuticals (Basel, Switzerland)",
+    "publication_date": "2026-11-19",
+    "entry_date": "2026-11-26",
+    "study_design": "in vitro研究",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "尿道カテーテル閉塞に関連し、特に「crystalline biofilm、proteus mirabilis、urease」の観点から確認価値があります。",
+    "relevance_score": 5,
+    "keywords": [
+      "crystalline biofilm",
+      "proteus mirabilis",
+      "urease"
+    ],
+    "abstract_en": "Background: Catheter-associated urinary tract infections (CAUTIs) caused by multidrug-resistant (MDR) Proteus mirabilis pose a formidable clinical challenge due to the pathogen's exceptional capacity to form crystalline biofilms and exhibit hyper-swarming motility on indwelling medical devices, especially urinary catheters. Natural bioactive compounds, notably the carotenoid lycopene, have emerged as promising therapeutic candidates owing to their versatile anti-virulence properties. Consequently, this study aimed to develop and evaluate a bioactive lycopene-coated catheter strategy as a novel pharmaceutical intervention to combat strong biofilm-forming (SBF) MDR P. mirabilis-driven CAUTIs. Methods: The antibacterial activity of lycopene was determined using well diffusion and broth microdilution assays. In vitro antibiofilm efficacy was assessed via microtiter plate and medical-grade silicone catheter models. In situ structural changes within the biofilms were analyzed using light microscopy and confocal laser scanning microscopy (CLSM). Anti-swarming activity was evaluated using a motility plate assay. Liquid Christensen's medium was conducted to evaluate the effect on urease activity. Furthermore, the transcriptional impact of lycopene on the rsbA gene-a master regulator of swarming and biofilm formation-was investigated using quantitative real-time PCR (qRT-PCR). Results: Antibacterial assays demonstrated that lycopene exhibited potent activity against SBF MDR P. mirabilis isolates (n = 8), with inhibition zone diameters ranging from 19 mm to 34 mm and minimum inhibitory concentrations (MICs) between 40 and 160 µg/mL. At sub-MICs levels, lycopene significantly suppressed urease activity by 51.8% to 91.5%, swarming motility by 31% to 89%, and biofilm formation by 60.5% to 94%. Microscopic evaluations corroborated these findings, revealing immature biofilm architectures. In the silicone catheter model, lycopene-coated catheter segments markedly attenuated bacterial colonization, achieving biofilm inhibition rates of 69% to 96%. CLSM analysis further confirmed a substantial reduction in biofilm thickness on the coated catheters (14 µm) compared to uncoated controls (50 µm). Mechanistically, qRT-PCR revealed that lycopene robustly downregulated the expression of the rsbA gene (relative expression: 0.1-fold to 0.57-fold). Conclusions: As a foundational proof-of-concept, this study is the first to report the therapeutic potential of a bioactive lycopene-coated catheter strategy in preventing MDR P. mirabilis-mediated CAUTIs. The likely protective efficacy is driven by a synergistic combination of antibacterial, urease inhibitory, antibiofilm, and anti-swarming activities, highlighting its capacity as a possible protective agent against CAUTIs.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "対象数",
+        "value": "n = 8",
+        "source": "mirabilis isolates (n = 8), with inhibition zone diameters ranging from 19 mm to 34 mm and minimum inhibitory concentrations (MICs) between 40 and 160 µg/mL."
+      },
+      {
+        "item": "割合",
+        "value": "51.8%",
+        "source": "At sub-MICs levels, lycopene significantly suppressed urease activity by 51.8% to 91.5%, swarming motility by 31% to 89%, and biofilm formation by 60.5% to 94%."
+      },
+      {
+        "item": "割合",
+        "value": "91.5%",
+        "source": "At sub-MICs levels, lycopene significantly suppressed urease activity by 51.8% to 91.5%, swarming motility by 31% to 89%, and biofilm formation by 60.5% to 94%."
+      },
+      {
+        "item": "割合",
+        "value": "31%",
+        "source": "At sub-MICs levels, lycopene significantly suppressed urease activity by 51.8% to 91.5%, swarming motility by 31% to 89%, and biofilm formation by 60.5% to 94%."
+      },
+      {
+        "item": "割合",
+        "value": "89%",
+        "source": "At sub-MICs levels, lycopene significantly suppressed urease activity by 51.8% to 91.5%, swarming motility by 31% to 89%, and biofilm formation by 60.5% to 94%."
+      },
+      {
+        "item": "割合",
+        "value": "60.5%",
+        "source": "At sub-MICs levels, lycopene significantly suppressed urease activity by 51.8% to 91.5%, swarming motility by 31% to 89%, and biofilm formation by 60.5% to 94%."
+      },
+      {
+        "item": "割合",
+        "value": "94%",
+        "source": "At sub-MICs levels, lycopene significantly suppressed urease activity by 51.8% to 91.5%, swarming motility by 31% to 89%, and biofilm formation by 60.5% to 94%."
+      },
+      {
+        "item": "割合",
+        "value": "69%",
+        "source": "In the silicone catheter model, lycopene-coated catheter segments markedly attenuated bacterial colonization, achieving biofilm inhibition rates of 69% to 96%."
+      },
+      {
+        "item": "割合",
+        "value": "96%",
+        "source": "In the silicone catheter model, lycopene-coated catheter segments markedly attenuated bacterial colonization, achieving biofilm inhibition rates of 69% to 96%."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43093430/",
+    "doi_url": "https://doi.org/10.3390/ph19111847",
+    "created_at": "2026-11-27T03:37:04.189177+00:00"
+  },
+  {
+    "pmid": "43089955",
+    "doi": "10.3390/biom16111566",
+    "category": "PICRUSt2・機能予測",
+    "title_en": "Dynamic Changes in the Urinary Proteome of Normal Pregnant Mice Carrying Phenylketonuria-Affected Fetuses.",
+    "title_ja": "",
+    "authors": "Guo Lili, Gao Youhe",
+    "journal": "Biomolecules",
+    "publication_date": "2026-10-27",
+    "entry_date": "2026-11-26",
+    "study_design": "動物実験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "PICRUSt2・機能予測に関連し、特に「kegg」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [
+      "kegg"
+    ],
+    "abstract_en": "Phenylketonuria (PKU) is an autosomal recessive disorder caused by pathogenic variants in the phenylalanine hydroxylase (PAH) gene. Clinically, maternal PKU syndrome-in which affected mothers exhibit hyperphenylalaninemia-leads to irreversible fetal neurological injury during gestation. However, it remains unclear whether fetuses with intrinsic PKU, carried by metabolically normal mothers, trigger measurable molecular changes in maternal urine, and non-invasive prenatal monitoring methods for this scenario are lacking. In this study, Pah+/- female mice were mated with Pah+/- male mice and wild-type male mice, respectively. Urine samples were collected longitudinally from pregnant mice at 10 time points during gestation from Day 1 to Day 19. Data-independent acquisition (DIA) quantitative proteomics combined with GO/KEGG analysis, WGCNA, and a dual-strategy LASSO-random forest approach was used to screen candidate biomarkers. The results showed that group-specific proteomic signals were detectable as early as Day 1, with a small subset of differentially expressed proteins persisting across gestation and exhibiting temporal dynamics. Permutation tests indicated that the probability of random generation of the differential protein combination was low (0.04-0.06), suggesting that it was not randomly generated. The intersection of the two machine-learning screening strategies identified five proteins: GINM1, PRG4, LY6A, NTM, and YIPF3. GLO1 was further added as a candidate biomarker based on its significant differential expression and central role in the protein co-expression network, resulting in six candidate biomarkers in total. This study found that the maternal urine proteome can non-invasively reflect the systemic maternal response induced by fetal intrinsic PKU.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43089955/",
+    "doi_url": "https://doi.org/10.3390/biom16111566",
+    "created_at": "2026-11-27T03:37:07.171453+00:00"
+  },
+  {
+    "pmid": "43091110",
+    "doi": "10.3390/jcm15229078",
+    "category": "カテーテル新技術",
+    "title_en": "From Surveillance Events to Bedside Decisions in Adult Intensive Care Device-Associated Infections.",
+    "title_ja": "",
+    "authors": "Porosnicu Tamara Mirela, Mateescu Diana-Maria, Florescu Gheorghe Eduard, Tudorache Emanuela, Bedreag Ovidiu Horea, Oancea Cristian Iulian",
+    "journal": "Journal of clinical medicine",
+    "publication_date": "2026-11-19",
+    "entry_date": "2026-11-26",
+    "study_design": "動物実験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "Background/Objectives: Adult intensive care teams use device-associated infection data to benchmark prevention, investigate suspected infection and guide antimicrobial therapy. These decisions require different evidence. This review examines where transferring evidence between them can change management inappropriately. Methods: We used a targeted narrative synthesis of surveillance reports, guidelines and clinical studies, with evidence retrieval documented through 31 October 2026. We applied the same questions to ventilator-associated pneumonia, catheter-associated urinary tract infection and central line-associated bloodstream infection: what is counted, what supports a clinical diagnosis, what changes management at reassessment and what should be audited? Results: A decision matrix and three clinical examples show how ventilator deterioration can meet surveillance criteria without establishing pneumonia, how bacteriuria can drive treatment without a credible urinary source and how a surveillance bloodstream infection can meet a reporting definition while catheter attribution remains uncertain. Across the three pathways, resistance and drug exposure inform treatment after the likelihood and source of infection have been assessed. Paired review of surveillance events, device exposure and clinical decisions helps distinguish changes in recorded incidence from changes in prevention practice or prescribing. Conclusions: This synthesis links surveillance, bedside reassessment and prevention through decisions that can be reviewed together by intensive care, infection prevention and stewardship teams. The proposed audit measures and their effects require prospective evaluation.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43091110/",
+    "doi_url": "https://doi.org/10.3390/jcm15229078",
+    "created_at": "2026-11-27T03:37:10.297168+00:00"
+  },
+  {
+    "pmid": "43092469",
+    "doi": "10.3390/microorganisms14112605",
+    "category": "カテーテル新技術",
+    "title_en": "Uropathogenic Escherichia coli Biofilm Formation and Antimicrobial Resistance in Pediatric Urinary Tract Infections: A Narrative Review.",
+    "title_ja": "",
+    "authors": "Goroftei Larisa, Profir Irina, Popescu Cristina-Mihaela, Dumitru Caterina Nela, Buca Beatrice Rozalina, Gurau Gabriela",
+    "journal": "Microorganisms",
+    "publication_date": "2026-11-10",
+    "entry_date": "2026-11-26",
+    "study_design": "in vitro研究",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「microbiome」の観点から確認価値があります。",
+    "relevance_score": 3,
+    "keywords": [
+      "microbiome"
+    ],
+    "abstract_en": "Escherichia coli (E. coli) causes most urinary tract infections in children, while antimicrobial-resistance patterns vary across settings and have worsened for several clinically important agents. Conventional urine culture identifies organisms recovered from urine, and standard susceptibility testing characterizes planktonic antimicrobial activity; neither establishes the in situ organization or reservoir of the recovered bacteria. Pediatric studies have demonstrated variable biofilm-forming capacity among urinary E. coli isolates and have identified intracellular bacteria or intracellular bacterial communities in exfoliated urothelial cells, although the full developmental cycle and the contribution of quiescent intracellular reservoirs to recurrence remain incompletely established in children. This narrative review critically evaluates pediatric evidence concerning surface-associated biofilm, intracellular localization, clonal background, antimicrobial resistance, and potential intestinal or community sources of resistant E. coli. Infant studies support the intestine as a potential reservoir for some urinary and other extraintestinal infections, while community studies document mobile resistance determinants and possible food-animal, environmental, and maternal acquisition routes; these findings do not establish a continuous within-child pathway from acquisition to urinary infection. Current clinical measures remain guideline-based diagnosis, antimicrobial stewardship, individualized treatment selection, and minimization of unnecessary catheter exposure. Candidate anti-biofilm, bacteriophage, microbiome-directed, and vaccine strategies lack controlled pediatric efficacy evidence. The review distinguishes direct pediatric clinical observations from studies of pediatric-origin isolates and from adult, animal, and in vitro evidence.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43092469/",
+    "doi_url": "https://doi.org/10.3390/microorganisms14112605",
+    "created_at": "2026-11-27T03:37:12.528415+00:00"
+  },
+  {
+    "pmid": "43090148",
+    "doi": "10.3390/antibiotics15111109",
+    "category": "カテーテル新技術",
+    "title_en": "Urinary Tract Infections After Colorectal Cancer Surgery: Incidence, Microbiology, Antimicrobial Resistance, and Risk Factors.",
+    "title_ja": "",
+    "authors": "Nikolić Vladimir, Antić Andrija, Marković-Denić Ljiljana, Kmezić Stefan, Potkonjak Dario, Knežević Đorđe, Ninić Aleksandar, Mašić Lidija, Radovanović Aleksandar, Šaponjski Dušan, Dimitrijević Ivan, Tadić Boris, Mitrović Milica, Ostojić Slavenko",
+    "journal": "Antibiotics (Basel, Switzerland)",
+    "publication_date": "2026-11-09",
+    "entry_date": "2026-11-26",
+    "study_design": "前向き研究",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "BACKGROUND/OBJECTIVES: Postoperative urinary tract infections (UTIs), particularly catheter-associated UTIs (CAUTIs), are potentially preventable complications of colorectal surgery. This study evaluated their incidence, timing, microbiology, antimicrobial resistance, and associated factors among patients undergoing colorectal cancer surgery.\nMETHODS: This prospective cohort study included 300 patients undergoing colorectal cancer surgery at a Serbian tertiary hospital. Associations with postoperative UTI, defined according to ECDC criteria, were examined using Firth penalized logistic regression and cause-specific Cox regression, with cumulative catheter exposure modeled as a time-dependent covariate.\nRESULTS: Nineteen patients (6.3%) developed postoperative UTI, including 17 CAUTIs (89.5%) and two asymptomatic bacteriuria. The incidence rates of all UTIs and CAUTIs were 12.0 (95% confidence interval [CI], 7.2-18.8) and 10.8 (95% CI, 6.3-17.2) per 1000 catheter-days, respectively. Seventeen infections occurred by postoperative day 30, and no additional events occurred after day 45. In the multivariable Firth penalized logistic regression model, cumulative catheter exposure per five catheter-days (adjusted odds ratio [aOR], 1.45; 95% CI, 1.17-1.84), operative duration per 30 min (aOR, 1.59; 95% CI, 1.13-2.21), and preoperative leukocyte count (aOR, 1.20; 95% CI, 1.02-1.42) were associated with UTI. In the primary Cox model, cumulative catheter exposure (adjusted hazard ratio [aHR], 2.66; 95% CI, 2.03-3.50) and operative duration (aHR, 1.60; 95% CI, 1.16-2.21) remained associated with postoperative UTI after adjustment for the other covariates included in the model. Gram-negative organisms predominated, with notable third-generation cephalosporin and carbapenem resistance among Klebsiella-Enterobacter isolates.\nCONCLUSIONS: Most surveillance-defined postoperative UTI events were symptomatic and catheter-associated. Greater cumulative catheter exposure and longer operative duration showed consistent associations with UTI across exploratory models. These findings support careful review of catheter necessity but require confirmation in larger cohorts.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "対象数",
+        "value": "300 patients",
+        "source": "METHODS: This prospective cohort study included 300 patients undergoing colorectal cancer surgery at a Serbian tertiary hospital."
+      },
+      {
+        "item": "割合",
+        "value": "6.3%",
+        "source": "RESULTS: Nineteen patients (6.3%) developed postoperative UTI, including 17 CAUTIs (89.5%) and two asymptomatic bacteriuria."
+      },
+      {
+        "item": "割合",
+        "value": "89.5%",
+        "source": "RESULTS: Nineteen patients (6.3%) developed postoperative UTI, including 17 CAUTIs (89.5%) and two asymptomatic bacteriuria."
+      },
+      {
+        "item": "割合",
+        "value": "95%",
+        "source": "The incidence rates of all UTIs and CAUTIs were 12.0 (95% confidence interval [CI], 7.2-18.8) and 10.8 (95% CI, 6.3-17.2) per 1000 catheter-days, respectively."
+      },
+      {
+        "item": "95%信頼区間",
+        "value": "95% CI, 6",
+        "source": "The incidence rates of all UTIs and CAUTIs were 12.0 (95% confidence interval [CI], 7.2-18.8) and 10.8 (95% CI, 6.3-17.2) per 1000 catheter-days, respectively."
+      },
+      {
+        "item": "95%信頼区間",
+        "value": "95% CI, 1",
+        "source": "In the multivariable Firth penalized logistic regression model, cumulative catheter exposure per five catheter-days (adjusted odds ratio [aOR], 1.45; 95% CI, 1.17-1.84), operative duration per 30 min (aOR, 1.59; 95% CI, 1.13-2.21), and preoperative leukocyte count (aOR, 1.20; 95% CI, 1.02-1.42) were associated with UTI."
+      },
+      {
+        "item": "95%信頼区間",
+        "value": "95% CI, 2",
+        "source": "In the primary Cox model, cumulative catheter exposure (adjusted hazard ratio [aHR], 2.66; 95% CI, 2.03-3.50) and operative duration (aHR, 1.60; 95% CI, 1.16-2.21) remained associated with postoperative UTI after adjustment for the other covariates included in the model."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43090148/",
+    "doi_url": "https://doi.org/10.3390/antibiotics15111109",
+    "created_at": "2026-11-27T03:37:15.788621+00:00"
+  },
+  {
+    "pmid": "43090089",
+    "doi": "10.3390/antibiotics15111050",
+    "category": "カテーテル新技術",
+    "title_en": "Predominance of Staphylococcus aureus in Peripheral Intravenous Catheter Colonization in Neonates: SCCmec Distribution and Antimicrobial Resistance.",
+    "title_ja": "",
+    "authors": "Rossi Manal, Benboubker Moussa, Belchkar Salim, Hmami Fouzia, Oumokhtar Bouchra",
+    "journal": "Antibiotics (Basel, Switzerland)",
+    "publication_date": "2026-10-23",
+    "entry_date": "2026-11-26",
+    "study_design": "Abstractから明確に判定できません",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "Background/Objectives: Peripheral intravenous catheters (PIVCs) are frequently used in neonatal intensive care units (NICUs) and can become major conduits of nosocomial infections, often colonized with clinically important bacteria, including methicillin-resistant Staphylococcus aureus (MRSA). Molecular data on PIVC-associated S. aureus in Moroccan NICUs remain limited. This study aimed to characterize bacterial colonization of PIVCs and investigate the phenotypic and molecular characteristics of recovered S. aureus, with particular emphasis on MRSA and staphylococcal cassette chromosome mec (SCCmec) types. Methods: 402 PIVC tips collected from 225 neonates hospitalized in the NICU of Hassan II University Hospital between June 2024 and May 2025 were analyzed using the Brun-Buisson quantitative culture method. Bacterial identification and antimicrobial susceptibility testing were performed, and S. aureus isolates were further characterized by PCR for 16S rRNA, mecA, and Panton-Valentine leukocidin (PVL) genes. SCCmec typing was performed on mecA-positive MRSA isolates. Results: Seventy-nine PIVC tips (19.7%, 95% CI: 16.1-23.8%) met the colonization criteria (≥1000 CFU/mL). A total of 152 bacterial isolates were recovered; S. aureus was the predominant species (n = 89, 58.6%), of which 15 (16.9%) were confirmed as MRSA. All MRSA isolates were mecA-positive. SCCmec typing identified two types; 12 isolates predominated and harboured SCCmec type IV (n = 12, 80.0%), while SCCmec type III was detected in three isolates (20.0%). No isolate harbored PVL genes, and no inducible clindamycin resistance was detected. MRSA isolates showed markedly higher resistance to gentamicin, fusidic acid, erythromycin, rifampicin, and clindamycin compared with MSSA isolates. Conclusions: S. aureus was the predominant bacterium recovered from PIVCs in our study. The predominance of SCCmec type IV among MRSA isolates provides original molecular epidemiological data from a Moroccan neonatal setting and highlights the need for continued surveillance of PIVC-associated MRSA and its molecular characteristics.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "対象数",
+        "value": "n = 89",
+        "source": "aureus was the predominant species (n = 89, 58.6%), of which 15 (16.9%) were confirmed as MRSA."
+      },
+      {
+        "item": "対象数",
+        "value": "12 isolates",
+        "source": "SCCmec typing identified two types; 12 isolates predominated and harboured SCCmec type IV (n = 12, 80.0%), while SCCmec type III was detected in three isolates (20.0%)."
+      },
+      {
+        "item": "対象数",
+        "value": "n = 12",
+        "source": "SCCmec typing identified two types; 12 isolates predominated and harboured SCCmec type IV (n = 12, 80.0%), while SCCmec type III was detected in three isolates (20.0%)."
+      },
+      {
+        "item": "割合",
+        "value": "19.7%",
+        "source": "Results: Seventy-nine PIVC tips (19.7%, 95% CI: 16.1-23.8%) met the colonization criteria (≥1000 CFU/mL)."
+      },
+      {
+        "item": "割合",
+        "value": "95%",
+        "source": "Results: Seventy-nine PIVC tips (19.7%, 95% CI: 16.1-23.8%) met the colonization criteria (≥1000 CFU/mL)."
+      },
+      {
+        "item": "割合",
+        "value": "23.8%",
+        "source": "Results: Seventy-nine PIVC tips (19.7%, 95% CI: 16.1-23.8%) met the colonization criteria (≥1000 CFU/mL)."
+      },
+      {
+        "item": "割合",
+        "value": "58.6%",
+        "source": "aureus was the predominant species (n = 89, 58.6%), of which 15 (16.9%) were confirmed as MRSA."
+      },
+      {
+        "item": "割合",
+        "value": "16.9%",
+        "source": "aureus was the predominant species (n = 89, 58.6%), of which 15 (16.9%) were confirmed as MRSA."
+      },
+      {
+        "item": "割合",
+        "value": "80.0%",
+        "source": "SCCmec typing identified two types; 12 isolates predominated and harboured SCCmec type IV (n = 12, 80.0%), while SCCmec type III was detected in three isolates (20.0%)."
+      },
+      {
+        "item": "割合",
+        "value": "20.0%",
+        "source": "SCCmec typing identified two types; 12 isolates predominated and harboured SCCmec type IV (n = 12, 80.0%), while SCCmec type III was detected in three isolates (20.0%)."
+      },
+      {
+        "item": "95%信頼区間",
+        "value": "95% CI: 16",
+        "source": "Results: Seventy-nine PIVC tips (19.7%, 95% CI: 16.1-23.8%) met the colonization criteria (≥1000 CFU/mL)."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43090089/",
+    "doi_url": "https://doi.org/10.3390/antibiotics15111050",
+    "created_at": "2026-11-27T03:37:19.267287+00:00"
+  },
+  {
     "pmid": "43082617",
     "doi": "10.3390/diseases14110436",
     "category": "カテーテル新技術",
