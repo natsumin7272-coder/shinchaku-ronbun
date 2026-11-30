@@ -1,5 +1,54 @@
 [
   {
+    "pmid": "43107289",
+    "doi": "10.2147/IDR.S638817",
+    "category": "カテーテル新技術",
+    "title_en": "Clinical Features and Antimicrobial Resistance Profiles of Carbapenem-Resistant versus Carbapenem-Susceptible Klebsiella pneumoniae Bloodstream Infections Among Elderly Patients in Southwest China: A Single-Center Retrospective Cohort Study.",
+    "title_ja": "",
+    "authors": "Huang Xia, Qin Hui, Liu Yifeng, Yao Jiawei, Li Meng, Wei Yuanyuan, Mo Cuiju, Li Linlin",
+    "journal": "Infection and drug resistance",
+    "publication_date": "2026-01-01",
+    "entry_date": "2026-11-29",
+    "study_design": "後ろ向き研究",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "BACKGROUND: Bloodstream infections (BSIs) caused by carbapenem-resistant Klebsiella pneumoniae (CRKP) are associated with increased morbidity and mortality, particularly in elderly patients. However, data specifically focusing on this population in Southwest China remain limited. This study aimed to characterize the clinical features and factors associated with CRKP BSIs and mortality in a cohort of elderly patients in Southwest China.\nMETHODS: We retrospectively analyzed 197 patients aged ≥60 years with K. pneumoniae BSIs admitted to a tertiary hospital in Guangxi, China, between June 2020 and December 2024. Demographic, clinical, and microbiological data were collected. Logistic regression was used to identify factors associated with CRKP BSIs and mortality.\nRESULTS: Among 197 elderly patients with K. pneumoniae BSIs, 43 (21.8%) had CRKP and 154 (78.2%) had carbapenem-susceptible K. pneumoniae (CSKP). Overall mortality was 28.4% (56/197), higher in CRKP than CSKP. CRKP isolates showed greater resistance than CSKP to most agents; non-survivor isolates also showed higher resistance. Multivariable analysis showed that male sex, hypertension, prior exposure to antifungal agents, and continuous renal replacement therapy (CRRT) were associated with CRKP BSIs. Mechanical ventilation, central venous catheterization, lower hemoglobin levels, and lower platelet counts were independently associated with mortality.\nCONCLUSION: In this single-center retrospective cohort of elderly patients with KP BSIs, we identified several readily available clinical and laboratory factors associated with CRKP isolation and 90-day mortality. Although CRKP infection was associated with broader antimicrobial resistance and higher crude mortality than CSKP infection, this association was attenuated and lost statistical significance after multivariable adjustment. This suggests that mortality in this population is driven primarily by baseline frailty, comorbid burden, cumulative healthcare exposure, and acute illness severity, rather than by the resistance phenotype alone. Pending prospective multi-center validation, these findings may assist clinicians in identifying high-risk elderly patients who warrant closer monitoring and more cautious antimicrobial prescribing.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "対象数",
+        "value": "197 patients",
+        "source": "METHODS: We retrospectively analyzed 197 patients aged ≥60 years with K."
+      },
+      {
+        "item": "割合",
+        "value": "21.8%",
+        "source": "pneumoniae BSIs, 43 (21.8%) had CRKP and 154 (78.2%) had carbapenem-susceptible K."
+      },
+      {
+        "item": "割合",
+        "value": "78.2%",
+        "source": "pneumoniae BSIs, 43 (21.8%) had CRKP and 154 (78.2%) had carbapenem-susceptible K."
+      },
+      {
+        "item": "割合",
+        "value": "28.4%",
+        "source": "Overall mortality was 28.4% (56/197), higher in CRKP than CSKP."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43107289/",
+    "doi_url": "https://doi.org/10.2147/IDR.S638817",
+    "created_at": "2026-11-30T02:41:51.323060+00:00"
+  },
+  {
     "pmid": "43095705",
     "doi": "10.7759/cureus.120243",
     "category": "尿道カテーテル閉塞",
