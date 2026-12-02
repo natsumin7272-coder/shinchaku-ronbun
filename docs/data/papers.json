@@ -1,5 +1,491 @@
 [
   {
+    "pmid": "43120836",
+    "doi": "10.1080/0886022X.2026.2759376",
+    "category": "尿路結石・細菌叢",
+    "title_en": "Gut microbiota-associated metabolic profiles in recurrent calcium oxalate nephrolithiasis: a cross-sectional classification framework.",
+    "title_ja": "",
+    "authors": "Cao Cheng, Zhu Ping, Li Jiabao, Wang Lisheng, Chen Chuang, Wu Haozheng, Ding Qi, Gu Yingjuan, Jin Xiaohua, Fan Bo",
+    "journal": "Renal failure",
+    "publication_date": "2026-12-01",
+    "entry_date": "2026-12-02",
+    "study_design": "症例対照研究",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "尿路結石・細菌叢に関連し、特に「microbiota」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [
+      "microbiota"
+    ],
+    "abstract_en": "Calcium oxalate nephrolithiasis lacks effective tools for stratification of recurrence-associated phenotypes. This study aimed to characterize gut microbiota-associated metabolic alterations in recurrent disease and develop an exploratory integrative framework for cross-sectional classification. We performed a case-control analysis based on cross-sectional data, enrolling 120 recurrent calcium oxalate stone formers and 90 healthy controls. Clinical metabolic parameters were measured, gut microbiota communities were profiled via 16S rRNA gene sequencing, and plasma short-chain fatty acid (SCFA) concentrations were quantified by gas chromatography-mass spectrometry. Least absolute shrinkage and selection operator (LASSO) regression screened independent variables, and an integrated framework was constructed with internal validation. Compared with healthy controls, recurrent calcium oxalate stone formers exhibited metabolic disturbances, including dyslipidemia, glucose intolerance, electrolyte imbalances, and reduced renal function. Gut microbiota showed significant compositional shifts, with enriched Bacteroides, Fusobacterium, and Lachnoclostridium, and depleted Prevotella, Megamonas, and Faecalibacterium. Plasma SCFA profiling revealed markedly lower levels of acetate, propionate, butyrate, isobutyrate, and valerate. All between-group comparisons were Benjamini-Hochberg false discovery rate (FDR) corrected. Integrating these three domains yielded a multivariable framework with an area under the receiver operating characteristic curve (AUC) of 0.954 (95% CI: 0.921-0.987), satis-factory calibration (Hosmer-Lemeshow χ2 = 12.371, p = 0.135), stable internal validation performance, and favorable cross-sectional classification utility. Recurrent calcium oxalate nephrolithiasis is closely associated with concurrent alterations in gut microbial and metabolic alterations. This integrated framework may serve as an exploratory tool for cross-sectional phenotype stratification and support hypothesis generation for future prospective validation and interventional studies.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "割合",
+        "value": "95%",
+        "source": "Integrating these three domains yielded a multivariable framework with an area under the receiver operating characteristic curve (AUC) of 0.954 (95% CI: 0.921-0.987), satis-factory calibration (Hosmer-Lemeshow χ2 = 12.371, p = 0.135), stable internal validation performance, and favorable cross-sectional classification utility."
+      },
+      {
+        "item": "P値",
+        "value": "p = 0.135",
+        "source": "Integrating these three domains yielded a multivariable framework with an area under the receiver operating characteristic curve (AUC) of 0.954 (95% CI: 0.921-0.987), satis-factory calibration (Hosmer-Lemeshow χ2 = 12.371, p = 0.135), stable internal validation performance, and favorable cross-sectional classification utility."
+      },
+      {
+        "item": "95%信頼区間",
+        "value": "95% CI: 0",
+        "source": "Integrating these three domains yielded a multivariable framework with an area under the receiver operating characteristic curve (AUC) of 0.954 (95% CI: 0.921-0.987), satis-factory calibration (Hosmer-Lemeshow χ2 = 12.371, p = 0.135), stable internal validation performance, and favorable cross-sectional classification utility."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43120836/",
+    "doi_url": "https://doi.org/10.1080/0886022X.2026.2759376",
+    "created_at": "2026-12-02T16:46:41.899083+00:00"
+  },
+  {
+    "pmid": "43120661",
+    "doi": "10.1097/CRD.0000000000001564",
+    "category": "カテーテル新技術",
+    "title_en": "Infective and Noninfective Endocarditis: A Narrative Review of Emerging Trends in Diagnosis and Management.",
+    "title_ja": "",
+    "authors": "Ahmed Mushtaque, Naiel Sameem, Khan Asma Ashraf, Humayun Narmil",
+    "journal": "Cardiology in review",
+    "publication_date": "2026-12-02",
+    "entry_date": "2026-12-02",
+    "study_design": "動物実験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "Infective endocarditis has been around for centuries and continues to increase in prevalence. Both infective and noninfective endocarditis exhibit clinical signs contributing to their diagnosis. The condition can be caused by damage to the endothelium and platelet dysfunction. It can be classified into infective endocarditis and nonbacterial thrombotic endocarditis based on its cause or duration of symptoms. The Modified Duke's criteria are used to diagnose infective endocarditis, whereas the diagnosis of nonbacterial thrombotic endocarditis remains debated. The literature was retrieved from PubMed and Google Scholar using predefined keywords. In infective endocarditis, antibiotic therapy is initiated after the blood culture results, while empiric antibiotics are reserved for unstable patients and subsequent tailoring based on culture sensitivity results. Noninfective endocarditis is treated based on the underlying disease process and anticoagulation when indicated. Surgical intervention is considered for cases of failed medical therapy, heart failure secondary to valvular disease, or high embolic risk with large vegetations. Complications of endocarditis remain a major cause of morbidity and mortality, most commonly including embolic events and congestive heart failure. Close follow-up with serial echocardiography, monitoring of antimicrobial side effects, and early removal of intravascular catheters are essential to reduce the complication risk. Prophylaxis for infective endocarditis is limited to high-risk patients undergoing dental procedures. In contrast, NBTE prevention relies on anticoagulation. Endocarditis incidences continue to rise, mainly attributed to healthcare exposure and an aging population. Improved prevention strategies, early diagnosis, and individualized treatment can help improve outcomes for both infective and nonbacterial thrombotic endocarditis.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43120661/",
+    "doi_url": "https://doi.org/10.1097/CRD.0000000000001564",
+    "created_at": "2026-12-02T16:46:48.977446+00:00"
+  },
+  {
+    "pmid": "43122611",
+    "doi": "10.5137/1019-5149.JTN.49278-25.4",
+    "category": "カテーテル新技術",
+    "title_en": "Extraventricular Drain-Associated Infection Rates and Risk Factors: An 8-Year Experience.",
+    "title_ja": "",
+    "authors": "Ozturk Kaygusuz Turkkan, Ertugrul Bilal, Sagmak Tartar Ayse, Akbulut Ayhan, Kaplan Metin, Demirdag Kutbeddin, Kok Selman",
+    "journal": "Turkish neurosurgery",
+    "publication_date": "2026-01-01",
+    "entry_date": "2026-12-02",
+    "study_design": "コホート研究",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "AIM: To investigate the prevalence, causative microorganisms, antimicrobial resistance patterns, and clinical risk factors associated with external ventricular drain-associated infections (EVD-AIs) in a retrospective single-center cohort over an eight-year period. MATERIAL and METHODS: Medical records of 192 patients who underwent EVD insertion between 2014 and 2022 were reviewed. Demographic, clinical, and microbiological data were analyzed. EVD-AI was defined according to the 2017 IDSA guidelines. RESULTS: Among the 125 patients included in the study, 25 episodes of EVD-AI occurred in 22 patients (20%). The incidence of EVD-AI was significantly higher in catheters inserted for infection (60%) and traumatic subarachnoid haemorrhage (50%) (p = 0.004). Patients with prolonged catheterisation (median 17 vs. 10 days), those who underwent ≥3 EVD insertions and those with ≥3 cerebrospinal fluid (CSF) samplings were at significantly greater risk of infection (p < 0.001). Logistic regression analysis identified three or more CSF samplings as an independent predictor of infection (OR = 6.25). No difference in infection rates was observed between patients who received prophylaxis for more than one day and those who received it for one day only (p = 0.479). Acinetobacter spp. (44%) and Klebsiella spp. (24%) were the most prevalent gram-negative pathogens, exhibiting multidrug resistance. CONCLUSION: EVD-AI is a severe but preventable complication. Minimizing unnecessary EVD insertions, limiting CSF sampling, and adhering to local antimicrobial surveillance can reduce infection rates. These data provide practical insights for improving infection control and antibiotic stewardship in neurosurgical units.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "対象数",
+        "value": "192 patients",
+        "source": "MATERIAL and METHODS: Medical records of 192 patients who underwent EVD insertion between 2014 and 2022 were reviewed."
+      },
+      {
+        "item": "対象数",
+        "value": "125 patients",
+        "source": "RESULTS: Among the 125 patients included in the study, 25 episodes of EVD-AI occurred in 22 patients (20%)."
+      },
+      {
+        "item": "対象数",
+        "value": "22 patients",
+        "source": "RESULTS: Among the 125 patients included in the study, 25 episodes of EVD-AI occurred in 22 patients (20%)."
+      },
+      {
+        "item": "割合",
+        "value": "20%",
+        "source": "RESULTS: Among the 125 patients included in the study, 25 episodes of EVD-AI occurred in 22 patients (20%)."
+      },
+      {
+        "item": "割合",
+        "value": "60%",
+        "source": "The incidence of EVD-AI was significantly higher in catheters inserted for infection (60%) and traumatic subarachnoid haemorrhage (50%) (p = 0.004)."
+      },
+      {
+        "item": "割合",
+        "value": "50%",
+        "source": "The incidence of EVD-AI was significantly higher in catheters inserted for infection (60%) and traumatic subarachnoid haemorrhage (50%) (p = 0.004)."
+      },
+      {
+        "item": "割合",
+        "value": "44%",
+        "source": "(44%) and Klebsiella spp."
+      },
+      {
+        "item": "割合",
+        "value": "24%",
+        "source": "(24%) were the most prevalent gram-negative pathogens, exhibiting multidrug resistance."
+      },
+      {
+        "item": "P値",
+        "value": "p = 0.004",
+        "source": "The incidence of EVD-AI was significantly higher in catheters inserted for infection (60%) and traumatic subarachnoid haemorrhage (50%) (p = 0.004)."
+      },
+      {
+        "item": "P値",
+        "value": "p < 0.001",
+        "source": "10 days), those who underwent ≥3 EVD insertions and those with ≥3 cerebrospinal fluid (CSF) samplings were at significantly greater risk of infection (p < 0.001)."
+      },
+      {
+        "item": "P値",
+        "value": "p = 0.479",
+        "source": "No difference in infection rates was observed between patients who received prophylaxis for more than one day and those who received it for one day only (p = 0.479)."
+      },
+      {
+        "item": "オッズ比",
+        "value": "OR = 6.25",
+        "source": "Logistic regression analysis identified three or more CSF samplings as an independent predictor of infection (OR = 6.25)."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43122611/",
+    "doi_url": "https://doi.org/10.5137/1019-5149.JTN.49278-25.4",
+    "created_at": "2026-12-02T16:46:59.598374+00:00"
+  },
+  {
+    "pmid": "43119707",
+    "doi": "10.1136/bcr-2026-274493",
+    "category": "尿道カテーテル閉塞",
+    "title_en": "Complete migration of a silicone foley catheter used as a replacement gastrostomy tube resulting in delayed small bowel obstruction.",
+    "title_ja": "",
+    "authors": "Khalid Sumaira, Waheed Shahan, Hussain Shehryar, Ahsan Aimen",
+    "journal": "BMJ case reports",
+    "publication_date": "2026-12-01",
+    "entry_date": "2026-12-01",
+    "study_design": "Abstractから明確に判定できません",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "尿道カテーテル閉塞に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43119707/",
+    "doi_url": "https://doi.org/10.1136/bcr-2026-274493",
+    "created_at": "2026-12-02T16:46:31.004199+00:00"
+  },
+  {
+    "pmid": "43114729",
+    "doi": "10.1177/08927790261512568",
+    "category": "尿道カテーテル閉塞",
+    "title_en": "Selective Use of Mucosal Advancement Flap Reconstruction During Robot-Assisted Simple Prostatectomy: Early Outcomes in a Contemporary Cohort.",
+    "title_ja": "",
+    "authors": "Bautista-Pérez-Gavilán Alejandro, Younis Salim K, Al-Bayati Abdulrahman, Estright Alexander, Beksac Alp Tuna",
+    "journal": "Journal of endourology",
+    "publication_date": "2026-11-30",
+    "entry_date": "2026-12-01",
+    "study_design": "動物実験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "尿道カテーテル閉塞に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "BACKGROUND: Robot-assisted simple prostatectomy (RASP) is an established surgical option for bladder outlet obstruction due to large benign prostatic hyperplasia (BPH). Contemporary RASP technique involves creating a bladder mucosal advancement flap (MAF), in which the bladder mucosa is approximated to the proximal urethral segment to achieve hemostasis and avoid the need for continuous bladder irrigation (CBI). Given that same-day discharge and early Foley removal can be achieved with laser enucleation, which does not require reconstruction, we propose that MAF may not be necessary following RASP. We report a modified surgical technique without MAF that yields perioperative outcomes comparable to those observed in patients undergoing the traditional MAF technique.\nOBJECTIVE: To describe a simplified RASP technique that omits mucosal flap reconstruction, instead achieving hemostasis using targeted electrocautery, bladder neck suturing, and Foley balloon tamponade, and to compare early perioperative outcomes with cases undergoing MAF.\nMETHODS: We performed a single-surgeon, retrospective descriptive analysis of 74 RASP cases (2022-2025), stratified by robotic platform (single-port [SP] vs multiport [MP]) and by chronological case sequence. Patients were managed either with mucosal flap reconstruction or with a nonreconstructive hemostatic approach consisting of electrocautery of the surgical bed followed by placement of a 3-way Foley catheter with balloon inflation within the fossa. We present perioperative outcomes, voiding outcomes, final pathology, 30-day events and complications, and available functional data.\nRESULTS: Mucosal flap reconstruction was omitted in 32 of 44 (73%) cases in the selective MAF era. Operative time was significantly shorter with selective MAF, a difference that persisted after stratifying by platform. Foley catheter removal success, recatheterization rates, and final pathology did not differ significantly between groups. Clavien-Dindo ≥ III events occurred in 2 (2.7%) patients, both in the standard MAF group and unrelated to flap status.\nCONCLUSIONS: In this early experience, omitting MAF during RASP was associated with shorter operative time and comparable perioperative, voiding, and pathologic outcomes, independent of platform; with no bleeding-related complications or need for CBI. These findings suggest mucosal flap reconstruction may not be required routinely, though learning-curve effects and procedural confounding limit causal interpretation. Prospective, multi-surgeon studies are needed to confirm these findings.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "割合",
+        "value": "73%",
+        "source": "RESULTS: Mucosal flap reconstruction was omitted in 32 of 44 (73%) cases in the selective MAF era."
+      },
+      {
+        "item": "割合",
+        "value": "2.7%",
+        "source": "Clavien-Dindo ≥ III events occurred in 2 (2.7%) patients, both in the standard MAF group and unrelated to flap status."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43114729/",
+    "doi_url": "https://doi.org/10.1177/08927790261512568",
+    "created_at": "2026-12-02T16:46:34.666559+00:00"
+  },
+  {
+    "pmid": "43114418",
+    "doi": "10.1186/s12917-026-05855-4",
+    "category": "尿道カテーテル閉塞",
+    "title_en": "Retrospective evaluation of postoperative antibiotics and identification of predictive factors for preoperative urinary tract infection in cats undergoing perineal urethrostomy.",
+    "title_ja": "",
+    "authors": "Mackintosh Megan E, Sawyere Dominique M",
+    "journal": "BMC veterinary research",
+    "publication_date": "2026-09-01",
+    "entry_date": "2026-12-01",
+    "study_design": "コホート研究",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "尿道カテーテル閉塞に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "BACKGROUND: Urethral obstruction in male cats remains prevalent in veterinary medicine, with many experiencing recurrence and several catheterization events prior to perineal urethrostomy. Currently, there is a lack of an established incidence of preoperative urinary tract infection in cats undergoing perineal urethrostomy and clinical consensus on treatment. However, empirical antibiotic use prevails with antimicrobial resistance at the forefront. This study aimed to determine the incidence and identify risk factors for a preoperative urinary tract infection in cats undergoing perineal urethrostomy. An additional intent was to critically evaluate empirical postoperative antibiotic prescription. A medical record search identified cats that underwent perineal urethrostomy. Antibiotic use was recorded. Cats were diagnosed with a preoperative urinary tract infection based on a positive urine culture obtained at initial presentation or time of surgery and concurrent lower urinary tract clinical signs. Potential risk factors of a preoperative urinary tract infection were identified and explored by univariable logistic regression.\nRESULTS: A total of 141 cats were identified. Seventy cats had a perioperative urine culture performed and 27 cats (39%) were diagnosed with a urinary tract infection. Pyuria (P=0.04) and bacteriuria (P=0.01) on urinalysis were associated with a positive urine culture. Antibiotic administration included: 19 cats (27%) preoperatively, 68 cats (97%) perioperatively, 67 cats (96%) postoperatively during hospitalization and 60 cats (86%) discharged with antibiotics. Of the individuals diagnosed with a preoperative urinary tract infection, 11 cats (41%) were discharged with an appropriate postoperative antibiotic, whereas 16 cats (59%) were prescribed an inappropriate antibiotic based on urine culture and susceptibility results.\nCONCLUSIONS: In cats undergoing perineal urethrostomy, the incidence of preoperative urinary tract infection warrants clinical consideration. In this cohort, 39% of cats that had a urine culture performed had a positive result. Given the overlap between clinical signs of urinary tract infection and feline lower urinary tract disease, urine culture may be considered in cats undergoing perineal urethrostomy to facilitate appropriate antibiotic stewardship. Pyuria and bacteriuria were significantly associated with a positive urine culture. Prospective validation of these findings is warranted to determine whether preoperative urinalysis can be used to guide postoperative antibiotic therapy pending culture results.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "割合",
+        "value": "39%",
+        "source": "Seventy cats had a perioperative urine culture performed and 27 cats (39%) were diagnosed with a urinary tract infection."
+      },
+      {
+        "item": "割合",
+        "value": "27%",
+        "source": "Antibiotic administration included: 19 cats (27%) preoperatively, 68 cats (97%) perioperatively, 67 cats (96%) postoperatively during hospitalization and 60 cats (86%) discharged with antibiotics."
+      },
+      {
+        "item": "割合",
+        "value": "97%",
+        "source": "Antibiotic administration included: 19 cats (27%) preoperatively, 68 cats (97%) perioperatively, 67 cats (96%) postoperatively during hospitalization and 60 cats (86%) discharged with antibiotics."
+      },
+      {
+        "item": "割合",
+        "value": "96%",
+        "source": "Antibiotic administration included: 19 cats (27%) preoperatively, 68 cats (97%) perioperatively, 67 cats (96%) postoperatively during hospitalization and 60 cats (86%) discharged with antibiotics."
+      },
+      {
+        "item": "割合",
+        "value": "86%",
+        "source": "Antibiotic administration included: 19 cats (27%) preoperatively, 68 cats (97%) perioperatively, 67 cats (96%) postoperatively during hospitalization and 60 cats (86%) discharged with antibiotics."
+      },
+      {
+        "item": "割合",
+        "value": "41%",
+        "source": "Of the individuals diagnosed with a preoperative urinary tract infection, 11 cats (41%) were discharged with an appropriate postoperative antibiotic, whereas 16 cats (59%) were prescribed an inappropriate antibiotic based on urine culture and susceptibility results."
+      },
+      {
+        "item": "割合",
+        "value": "59%",
+        "source": "Of the individuals diagnosed with a preoperative urinary tract infection, 11 cats (41%) were discharged with an appropriate postoperative antibiotic, whereas 16 cats (59%) were prescribed an inappropriate antibiotic based on urine culture and susceptibility results."
+      },
+      {
+        "item": "P値",
+        "value": "P=0.04",
+        "source": "Pyuria (P=0.04) and bacteriuria (P=0.01) on urinalysis were associated with a positive urine culture."
+      },
+      {
+        "item": "P値",
+        "value": "P=0.01",
+        "source": "Pyuria (P=0.04) and bacteriuria (P=0.01) on urinalysis were associated with a positive urine culture."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43114418/",
+    "doi_url": "https://doi.org/10.1186/s12917-026-05855-4",
+    "created_at": "2026-12-02T16:46:38.182065+00:00"
+  },
+  {
+    "pmid": "43118144",
+    "doi": "10.1093/jvimsj/aalag263",
+    "category": "尿路結石・細菌叢",
+    "title_en": "Metatranscriptomic analysis of struvite uroliths in dogs and cats: beyond urease to diverse ammonia-producing pathways.",
+    "title_ja": "",
+    "authors": "Westropp Jodi L, Profeta Rodrigo, Domulevicz Ashleigh, Soltero-Rivera Maria, Weimer Bart C",
+    "journal": "Journal of veterinary internal medicine",
+    "publication_date": "2026-11-02",
+    "entry_date": "2026-12-01",
+    "study_design": "コホート研究",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "尿路結石・細菌叢に関連し、特に「struvite、urease、urolithiasis、microbiome」の観点から確認価値があります。",
+    "relevance_score": 5,
+    "keywords": [
+      "struvite",
+      "urease",
+      "urolithiasis",
+      "microbiome"
+    ],
+    "abstract_en": "BACKGROUND: Struvite urolithiasis in dogs, but not cats, is commonly associated with urease-producing Staphylococcus spp. Whether bacteria other than Staphylococcus contribute to ammonia production through other metabolic routes remains unexplored.\nHYPOTHESIS/OBJECTIVES: Determine and characterize the taxonomic composition and ammonia-producing metabolic activity of the microbial community within struvite uroliths from dogs and cats using deep-sequencing metatranscriptomics.\nMETHODS: Extraction of RNA and shotgun metatranscriptomic sequencing were performed on 11 and 6 struvite uroliths from dogs and cats, respectively. Taxonomic classification and ammonia-producing gene expression were quantified across 4 pathways. Urolith microbiomes were also compared with previously collected oral cavity specimens from separate cohorts of dogs and cats.\nRESULTS: In dogs, 4 genera comprised 89% of the transcriptionally active urolith microbiome: Staphylococcus, Enterococcus, Porphyromonas, and Bacillus. Within Staphylococcus, urease was a minority of ammonia-producing gene expression, whereas deamination and the arginine deiminase (ADI) pathway accounted for the majority. Enterococcus and Porphyromonas expressed ammonia-producing genes exclusively through non-urease routes. Porphyromonas gingivalis, an organism from the oral cavity, was transcriptionally active within calculi from dogs. Uroliths from cats were not sterile and contained transcriptionally active communities that also expressed multiple ammonia-producing routes.\nCONCLUSIONS AND CLINICAL IMPORTANCE: Struvite uroliths harbor a diverse, metabolically active microbiome in which ammonia is produced through multiple expressed pathways rather than urease alone. These findings support a microbial contribution to struvite lithogenicity in dogs, with preliminary evidence of active communities in cats.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "割合",
+        "value": "89%",
+        "source": "RESULTS: In dogs, 4 genera comprised 89% of the transcriptionally active urolith microbiome: Staphylococcus, Enterococcus, Porphyromonas, and Bacillus."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43118144/",
+    "doi_url": "https://doi.org/10.1093/jvimsj/aalag263",
+    "created_at": "2026-12-02T16:46:45.328267+00:00"
+  },
+  {
+    "pmid": "43120393",
+    "doi": "10.1186/s12879-026-14423-y",
+    "category": "カテーテル新技術",
+    "title_en": "Candiduria in intensive care unit: differentiating a benign finding from a warning signal for subsequent candidemia.",
+    "title_ja": "",
+    "authors": "Oz Esra, Tasdogan Ali Muhittin, Ozturk Mehmet, Erinmez Mehmet, Zer Yasemin",
+    "journal": "BMC infectious diseases",
+    "publication_date": "2026-09-11",
+    "entry_date": "2026-12-01",
+    "study_design": "後ろ向き研究",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "BACKGROUND: Candiduria is frequently detected in hospitalized patients, particularly in intensive care units, where urinary catheterization, invasive procedures, and broad-spectrum antimicrobial exposure promote Candida colonization. Although often interpreted as colonization or contamination, its clinical significance remains uncertain in critically ill patients, in whom Candida colonization may signal increased risk for invasive infections. Therefore, identifying patients with candiduria who are at risk for subsequent candidemia remains clinically important.\nMETHODS: This retrospective study included intensive care unit (ICU) patients aged ≥ 18 years with candiduria at a tertiary hospital between August 2024 and August 2025. Candiduria was defined as Candida growth of ≥ 10,000 CFU/mL in urine culture and candidemia as isolation of Candida spp. from blood culture; candidemia occurring within 30 days after candiduria was classified as subsequent candidemia. Patients were grouped according to subsequent candidemia development. Demographic, clinical, laboratory, treatment, and mortality data were retrieved from hospital records. Species distribution and antifungal susceptibility of bloodstream isolates were assessed.\nRESULTS: Among 2,514 unique ICU admissions, 371 patients had candiduria (14.8%); 296 met the eligibility criteria and 59 developed subsequent candidemia (19.9%). The median interval from candiduria to candidemia was 3 days (IQR: 2-7). ICU mortality was 68.6% overall and 84.7% among patients with candidemia. Documented renal failure (OR: 2.08), mechanical ventilation (OR: 2.23), SOFA score (OR per point: 1.15), and time from ICU admission to candiduria (OR per 7 days: 1.29) remained associated with candidemia after adjustment. The primary model had an area under the curve (AUC) of 0.767 and urine erythrocyte count showed limited standalone discrimination (AUC: 0.608).\nCONCLUSIONS: Among ICU patients with candiduria, subsequent candidemia was associated with greater illness severity, longer ICU exposure, and higher ICU mortality. These findings identify factors associated with candidemia within a candiduric ICU cohort but do not establish candiduria itself as an independent predictor or source of bloodstream infection. They should be considered hypothesis-generating and require external validation before informing surveillance strategies.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "対象数",
+        "value": "371 patients",
+        "source": "RESULTS: Among 2,514 unique ICU admissions, 371 patients had candiduria (14.8%); 296 met the eligibility criteria and 59 developed subsequent candidemia (19.9%)."
+      },
+      {
+        "item": "割合",
+        "value": "14.8%",
+        "source": "RESULTS: Among 2,514 unique ICU admissions, 371 patients had candiduria (14.8%); 296 met the eligibility criteria and 59 developed subsequent candidemia (19.9%)."
+      },
+      {
+        "item": "割合",
+        "value": "19.9%",
+        "source": "RESULTS: Among 2,514 unique ICU admissions, 371 patients had candiduria (14.8%); 296 met the eligibility criteria and 59 developed subsequent candidemia (19.9%)."
+      },
+      {
+        "item": "割合",
+        "value": "68.6%",
+        "source": "ICU mortality was 68.6% overall and 84.7% among patients with candidemia."
+      },
+      {
+        "item": "割合",
+        "value": "84.7%",
+        "source": "ICU mortality was 68.6% overall and 84.7% among patients with candidemia."
+      },
+      {
+        "item": "オッズ比",
+        "value": "OR: 2.08",
+        "source": "Documented renal failure (OR: 2.08), mechanical ventilation (OR: 2.23), SOFA score (OR per point: 1.15), and time from ICU admission to candiduria (OR per 7 days: 1.29) remained associated with candidemia after adjustment."
+      },
+      {
+        "item": "オッズ比",
+        "value": "OR: 2.23",
+        "source": "Documented renal failure (OR: 2.08), mechanical ventilation (OR: 2.23), SOFA score (OR per point: 1.15), and time from ICU admission to candiduria (OR per 7 days: 1.29) remained associated with candidemia after adjustment."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43120393/",
+    "doi_url": "https://doi.org/10.1186/s12879-026-14423-y",
+    "created_at": "2026-12-02T16:46:53.007577+00:00"
+  },
+  {
+    "pmid": "43120382",
+    "doi": "10.1186/s12879-026-14418-9",
+    "category": "カテーテル新技術",
+    "title_en": "Catheter-associated urinary tract infections in the intensive care setting: a five-year surveillance, microbiological and antibiotic-resistance study.",
+    "title_ja": "",
+    "authors": "Yetişgen Azize, Kurt Osman, Erdoğan Esra",
+    "journal": "BMC infectious diseases",
+    "publication_date": "2026-09-10",
+    "entry_date": "2026-12-01",
+    "study_design": "後ろ向き研究",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "BACKGROUND: Catheter-associated urinary tract infection (CAUTI) is among the most frequent healthcare-associated infections in intensive care units (ICUs) and an important driver of antimicrobial resistance. We described the incidence, microbiology, antibiotic-resistance profiles and factors associated with in-hospital mortality of CAUTI in the critical-care units of a training and research hospital.\nMETHODS: In this retrospective cohort study of infection episodes, all CAUTI episodes identified through the national healthcare-associated infection surveillance network (which applies definitions adapted from the Centers for Disease Control and Prevention/National Healthcare Safety Network [CDC/NHSN] criteria) between 1 January 2021 and 31 December 2025 were analysed. Incidence was calculated per 1000 urinary-catheter-days using the surveillance denominator. Survivors and non-survivors were compared, and factors associated with in-hospital mortality were examined by Firth penalised-likelihood logistic regression; model discrimination was assessed by the area under the receiver-operating-characteristic curve (AUC).\nRESULTS: A total of 107 CAUTI episodes in 98 patients were analysed. The overall CAUTI incidence was 1.09 per 1000 urinary-catheter-days and the catheter utilisation ratio was 0.97. Of the isolates, 99.1% were Gram-negative; Klebsiella pneumoniae (40.2%), Acinetobacter baumannii (18.7%) and Pseudomonas aeruginosa (16.8%) predominated. Carbapenem resistance was extensive (K. pneumoniae 94-97%; A. baumannii ≥ 94%), whereas colistin, amikacin and ceftazidime-avibactam retained in-vitro activity against a proportion of isolates, although the number of isolates tested against some agents was small. In-hospital mortality was 65.1%. Impaired consciousness was independently associated with death (adjusted odds ratio 6.60, 95% confidence interval 2.25-19.39; p = 0.001); model discrimination was acceptable (AUC 0.769).\nCONCLUSIONS: ICU-acquired CAUTIs were caused almost exclusively by multidrug-resistant Gram-negative bacteria and carried a high all-cause in-hospital mortality that tracked with critical-illness severity. Empirical therapy should be informed by local resistance data together with patient-level susceptibility testing, and catheter stewardship should be prioritised.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "対象数",
+        "value": "98 patients",
+        "source": "RESULTS: A total of 107 CAUTI episodes in 98 patients were analysed."
+      },
+      {
+        "item": "割合",
+        "value": "99.1%",
+        "source": "Of the isolates, 99.1% were Gram-negative; Klebsiella pneumoniae (40.2%), Acinetobacter baumannii (18.7%) and Pseudomonas aeruginosa (16.8%) predominated."
+      },
+      {
+        "item": "割合",
+        "value": "40.2%",
+        "source": "Of the isolates, 99.1% were Gram-negative; Klebsiella pneumoniae (40.2%), Acinetobacter baumannii (18.7%) and Pseudomonas aeruginosa (16.8%) predominated."
+      },
+      {
+        "item": "割合",
+        "value": "18.7%",
+        "source": "Of the isolates, 99.1% were Gram-negative; Klebsiella pneumoniae (40.2%), Acinetobacter baumannii (18.7%) and Pseudomonas aeruginosa (16.8%) predominated."
+      },
+      {
+        "item": "割合",
+        "value": "16.8%",
+        "source": "Of the isolates, 99.1% were Gram-negative; Klebsiella pneumoniae (40.2%), Acinetobacter baumannii (18.7%) and Pseudomonas aeruginosa (16.8%) predominated."
+      },
+      {
+        "item": "割合",
+        "value": "97%",
+        "source": "pneumoniae 94-97%; A."
+      },
+      {
+        "item": "割合",
+        "value": "94%",
+        "source": "baumannii ≥ 94%), whereas colistin, amikacin and ceftazidime-avibactam retained in-vitro activity against a proportion of isolates, although the number of isolates tested against some agents was small."
+      },
+      {
+        "item": "割合",
+        "value": "65.1%",
+        "source": "In-hospital mortality was 65.1%."
+      },
+      {
+        "item": "割合",
+        "value": "95%",
+        "source": "Impaired consciousness was independently associated with death (adjusted odds ratio 6.60, 95% confidence interval 2.25-19.39; p = 0.001); model discrimination was acceptable (AUC 0.769)."
+      },
+      {
+        "item": "P値",
+        "value": "p = 0.001",
+        "source": "Impaired consciousness was independently associated with death (adjusted odds ratio 6.60, 95% confidence interval 2.25-19.39; p = 0.001); model discrimination was acceptable (AUC 0.769)."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43120382/",
+    "doi_url": "https://doi.org/10.1186/s12879-026-14418-9",
+    "created_at": "2026-12-02T16:46:56.174306+00:00"
+  },
+  {
     "pmid": "43112720",
     "doi": "10.1016/j.jpurol.2026.106361",
     "category": "尿道カテーテル閉塞",
