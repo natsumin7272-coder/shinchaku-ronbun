@@ -1,5 +1,84 @@
 [
   {
+    "pmid": "43143602",
+    "doi": "10.5144/0256-4947.2026.416",
+    "category": "カテーテル新技術",
+    "title_en": "Clinical impact of ESBL-producing enterobacterales in adult urinary tract infections: association with recurrence and early microbiological treatment failure.",
+    "title_ja": "",
+    "authors": "Ekici Hilal, Zor Seda, Colak Nuriye Yalcin",
+    "journal": "Annals of Saudi medicine",
+    "publication_date": "2026-01-01",
+    "entry_date": "2026-12-06",
+    "study_design": "後ろ向き研究",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "BACKGROUND: Urinary tract infections (UTIs) are among the most common bacterial infections worldwide. The increasing prevalence of extended-spectrum β-lactamase (ESBL)-producing Enterobacterales has complicated empirical treatment and may adversely affect clinical outcomes.\nOBJECTIVES: To evaluate antimicrobial resistance patterns and determine factors associated with ESBL positivity, recurrent infection, and early microbiological treatment failure in adults with UTIs.\nDESIGN: Retrospective cohort study.\nSETTING: Secondary referral hospital in Türkiye between January 2024 and January 2025.\nPATIENTS AND METHODS: We analyzed 1,078 adults with culture-confirmed UTIs. Demographic, clinical, laboratory, imaging, and microbiological data were evaluated. Multivariable logistic regression analyses were performed to identify independent predictors of ESBL positivity, recurrent UTI, and 72-hour microbiological treatment failure.\nMAIN OUTCOME MEASURES: ESBL positivity, recurrent UTI, and early microbiological treatment failure.\nSAMPLE SIZE: 1078 adult patients.\nRESULTS: Escherichia coli was the predominant pathogen (69.4%), followed by Klebsiella pneumoniae (12.1%). ESBL-producing Enterobacterales accounted for 38.4% of isolates. Recent antibiotic exposure independently predicted ESBL positivity (adjusted OR, 3.12; 95% CI, 1.57-6.19; P=.001). Recurrent UTI was independently associated with recent antibiotic exposure (adjusted OR, 7.10; 95% CI, 4.50-11.21; P<.001) and ESBL positivity (adjusted OR, 2.68; 95% CI, 1.70-4.21; P<.001). In the complete-case analysis of 72-hour microbiological treatment failure, ESBL positivity remained independently associated with treatment failure (adjusted OR, 6.71; 95% CI, 1.97-22.86; P=.002), as did recurrent UTI/admission (adjusted OR, 11.11; 95% CI, 3.01-40.92; P<.001). In sensitivity analyses excluding catheterized patients, the principal associations remained broadly consistent, with renal stone disease independently associated with recurrent UTI. Leukocyte esterase positivity was associated with ESBL-producing infections, whereas nitrite positivity was not. Nitrofurantoin and meropenem retained high activity against E. coli isolates.\nCONCLUSION: ESBL-producing Enterobacterales were independently associated with recurrent UTI and, in the complete-case analysis, with early microbiological treatment failure. Recent antibiotic exposure, urinary tract abnormalities, and selected urinalysis findings may help identify patients at increased risk for resistant infections and support more targeted empirical antimicrobial therapy.\nLIMITATIONS: Retrospective single-center design, incomplete data resulting in a reduced complete-case sample for the treatment-failure analysis and potential selection bias, and lack of molecular characterization of ESBL resistance mechanisms.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "割合",
+        "value": "69.4%",
+        "source": "RESULTS: Escherichia coli was the predominant pathogen (69.4%), followed by Klebsiella pneumoniae (12.1%)."
+      },
+      {
+        "item": "割合",
+        "value": "12.1%",
+        "source": "RESULTS: Escherichia coli was the predominant pathogen (69.4%), followed by Klebsiella pneumoniae (12.1%)."
+      },
+      {
+        "item": "割合",
+        "value": "38.4%",
+        "source": "ESBL-producing Enterobacterales accounted for 38.4% of isolates."
+      },
+      {
+        "item": "割合",
+        "value": "95%",
+        "source": "Recent antibiotic exposure independently predicted ESBL positivity (adjusted OR, 3.12; 95% CI, 1.57-6.19; P=.001)."
+      },
+      {
+        "item": "P値",
+        "value": "P=.001",
+        "source": "Recent antibiotic exposure independently predicted ESBL positivity (adjusted OR, 3.12; 95% CI, 1.57-6.19; P=.001)."
+      },
+      {
+        "item": "P値",
+        "value": "P<.001",
+        "source": "Recurrent UTI was independently associated with recent antibiotic exposure (adjusted OR, 7.10; 95% CI, 4.50-11.21; P<.001) and ESBL positivity (adjusted OR, 2.68; 95% CI, 1.70-4.21; P<.001)."
+      },
+      {
+        "item": "P値",
+        "value": "P=.002",
+        "source": "In the complete-case analysis of 72-hour microbiological treatment failure, ESBL positivity remained independently associated with treatment failure (adjusted OR, 6.71; 95% CI, 1.97-22.86; P=.002), as did recurrent UTI/admission (adjusted OR, 11.11; 95% CI, 3.01-40.92; P<.001)."
+      },
+      {
+        "item": "95%信頼区間",
+        "value": "95% CI, 1",
+        "source": "Recent antibiotic exposure independently predicted ESBL positivity (adjusted OR, 3.12; 95% CI, 1.57-6.19; P=.001)."
+      },
+      {
+        "item": "95%信頼区間",
+        "value": "95% CI, 4",
+        "source": "Recurrent UTI was independently associated with recent antibiotic exposure (adjusted OR, 7.10; 95% CI, 4.50-11.21; P<.001) and ESBL positivity (adjusted OR, 2.68; 95% CI, 1.70-4.21; P<.001)."
+      },
+      {
+        "item": "95%信頼区間",
+        "value": "95% CI, 3",
+        "source": "In the complete-case analysis of 72-hour microbiological treatment failure, ESBL positivity remained independently associated with treatment failure (adjusted OR, 6.71; 95% CI, 1.97-22.86; P=.002), as did recurrent UTI/admission (adjusted OR, 11.11; 95% CI, 3.01-40.92; P<.001)."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43143602/",
+    "doi_url": "https://doi.org/10.5144/0256-4947.2026.416",
+    "created_at": "2026-12-07T02:30:33.616300+00:00"
+  },
+  {
     "pmid": "43135720",
     "doi": "10.7759/cureus.120650",
     "category": "尿道カテーテル閉塞",
