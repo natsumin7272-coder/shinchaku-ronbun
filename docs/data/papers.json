@@ -1,5 +1,39 @@
 [
   {
+    "pmid": "43148183",
+    "doi": "10.1088/2057-1976/aecad8",
+    "category": "カテーテル新技術",
+    "title_en": "Comparative Evaluation of Rifampicin-Clindamycin-Eluting Silicone Ventriculoperitoneal Shunt Catheters: Sustained Drug Release, Antimicrobial Activity, and Mechanical Integrity.",
+    "title_ja": "",
+    "authors": "Kibar Gunes, Aksut Davut, Ozalp Veli Cengiz",
+    "journal": "Biomedical physics & engineering express",
+    "publication_date": "2026-12-07",
+    "entry_date": "2026-12-07",
+    "study_design": "in vitro研究",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "Ventriculoperitoneal (VP) shunt infection is closely linked to early microbial adhesion and biofilm formation on implanted silicone surfaces. This in vitro study benchmarked a rifampicin-clindamycin-loaded silicone VP shunt catheter against two commercial antibiotic-impregnated Comparators by integrating release kinetics, antimicrobial bioactivity, and tensile mechanical integrity. Rifampicin and clindamycin release were quantified for 28 days by HPLC-DAD and fitted to zero-order, first-order, Higuchi, Weibull, and early-time Korsmeyer-Peppas models. Antimicrobial activity was evaluated by agar diffusion and broth microdilution MIC/MBC testing, and mechanical performance was assessed from tensile stress-strain measurements. The test catheter showed higher day-28 cumulative release than Comparator A and Comparator B for both rifampicin (0.308 vs. 0.084 and 0.184 mg) and clindamycin (4.745 vs. 2.467 and 3.436 mg). Weibull fitting provided the best global description of cumulative release, whereas Higuchi and Korsmeyer-Peppas analyses indicated a strong early diffusion-related contribution but not a simple single-mechanism process. The test catheter (Desu VP) produced clear inhibition zones against Staphylococcus aureus, Staphylococcus warneri, Corynebacterium striatum, Streptococcus agalactiae, and Neisseria meningitidis, with MIC/MBC values consistent with retained activity against Gram-positive organisms. Tensile testing showed no evident mechanical penalty, with a breaking force of 28.13 N, tensile strength of 8.30 MPa, and elongation at break of 1373%. These findings support the feasibility of sustained local rifampicin-clindamycin delivery from a silicone catheter matrix while maintaining antimicrobial function and tensile integrity.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "割合",
+        "value": "1373%",
+        "source": "Tensile testing showed no evident mechanical penalty, with a breaking force of 28.13 N, tensile strength of 8.30 MPa, and elongation at break of 1373%."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43148183/",
+    "doi_url": "https://doi.org/10.1088/2057-1976/aecad8",
+    "created_at": "2026-12-08T07:05:19.383260+00:00"
+  },
+  {
     "pmid": "43143602",
     "doi": "10.5144/0256-4947.2026.416",
     "category": "カテーテル新技術",
