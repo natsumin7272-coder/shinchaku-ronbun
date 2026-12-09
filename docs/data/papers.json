@@ -1,5 +1,236 @@
 [
   {
+    "pmid": "43152876",
+    "doi": "10.1007/s00345-026-06975-0",
+    "category": "尿道カテーテル閉塞",
+    "title_en": "Preoperative urethral catheterization and the risk of urethral stricture after bipolar transurethral resection of the prostate.",
+    "title_ja": "",
+    "authors": "Şahin Sergen, Canıtez İbrahim Oğulcan, Fidan Hasan, Paslanmaz Filip, Kılıç Enes, Ulus İsmail, Çolakerol Aykut",
+    "journal": "World journal of urology",
+    "publication_date": "2026-12-08",
+    "entry_date": "2026-12-08",
+    "study_design": "コホート研究",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "尿道カテーテル閉塞に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "PURPOSE: To evaluate whether preoperative transurethral catheterization is associated with urethral stricture within 12 months after bipolar transurethral resection of the prostate (B-TURP).\nMETHODS: We retrospectively reviewed 995 patients who underwent bipolar transurethral resection of the prostate (B-TURP) for benign prostatic obstruction using a standardized 26-Fr resectoscope. Preoperative urethral catheterization was present in 204 patients and absent in 791. Urethral stricture within 12 months was confirmed by cystourethroscopy and/or retrograde urethrography. The primary multivariable logistic regression model adjusted for age, prostate volume, and hypertension.\nRESULTS: Urethral stricture developed in 69 patients (6.9%): 4/204 (2.0%) with and 65/791 (8.2%) without preoperative catheterization (Fisher exact p < 0.001). In the primary full-cohort model (n = 995), catheterization remained associated with lower odds of stricture (adjusted OR 0.25, 95% CI 0.09-0.69; p = 0.008). The association persisted in the expanded complete-case model additionally adjusted for PSA and diabetes mellitus (n = 910; 65 stricture events; adjusted OR 0.25, 95% CI 0.08-0.82; p = 0.023). The most common stricture site was the membranous/posterior urethra (34/69, 49.3%).\nCONCLUSION: Preoperative transurethral catheterization was associated with lower 12-month urethral stricture odds after B-TURP. Because of the retrospective design, causality cannot be established, and prospective studies are needed before prophylactic catheterization can be recommended.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "対象数",
+        "value": "995 patients",
+        "source": "METHODS: We retrospectively reviewed 995 patients who underwent bipolar transurethral resection of the prostate (B-TURP) for benign prostatic obstruction using a standardized 26-Fr resectoscope."
+      },
+      {
+        "item": "対象数",
+        "value": "204 patients",
+        "source": "Preoperative urethral catheterization was present in 204 patients and absent in 791."
+      },
+      {
+        "item": "対象数",
+        "value": "69 patients",
+        "source": "RESULTS: Urethral stricture developed in 69 patients (6.9%): 4/204 (2.0%) with and 65/791 (8.2%) without preoperative catheterization (Fisher exact p < 0.001)."
+      },
+      {
+        "item": "対象数",
+        "value": "n = 995",
+        "source": "In the primary full-cohort model (n = 995), catheterization remained associated with lower odds of stricture (adjusted OR 0.25, 95% CI 0.09-0.69; p = 0.008)."
+      },
+      {
+        "item": "対象数",
+        "value": "n = 910",
+        "source": "The association persisted in the expanded complete-case model additionally adjusted for PSA and diabetes mellitus (n = 910; 65 stricture events; adjusted OR 0.25, 95% CI 0.08-0.82; p = 0.023)."
+      },
+      {
+        "item": "割合",
+        "value": "6.9%",
+        "source": "RESULTS: Urethral stricture developed in 69 patients (6.9%): 4/204 (2.0%) with and 65/791 (8.2%) without preoperative catheterization (Fisher exact p < 0.001)."
+      },
+      {
+        "item": "割合",
+        "value": "2.0%",
+        "source": "RESULTS: Urethral stricture developed in 69 patients (6.9%): 4/204 (2.0%) with and 65/791 (8.2%) without preoperative catheterization (Fisher exact p < 0.001)."
+      },
+      {
+        "item": "割合",
+        "value": "8.2%",
+        "source": "RESULTS: Urethral stricture developed in 69 patients (6.9%): 4/204 (2.0%) with and 65/791 (8.2%) without preoperative catheterization (Fisher exact p < 0.001)."
+      },
+      {
+        "item": "割合",
+        "value": "95%",
+        "source": "In the primary full-cohort model (n = 995), catheterization remained associated with lower odds of stricture (adjusted OR 0.25, 95% CI 0.09-0.69; p = 0.008)."
+      },
+      {
+        "item": "割合",
+        "value": "49.3%",
+        "source": "The most common stricture site was the membranous/posterior urethra (34/69, 49.3%)."
+      },
+      {
+        "item": "P値",
+        "value": "p < 0.001",
+        "source": "RESULTS: Urethral stricture developed in 69 patients (6.9%): 4/204 (2.0%) with and 65/791 (8.2%) without preoperative catheterization (Fisher exact p < 0.001)."
+      },
+      {
+        "item": "P値",
+        "value": "p = 0.008",
+        "source": "In the primary full-cohort model (n = 995), catheterization remained associated with lower odds of stricture (adjusted OR 0.25, 95% CI 0.09-0.69; p = 0.008)."
+      },
+      {
+        "item": "P値",
+        "value": "p = 0.023",
+        "source": "The association persisted in the expanded complete-case model additionally adjusted for PSA and diabetes mellitus (n = 910; 65 stricture events; adjusted OR 0.25, 95% CI 0.08-0.82; p = 0.023)."
+      },
+      {
+        "item": "95%信頼区間",
+        "value": "95% CI 0",
+        "source": "In the primary full-cohort model (n = 995), catheterization remained associated with lower odds of stricture (adjusted OR 0.25, 95% CI 0.09-0.69; p = 0.008)."
+      },
+      {
+        "item": "オッズ比",
+        "value": "OR 0.25",
+        "source": "In the primary full-cohort model (n = 995), catheterization remained associated with lower odds of stricture (adjusted OR 0.25, 95% CI 0.09-0.69; p = 0.008)."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43152876/",
+    "doi_url": "https://doi.org/10.1007/s00345-026-06975-0",
+    "created_at": "2026-12-09T05:39:43.702400+00:00"
+  },
+  {
+    "pmid": "43150656",
+    "doi": "10.12659/AJCR.954899",
+    "category": "尿道カテーテル閉塞",
+    "title_en": "Massive Urinary Retention Presenting as Dyspnea and Upper Abdominal Discomfort From Bladder-Related Diaphragmatic Compression: A Case Report.",
+    "title_ja": "",
+    "authors": "Mohseni Michael, Beel Brittany, Lu Alex, Bragg Kara",
+    "journal": "The American journal of case reports",
+    "publication_date": "2026-12-08",
+    "entry_date": "2026-12-08",
+    "study_design": "動物実験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "尿道カテーテル閉塞に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "BACKGROUND Massive urinary retention is an emergency diagnosis that has been rarely reported in the literature. Complications include bladder rupture, acute renal failure, ascending urinary infection, and shock. Although typically presenting as difficulty voiding, subtle signs can include dyspnea and upper abdominal discomfort, as seen in our case, potentially delaying definitive diagnosis and treatment. CASE REPORT We describe massive urinary retention in a 58-year-old man presenting to the emergency department with shortness of breath and upper abdominal discomfort. His symptoms were initially concerning for complications from metastatic pancreatic cancer. Examination revealed dyspnea and diffuse abdominal tenderness with mild distention. Computed tomography imaging revealed massive distention of the urinary bladder with the dome extending above the umbilicus. After consultation with Urology, foley catheterization was performed with return of 3.8 liters of urine. The patient was observed following decompression without hemodynamic instability or hematuria. Given his history of obstructive benign prostatic hypertrophy status after transurethral aquablation, he was discharged with an indwelling catheter. In the outpatient setting, a trial of void was unsuccessful, and he remained dependent on an indwelling catheter at the last documented follow-up. CONCLUSIONS Clinicians evaluating patients for dyspnea and abdominal discomfort should be alert to possible urologic causes, including massive bladder dilation from retention. Our patient's dyspnea and upper abdominal discomfort improved promptly after bladder decompression, supporting an association with massive bladder distention. A cephalad mass effect of the distended bladder on intra-abdominal structures and the diaphragm is a plausible but unconfirmed explanation, as no imaging or physiologic study directly demonstrated this mechanism. Prompt recognition and management along with appropriate consultation are necessary to mitigate risk of adverse outcomes in this urologic emergency.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43150656/",
+    "doi_url": "https://doi.org/10.12659/AJCR.954899",
+    "created_at": "2026-12-09T05:39:46.559149+00:00"
+  },
+  {
+    "pmid": "43151123",
+    "doi": "10.21037/tau-2026-0755",
+    "category": "尿道カテーテル閉塞",
+    "title_en": "Holmium laser enucleation of the prostate in nonagenarians, predominantly with catheter-dependent urinary retention: a retrospective cohort study.",
+    "title_ja": "",
+    "authors": "Dalkin Benjamin H, Qualkenbush Eric, Klett Dane E, Baird Bryce A, Storm Nicholas L, Dora Chandler D",
+    "journal": "Translational andrology and urology",
+    "publication_date": "2026-11-30",
+    "entry_date": "2026-12-08",
+    "study_design": "コホート研究",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "尿道カテーテル閉塞に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "BACKGROUND: Catheter-dependent urinary retention substantially impairs quality of life and generates frequent health care encounters. Urologists are increasingly asked to consider surgical relief of bladder outlet obstruction in men of advanced age and considerable comorbidity, for whom the balance between perioperative risk and remaining life expectancy is uncertain. Holmium laser enucleation of the prostate (HoLEP) is an established, size-independent treatment for benign prostatic obstruction, but published experience in the very elderly pools nonagenarians with younger men, and outcomes specific to men aged 90 years and older have not been separately described. We report perioperative and long-term outcomes of HoLEP in a cohort composed exclusively of nonagenarians.\nMETHODS: We retrospectively reviewed a prospectively maintained institutional database of 1,817 consecutive men undergoing HoLEP between September 2019 and July 2025, identifying 22 men (1.2%) aged 90 years or older. Men who were non-ambulatory were not offered surgery; all patients in the cohort were cleared by anesthesiology. All procedures were performed by a single surgeon using an en bloc technique with early apical release. The principal outcomes were 30-day all-cause mortality and complications within 30 days, graded by the Clavien-Dindo classification, with death classified as grade 5 irrespective of presumed cause; exact 95% confidence intervals (CIs) were calculated for event rates. Continence was defined as use of one pad or fewer per day at last follow-up. Overall survival was estimated by the Kaplan-Meier method.\nRESULTS: Mean age was 91.8 years and mean prostate volume was 108.3 mL; 18 men (82%) were American Society of Anesthesiologists class 3 and 20 (91%) were catheter-dependent preoperatively. Seven men (32%) were discharged the same day. Three of 22 men (14%; 95% CI: 2.9-34.9) died within 30 days. At least one complication occurred in 12 men (55%; 95% CI: 32.2-75.6) and a grade 3 or higher complication in 5 (23%; 95% CI: 7.8-45.4). Of 19 men surviving beyond 30 days, 13 had documented functional follow-up; all 13 were free of an indwelling catheter and 10 of 13 (77%) used one pad or fewer per day. Overall survival was 86.4% (95% CI: 63.0-95.1) at 30 days, 77.3% (95% CI: 53.7-89.8) at 1 year, and 67.0% (95% CI: 42.7-82.8) at 2 years. Median overall survival in the full cohort was 1,397 days (approximately 3.8 years).\nCONCLUSIONS: In this small, highly selected cohort of ambulatory nonagenarians, HoLEP was followed by freedom from an indwelling catheter among patients with documented functional follow-up, but perioperative morbidity and mortality were substantial. These descriptive findings may support individualized counseling but cannot establish comparative safety or benefit over conservative management.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "割合",
+        "value": "1.2%",
+        "source": "METHODS: We retrospectively reviewed a prospectively maintained institutional database of 1,817 consecutive men undergoing HoLEP between September 2019 and July 2025, identifying 22 men (1.2%) aged 90 years or older."
+      },
+      {
+        "item": "割合",
+        "value": "95%",
+        "source": "The principal outcomes were 30-day all-cause mortality and complications within 30 days, graded by the Clavien-Dindo classification, with death classified as grade 5 irrespective of presumed cause; exact 95% confidence intervals (CIs) were calculated for event rates."
+      },
+      {
+        "item": "割合",
+        "value": "82%",
+        "source": "RESULTS: Mean age was 91.8 years and mean prostate volume was 108.3 mL; 18 men (82%) were American Society of Anesthesiologists class 3 and 20 (91%) were catheter-dependent preoperatively."
+      },
+      {
+        "item": "割合",
+        "value": "91%",
+        "source": "RESULTS: Mean age was 91.8 years and mean prostate volume was 108.3 mL; 18 men (82%) were American Society of Anesthesiologists class 3 and 20 (91%) were catheter-dependent preoperatively."
+      },
+      {
+        "item": "割合",
+        "value": "32%",
+        "source": "Seven men (32%) were discharged the same day."
+      },
+      {
+        "item": "割合",
+        "value": "14%",
+        "source": "Three of 22 men (14%; 95% CI: 2.9-34.9) died within 30 days."
+      },
+      {
+        "item": "割合",
+        "value": "55%",
+        "source": "At least one complication occurred in 12 men (55%; 95% CI: 32.2-75.6) and a grade 3 or higher complication in 5 (23%; 95% CI: 7.8-45.4)."
+      },
+      {
+        "item": "割合",
+        "value": "23%",
+        "source": "At least one complication occurred in 12 men (55%; 95% CI: 32.2-75.6) and a grade 3 or higher complication in 5 (23%; 95% CI: 7.8-45.4)."
+      },
+      {
+        "item": "95%信頼区間",
+        "value": "95% CI: 2",
+        "source": "Three of 22 men (14%; 95% CI: 2.9-34.9) died within 30 days."
+      },
+      {
+        "item": "95%信頼区間",
+        "value": "95% CI: 32",
+        "source": "At least one complication occurred in 12 men (55%; 95% CI: 32.2-75.6) and a grade 3 or higher complication in 5 (23%; 95% CI: 7.8-45.4)."
+      },
+      {
+        "item": "95%信頼区間",
+        "value": "95% CI: 7",
+        "source": "At least one complication occurred in 12 men (55%; 95% CI: 32.2-75.6) and a grade 3 or higher complication in 5 (23%; 95% CI: 7.8-45.4)."
+      },
+      {
+        "item": "95%信頼区間",
+        "value": "95% CI: 63",
+        "source": "Overall survival was 86.4% (95% CI: 63.0-95.1) at 30 days, 77.3% (95% CI: 53.7-89.8) at 1 year, and 67.0% (95% CI: 42.7-82.8) at 2 years."
+      },
+      {
+        "item": "95%信頼区間",
+        "value": "95% CI: 53",
+        "source": "Overall survival was 86.4% (95% CI: 63.0-95.1) at 30 days, 77.3% (95% CI: 53.7-89.8) at 1 year, and 67.0% (95% CI: 42.7-82.8) at 2 years."
+      },
+      {
+        "item": "95%信頼区間",
+        "value": "95% CI: 42",
+        "source": "Overall survival was 86.4% (95% CI: 63.0-95.1) at 30 days, 77.3% (95% CI: 53.7-89.8) at 1 year, and 67.0% (95% CI: 42.7-82.8) at 2 years."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43151123/",
+    "doi_url": "https://doi.org/10.21037/tau-2026-0755",
+    "created_at": "2026-12-09T05:39:50.272292+00:00"
+  },
+  {
     "pmid": "43148183",
     "doi": "10.1088/2057-1976/aecad8",
     "category": "カテーテル新技術",
