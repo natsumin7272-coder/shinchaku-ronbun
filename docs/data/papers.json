@@ -1,5 +1,283 @@
 [
   {
+    "pmid": "43157267",
+    "doi": "10.1039/d6ra05389k",
+    "category": "尿路結石・メタボローム",
+    "title_en": "Using an ionic liquid catalyst for the synthesis of benzimidazole derivatives and in vitro assessment of their anti-urolithiasis and hemocompatibility activity.",
+    "title_ja": "",
+    "authors": "Abd Ali Abd Al Hussain Hutham, Hanoon Haitham Dalol, Al-Saadi Narjis Hadi",
+    "journal": "RSC advances",
+    "publication_date": "2026-12-08",
+    "entry_date": "2026-12-09",
+    "study_design": "in vitro研究",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "尿路結石・メタボロームに関連し、特に「urolithiasis」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [
+      "urolithiasis"
+    ],
+    "abstract_en": "In this study, an ionic liquid served as an eco-friendly, efficient, reusable, and bifunctional catalyst for the synthesis of benzimidazole derivatives (H1-H10) via conventional and microwave methods. The catalyst provided high yields, short reaction times, easy product isolation, and excellent reusability with minor reduction in catalytic activity, offering notable economic benefits in organic synthesis. The catalyst was fully characterized by FT-IR, (1H,13C) NMR, mass spectrometry, SEM, EDX, and TGA, whereas the structures of the benzimidazole derivatives were confirmed using melting point determination, FT-IR, (1H, 13C) NMR, and MS techniques. Selected compounds (H5, H8, H9, and H10) were evaluated for their in vitro anti-urolithiasis activity. The compounds H5 and H10 showed potential inhibitory effects against stone formation at different concentrations. Compound H5 exhibited at 200 and 250 µg mL-1 the highest nucleation inhibition, while H10 showed aggregation inhibition comparable to the reference drug cystone at 200 and 250 µg mL-1. Moreover, hemocompatibility assays on human red blood cells showed low hemolytic activity for the tested compounds, indicating favorable biocompatibility and promising potential for biomedical applications.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43157267/",
+    "doi_url": "https://doi.org/10.1039/d6ra05389k",
+    "created_at": "2026-12-10T09:30:58.612173+00:00"
+  },
+  {
+    "pmid": "43159990",
+    "doi": "10.1016/j.ymgme.2026.110747",
+    "category": "尿路結石・メタボローム",
+    "title_en": "Clinical and biochemical footprints of purine and pyrimidine metabolism disorders: a dyadic nomenclature approach.",
+    "title_ja": "",
+    "authors": "Shchelochkov Oleg, Haines Shannon, Ferreira Carlos R, Blau Nenad",
+    "journal": "Molecular genetics and metabolism",
+    "publication_date": "2026-12-03",
+    "entry_date": "2026-12-09",
+    "study_design": "動物実験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "尿路結石・メタボロームに関連し、特に「urolithiasis」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [
+      "urolithiasis"
+    ],
+    "abstract_en": "Disorders of purine and pyrimidine metabolism are a heterogeneous group of inherited metabolic diseases involving nucleotide synthesis, salvage, degradation, transport, and drug metabolism. Their recognition is often difficult because clinical manifestations are broad, multisystemic, and overlap with more common neurologic, renal, hematologic, immunologic, and developmental conditions. The curated set comprised 42 disorders represented by 40 genes, including 15 disorders of pyrimidine metabolism, 25 disorders of purine metabolism, and 2 disorders spanning purine and pyrimidine metabolism. After excluding entries annotated as having no clinical significance, pyrimidine disorders accounted for 117 symptom mentions and 98 unique symptoms; neurologic manifestations predominated (31/117, 26.5%), followed by dysmorphic (19/117, 16.2%) and hematologic findings (14/117, 12.0%). Purine disorders accounted for 126 symptom mentions and 108 unique symptoms, with neurologic involvement again most frequent (32/126, 25.4%), followed by dysmorphic (21/126, 16.7%), ophthalmologic (13/126, 10.3%), and renal/genitourinary findings (18/126, 14.3%). The two PRPS1-related cross-pathway disorders accounted for 18 symptom mentions and 15 unique symptoms, dominated by neurologic (9/18, 50.0%), auditory (3/18, 16.7%), and ophthalmologic findings (2/18, 11.1%). Across all categories, recurrent themes included neurodevelopmental impairment, seizures, movement disorders, dysmorphism, immunodeficiency, anemia, crystalluria, urolithiasis, and pharmacogenetic toxicity. Several disorders are clinically actionable, including uridine-responsive CAD and UMPS deficiencies, immune defects such as ADA and PNP deficiencies, urate/crystal disorders such as APRT and XDH deficiencies and PRPS1 superactivity, and DPYD, TPMT, and NUDT15 pharmacogenetic conditions. Pairing clinical footprints with biochemical signatures may improve diagnostic orientation, support targeted metabolomic and molecular testing, and facilitate earlier recognition of treatable nucleotide metabolism disorders.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "割合",
+        "value": "26.5%",
+        "source": "After excluding entries annotated as having no clinical significance, pyrimidine disorders accounted for 117 symptom mentions and 98 unique symptoms; neurologic manifestations predominated (31/117, 26.5%), followed by dysmorphic (19/117, 16.2%) and hematologic findings (14/117, 12.0%)."
+      },
+      {
+        "item": "割合",
+        "value": "16.2%",
+        "source": "After excluding entries annotated as having no clinical significance, pyrimidine disorders accounted for 117 symptom mentions and 98 unique symptoms; neurologic manifestations predominated (31/117, 26.5%), followed by dysmorphic (19/117, 16.2%) and hematologic findings (14/117, 12.0%)."
+      },
+      {
+        "item": "割合",
+        "value": "12.0%",
+        "source": "After excluding entries annotated as having no clinical significance, pyrimidine disorders accounted for 117 symptom mentions and 98 unique symptoms; neurologic manifestations predominated (31/117, 26.5%), followed by dysmorphic (19/117, 16.2%) and hematologic findings (14/117, 12.0%)."
+      },
+      {
+        "item": "割合",
+        "value": "25.4%",
+        "source": "Purine disorders accounted for 126 symptom mentions and 108 unique symptoms, with neurologic involvement again most frequent (32/126, 25.4%), followed by dysmorphic (21/126, 16.7%), ophthalmologic (13/126, 10.3%), and renal/genitourinary findings (18/126, 14.3%)."
+      },
+      {
+        "item": "割合",
+        "value": "16.7%",
+        "source": "Purine disorders accounted for 126 symptom mentions and 108 unique symptoms, with neurologic involvement again most frequent (32/126, 25.4%), followed by dysmorphic (21/126, 16.7%), ophthalmologic (13/126, 10.3%), and renal/genitourinary findings (18/126, 14.3%)."
+      },
+      {
+        "item": "割合",
+        "value": "10.3%",
+        "source": "Purine disorders accounted for 126 symptom mentions and 108 unique symptoms, with neurologic involvement again most frequent (32/126, 25.4%), followed by dysmorphic (21/126, 16.7%), ophthalmologic (13/126, 10.3%), and renal/genitourinary findings (18/126, 14.3%)."
+      },
+      {
+        "item": "割合",
+        "value": "14.3%",
+        "source": "Purine disorders accounted for 126 symptom mentions and 108 unique symptoms, with neurologic involvement again most frequent (32/126, 25.4%), followed by dysmorphic (21/126, 16.7%), ophthalmologic (13/126, 10.3%), and renal/genitourinary findings (18/126, 14.3%)."
+      },
+      {
+        "item": "割合",
+        "value": "50.0%",
+        "source": "The two PRPS1-related cross-pathway disorders accounted for 18 symptom mentions and 15 unique symptoms, dominated by neurologic (9/18, 50.0%), auditory (3/18, 16.7%), and ophthalmologic findings (2/18, 11.1%)."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43159990/",
+    "doi_url": "https://doi.org/10.1016/j.ymgme.2026.110747",
+    "created_at": "2026-12-10T09:31:01.436402+00:00"
+  },
+  {
+    "pmid": "43160285",
+    "doi": "10.1016/j.hrthm.2026.11.046",
+    "category": "カテーテル新技術",
+    "title_en": "Comparative Thermal Effects of Single Shot Pulsed Field Ablation Systems using a Thermochromic Hydrogel.",
+    "title_ja": "",
+    "authors": "Gill Jaspal Singh, Saija Carlo, Sagar Viral A, Zuberi Zia, Bajpai Abhay, Rhode Kawal, Leung Lisa W M, Gallagher Mark M",
+    "journal": "Heart rhythm",
+    "publication_date": "2026-12-09",
+    "entry_date": "2026-12-09",
+    "study_design": "動物実験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「hydrogel」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [
+      "hydrogel"
+    ],
+    "abstract_en": "BACKGROUND: Pulse-field ablation (PFA) is regarded as a non-thermal ablation modality, but there is an increasing appreciation of complications, such as cerebrovascular events and phrenic nerve injury, that could be related to thermal effects.\nOBJECTIVES: Assess the thermal footprints achieving 50oC and 60oC from PFA application using a thermochromic hydrogel.\nMETHODS: The hydrogel undergoes permanent colour change when a target temperature is reached allowing direct visualisation of the surface thermal footprint and depth. Applications using a variable loop circular catheter (VP), circular over-the-wire catheter (PS) and pentaspline catheter (FP) were performed. Protocols included single and stacked applications with variation of force, irrigation, and voltage. The hydrogel footprints were analysed en-face and by section using digital image analysis.\nRESULTS: All 3 PFA catheters tested had significant thermal footprints as assessed by the hydrogel. On the 50oC hydrogel, the VP catheter had the largest mean surface footprint (146.6mm2) and thermal depth (1.42mm) compared to the other two catheters (PS 60.7mm2 & 0.73mm, FP 29.8mm2 & 1.05mm). Increasing irrigation showed a trend to reduce thermal footprint but did not achieve statistical significance. Increasing voltage increased thermal footprint, but increasing force had negligible effect. Stacked applications incrementally increased thermal footprint and depth in all catheters. Thermal depths of up to 2.4mm were observed on the 60oC hydrogel.\nCONCLUSIONS: There are detectable thermal footprints in all the systems tested. Temperatures exceeding 60oC have been demonstrated.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43160285/",
+    "doi_url": "https://doi.org/10.1016/j.hrthm.2026.11.046",
+    "created_at": "2026-12-10T09:31:05.063822+00:00"
+  },
+  {
+    "pmid": "43159143",
+    "doi": "10.34067/KID.0000001493",
+    "category": "カテーテル新技術",
+    "title_en": "Biofilm and NET-like Structures on Removed Peritoneal Dialysis Catheter Infected with Mycobacterium abscessus subsp. Abscessus: A Case Report.",
+    "title_ja": "",
+    "authors": "Shibata Naoko, Kato Ai, Maarif Athok Shofiudin, Takata Miyako, Iwabuchi Seiei, Hashimoto Mariko, Tsutsumi Ryotaro, Oshima Yoichi, Yoshida Ryuto, Kumagai Kosuke, Horie Takashi, Namkoong Ho, Ryuzaki Munekazu, Komatsu Motoaki, Yoshifuji Ayumi",
+    "journal": "Kidney360",
+    "publication_date": "2026-12-09",
+    "entry_date": "2026-12-09",
+    "study_design": "動物実験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "Peritoneal dialysis (PD) catheter-related infections caused by non-tuberculous mycobacteria (NTM) are uncommon but often difficult to treat because of intrinsic antimicrobial resistance and biofilm formation. Here, we report a case of PD catheter tunnel infection caused by Mycobacterium abscessus subsp. abscessus in an 82-year-old man undergoing combined PD and hemodialysis therapy. The patient developed persistent erythema and purulent discharge at the PD catheter exit site that did not respond to empirical antibiotic therapy. Acid-fast staining and mycobacterial culture identified M. abscessus subsp. abscessus. Because of persistent local infection, the PD catheter was removed, and prolonged multidrug antimicrobial therapy was administered, which resulted in complete clinical resolution without recurrence. We performed confocal immunofluorescence microscopy and scanning electron microscopy (SEM) to characterize biofilm-like structures on the explanted catheter. Confocal immunofluorescence microscopy demonstrated that extracellular DNA colocalized with CD177, a neutrophil marker, and with neutrophil extracellular traps (NETs) -associated markers Cit-H3 and MPO within the catheter-associated biofilm-like structures. Consistent with these findings, SEM revealed dense biofilm-like structures on the catheter surface, including clusters of bacillus-like structures and neutrophil-like cells associated with web-like extracellular structures suggestive of NETs. These findings suggest that NET-like structures may contribute to the persistence and refractoriness of PD catheter-associated NTM infections.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43159143/",
+    "doi_url": "https://doi.org/10.34067/KID.0000001493",
+    "created_at": "2026-12-10T09:31:08.562153+00:00"
+  },
+  {
+    "pmid": "43159067",
+    "doi": "10.1001/jamadermatol.2026.5234",
+    "category": "カテーテル新技術",
+    "title_en": "Extended Ertapenem for Recalcitrant Hidradenitis Suppurativa.",
+    "title_ja": "",
+    "authors": "Do Huongly K, Tan Isabella J, Trenholm Isabel M, Wang Wei-Ting, Su Chang, Cohen Steven R",
+    "journal": "JAMA dermatology",
+    "publication_date": "2026-12-09",
+    "entry_date": "2026-12-09",
+    "study_design": "コホート研究",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "IMPORTANCE: Current guidelines recommend 6-week ertapenem courses for refractory hidradenitis suppurativa (HS), but rapid recurrence at this duration has been observed. In prior research, HS-Physician Global Assessment (HS-PGA) improved significantly with durable responses; however, optimization of ertapenem efficacy and durability, including repeat courses in previously exposed patients, remains uncertain.\nOBJECTIVE: To evaluate clinical outcomes of extended (≥16 weeks) intravenous ertapenem therapy for recalcitrant HS.\nDESIGN, SETTING, AND PARTICIPANTS: This was a cohort study of patients with HS who completed an extended ertapenem therapy course at a dedicated academic HS center between October 2023 and April 2026.\nEXPOSURES: Intravenous ertapenem, 1 g daily, self-administered via peripherally inserted central catheter for at least 16 weeks.\nMAIN OUTCOMES AND MEASURES: Disease severity by HS-PGA, International Hidradenitis Suppurativa Severity Score (IHS4) and numerical rating scale for pain (NRS-Pain); Hidradenitis Suppurativa Clinical Response (HiSCR-50) and IHS4 response (IHS4-55); inflammatory markers; and cultures with antimicrobial susceptibility testing.\nRESULTS: Among 57 patients (mean [SD] age, 34.5 [9.6] years; 26 [45.6%] female), mean (SD) HS-PGA decreased from 4.1 (0.9) to 2.0 (1.2) at end of course (difference, -2.1; 95% CI, -2.5 to -1.7; P < .001) and was 2.1 (1.0) (difference, -1.9; 95% CI, -2.3 to -1.6; P < .001) at posttherapy follow-up. Mean (SD) NRS-Pain decreased from 5.1 (3.1) to 1.5 (2.1), and all inflammatory markers declined significantly. A HS-PGA grade reduction of at least 2 occurred in 35 of 57 patients (61.4%). HiSCR-50 was achieved by 46 of 56 patients (82.1%) and IHS4-55 by 46 of 57 patients (80.7%); 45 of 46 HiSCR-50 responders (97.8%) maintained response at follow-up. Both ertapenem-naive and ertapenem-experienced subgroups improved significantly from baseline in HS-PGA and pain. No carbapenem-nonsusceptible isolate was detected at baseline; 8 of 49 patients with postbaseline cultures (16.3%) had at least 1 isolate, predominantly Pseudomonas aeruginosa, and acquired ertapenem-specific resistance was limited to a single isolate.\nCONCLUSIONS AND RELEVANCE: In the cohort study, extended intravenous ertapenem was associated with clinically meaningful, durable reductions in HS severity, pain, and inflammation, in both ertapenem-naive and ertapenem-experienced patients. Carbapenem nonsusceptibility was uncommon and predominantly involved organisms outside ertapenem's spectrum; microbiologic surveillance remains warranted.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "対象数",
+        "value": "57 patients",
+        "source": "RESULTS: Among 57 patients (mean [SD] age, 34.5 [9.6] years; 26 [45.6%] female), mean (SD) HS-PGA decreased from 4.1 (0.9) to 2.0 (1.2) at end of course (difference, -2.1; 95% CI, -2.5 to -1.7; P < .001) and was 2.1 (1.0) (difference, -1.9; 95% CI, -2.3 to -1.6; P < .001) at posttherapy follow-up."
+      },
+      {
+        "item": "対象数",
+        "value": "56 patients",
+        "source": "HiSCR-50 was achieved by 46 of 56 patients (82.1%) and IHS4-55 by 46 of 57 patients (80.7%); 45 of 46 HiSCR-50 responders (97.8%) maintained response at follow-up."
+      },
+      {
+        "item": "対象数",
+        "value": "49 patients",
+        "source": "No carbapenem-nonsusceptible isolate was detected at baseline; 8 of 49 patients with postbaseline cultures (16.3%) had at least 1 isolate, predominantly Pseudomonas aeruginosa, and acquired ertapenem-specific resistance was limited to a single isolate."
+      },
+      {
+        "item": "割合",
+        "value": "45.6%",
+        "source": "RESULTS: Among 57 patients (mean [SD] age, 34.5 [9.6] years; 26 [45.6%] female), mean (SD) HS-PGA decreased from 4.1 (0.9) to 2.0 (1.2) at end of course (difference, -2.1; 95% CI, -2.5 to -1.7; P < .001) and was 2.1 (1.0) (difference, -1.9; 95% CI, -2.3 to -1.6; P < .001) at posttherapy follow-up."
+      },
+      {
+        "item": "割合",
+        "value": "95%",
+        "source": "RESULTS: Among 57 patients (mean [SD] age, 34.5 [9.6] years; 26 [45.6%] female), mean (SD) HS-PGA decreased from 4.1 (0.9) to 2.0 (1.2) at end of course (difference, -2.1; 95% CI, -2.5 to -1.7; P < .001) and was 2.1 (1.0) (difference, -1.9; 95% CI, -2.3 to -1.6; P < .001) at posttherapy follow-up."
+      },
+      {
+        "item": "割合",
+        "value": "61.4%",
+        "source": "A HS-PGA grade reduction of at least 2 occurred in 35 of 57 patients (61.4%)."
+      },
+      {
+        "item": "割合",
+        "value": "82.1%",
+        "source": "HiSCR-50 was achieved by 46 of 56 patients (82.1%) and IHS4-55 by 46 of 57 patients (80.7%); 45 of 46 HiSCR-50 responders (97.8%) maintained response at follow-up."
+      },
+      {
+        "item": "割合",
+        "value": "80.7%",
+        "source": "HiSCR-50 was achieved by 46 of 56 patients (82.1%) and IHS4-55 by 46 of 57 patients (80.7%); 45 of 46 HiSCR-50 responders (97.8%) maintained response at follow-up."
+      },
+      {
+        "item": "割合",
+        "value": "97.8%",
+        "source": "HiSCR-50 was achieved by 46 of 56 patients (82.1%) and IHS4-55 by 46 of 57 patients (80.7%); 45 of 46 HiSCR-50 responders (97.8%) maintained response at follow-up."
+      },
+      {
+        "item": "割合",
+        "value": "16.3%",
+        "source": "No carbapenem-nonsusceptible isolate was detected at baseline; 8 of 49 patients with postbaseline cultures (16.3%) had at least 1 isolate, predominantly Pseudomonas aeruginosa, and acquired ertapenem-specific resistance was limited to a single isolate."
+      },
+      {
+        "item": "P値",
+        "value": "P < .001",
+        "source": "RESULTS: Among 57 patients (mean [SD] age, 34.5 [9.6] years; 26 [45.6%] female), mean (SD) HS-PGA decreased from 4.1 (0.9) to 2.0 (1.2) at end of course (difference, -2.1; 95% CI, -2.5 to -1.7; P < .001) and was 2.1 (1.0) (difference, -1.9; 95% CI, -2.3 to -1.6; P < .001) at posttherapy follow-up."
+      },
+      {
+        "item": "95%信頼区間",
+        "value": "95% CI, -2",
+        "source": "RESULTS: Among 57 patients (mean [SD] age, 34.5 [9.6] years; 26 [45.6%] female), mean (SD) HS-PGA decreased from 4.1 (0.9) to 2.0 (1.2) at end of course (difference, -2.1; 95% CI, -2.5 to -1.7; P < .001) and was 2.1 (1.0) (difference, -1.9; 95% CI, -2.3 to -1.6; P < .001) at posttherapy follow-up."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43159067/",
+    "doi_url": "https://doi.org/10.1001/jamadermatol.2026.5234",
+    "created_at": "2026-12-10T09:31:12.124010+00:00"
+  },
+  {
+    "pmid": "43158723",
+    "doi": "10.1007/s00203-026-05322-6",
+    "category": "カテーテル新技術",
+    "title_en": "Urinary tract infections: from clinical challenges to future treatment strategies.",
+    "title_ja": "",
+    "authors": "Surya C S, Saraswathy Manju",
+    "journal": "Archives of microbiology",
+    "publication_date": "2026-12-09",
+    "entry_date": "2026-12-09",
+    "study_design": "動物実験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「microbiome」の観点から確認価値があります。",
+    "relevance_score": 3,
+    "keywords": [
+      "microbiome"
+    ],
+    "abstract_en": "Urinary tract infections (UTIs) are among the most prevalent infectious diseases, predominantly affecting women due to anatomical and age related physiological factors. Although most UTIs are caused by bacterial pathogens, particularly Escherichia coli, their management is increasingly challenged by antimicrobial resistance, biofilm formation, and recurrent infections. Conventional oral antibiotic therapy may be limited by systemic side effects, variable drug exposure at the site of infection, disruption of the commensal microbiome, and the emergence of multidrug resistant pathogens, ultimately affecting treatment outcomes and patient quality of life. Intravesical drug delivery (IDD) has emerged as a promising localized approach that enables direct administration of therapeutics into the bladder. However, its clinical application is constrained by the need for catheterization, which may cause discomfort and increase the risk of complications. The current review focuses the major clinical challenges associated with UTIs and highlights the need for advanced localized treatment strategies, particularly mucoadhesive formulations capable of prolonging bladder residence and providing controlled release of therapeutics. The review also discusses the potential of antibacterial ionic liquids and antimicrobial peptides as alternative or complementary approaches to conventional antibiotic therapy.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43158723/",
+    "doi_url": "https://doi.org/10.1007/s00203-026-05322-6",
+    "created_at": "2026-12-10T09:31:15.855936+00:00"
+  },
+  {
     "pmid": "43152876",
     "doi": "10.1007/s00345-026-06975-0",
     "category": "尿道カテーテル閉塞",
