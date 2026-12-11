@@ -1,5 +1,340 @@
 [
   {
+    "pmid": "43168408",
+    "doi": "",
+    "category": "尿路結石・細菌叢",
+    "title_en": "[Akkermansia muciniphila and its role in the pathogenesis and prevention of urolithiasis].",
+    "title_ja": "",
+    "authors": "Sergeev V V, Pavlov V N, Medvedev V L, Gazizullina G R, Churbakov V V",
+    "journal": "Urologiia (Moscow, Russia : 1999)",
+    "publication_date": "2026-11-01",
+    "entry_date": "2026-12-11",
+    "study_design": "ランダム化比較試験／臨床試験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "尿路結石・細菌叢に関連し、特に「urolithiasis、microbiome、microbiota」の観点から確認価値があります。",
+    "relevance_score": 3,
+    "keywords": [
+      "urolithiasis",
+      "microbiome",
+      "microbiota"
+    ],
+    "abstract_en": "Urolithiasis remains one of the most common and recurrent urological diseases, with a steadily increasing incidence. Current concepts of the pathogenesis of urolithiasis extend beyond local disturbances of calcium and oxalate metabolism and include systemic inflammation, impaired intestinal barrier function, and gut microbiota dysbiosis. Particular attention has been focused on Akkermansia muciniphila, a Gram-negative anaerobic bacterium capable of degrading mucin, strengthening epithelial tight junctions, attenuating inflammatory responses, and modulating oxalate and uric acid metabolism. This review summarizes experimental and clinical evidence demonstrating a reduction in proinflammatory cytokine expression of up to 45% (p<0.01), increased expression of tight junction proteins, and normalization of gut microbial composition following administration of A. muciniphila in various models. The results of a phase I clinical trial confirming the safety and metabolic efficacy of pasteurized A. muciniphila in overweight individuals are also discussed. The potential of A. muciniphila as a next-generation probiotic and postbiotic is considered, together with the need for further multicenter studies incorporating metagenomic and metabolomic analyses and personalized approaches to microbiome-targeted therapy for urolithiasis.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "割合",
+        "value": "45%",
+        "source": "This review summarizes experimental and clinical evidence demonstrating a reduction in proinflammatory cytokine expression of up to 45% (p<0.01), increased expression of tight junction proteins, and normalization of gut microbial composition following administration of A."
+      },
+      {
+        "item": "P値",
+        "value": "p<0.01",
+        "source": "This review summarizes experimental and clinical evidence demonstrating a reduction in proinflammatory cytokine expression of up to 45% (p<0.01), increased expression of tight junction proteins, and normalization of gut microbial composition following administration of A."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43168408/",
+    "doi_url": "",
+    "created_at": "2026-12-11T10:53:53.519875+00:00"
+  },
+  {
+    "pmid": "43167798",
+    "doi": "10.1186/s13256-026-06538-2",
+    "category": "カテーテル新技術",
+    "title_en": "Klebsiella pneumoniae-associated prostatic and bilateral seminal vesicle abscesses: a case report.",
+    "title_ja": "",
+    "authors": "Zhu Hangli, Tang Jianguo, Xu Guangyang",
+    "journal": "Journal of medical case reports",
+    "publication_date": "2026-09-22",
+    "entry_date": "2026-12-11",
+    "study_design": "横断研究",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "BACKGROUND: Prostatic abscess is uncommon and potentially life-threatening. Simultaneous involvement of the prostate and both seminal vesicles is particularly rare.\nCASE PRESENTATION: A 79-year-old Chinese man with poorly controlled type 2 diabetes mellitus, benign prostatic hyperplasia, and prostatic calcification presented with fever and altered mental status. The treating team diagnosed septic shock and acute kidney injury requiring continuous renal replacement therapy (CRRT). Initial plasma glucose was 19.51 mmol/L and HbA1c was 12.9%. Blood and urine cultures obtained after a single intravenous dose of ceftriaxone were negative. Contrast-enhanced pelvic computed tomography showed a 26-mm prostatic abscess, multiple fluid collections involving both seminal vesicles, and surrounding pelvic inflammatory changes. Transrectal ultrasound-guided prostatic drainage was followed by transperineal catheter drainage of the seminal vesicle collections. Microbiological rapid on-site evaluation (M-ROSE) of the prostatic aspirate using a conventional Gram-stained smear showed Gram-negative bacilli, providing rapid preliminary microbiological evidence. Klebsiella pneumoniae was isolated from the prostatic abscess aspirate and seminal vesicle drainage fluid. The laboratory reported an extended-spectrum beta-lactamase-negative isolate resistant to ampicillin but susceptible to the other reported agents, including meropenem and levofloxacin. Given persistent septic shock, ongoing clinical deterioration after the initial ceftriaxone dose, and the M-ROSE finding, empirical therapy was broadened to meropenem while culture and susceptibility results were pending. When susceptibility results were reported on July 16, 2025, therapy was de-escalated to intravenous levofloxacin. His clinical and laboratory findings improved, CRRT was discontinued, and he was discharged in stable condition with a 14-day course of oral levofloxacin 0.5 g once daily.\nCONCLUSIONS: Because blood and urine cultures were obtained after ceftriaxone administration, prior antibiotic exposure may have reduced culture yield. This case highlights the value of early cross-sectional imaging, direct microbiological sampling of drainage material, prompt source control, and susceptibility-guided antimicrobial de-escalation in severe deep genitourinary infection.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "割合",
+        "value": "12.9%",
+        "source": "Initial plasma glucose was 19.51 mmol/L and HbA1c was 12.9%."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43167798/",
+    "doi_url": "https://doi.org/10.1186/s13256-026-06538-2",
+    "created_at": "2026-12-11T10:54:10.756911+00:00"
+  },
+  {
+    "pmid": "43163556",
+    "doi": "10.1093/jscr/rjag1137",
+    "category": "尿道カテーテル閉塞",
+    "title_en": "Bridge-to-surgery colonic stenting and curative-intent laparoscopic colectomy in a 104-year-old woman: a case report.",
+    "title_ja": "",
+    "authors": "Nishimori Hidefumi, Hirama Tomomi, Sawada Takeshi, Miura Hideharu, Ohno Keisuke, Kashiwagi Kiyoteru, Kihara Chikashi, Okada Kuniaki, Yajima Tomomi, Hata Fumitake",
+    "journal": "Journal of surgical case reports",
+    "publication_date": "2026-12-01",
+    "entry_date": "2026-12-10",
+    "study_design": "動物実験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "尿道カテーテル閉塞に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "A 104-year-old woman was referred to our hospital with vomiting and abdominal distension. Computed tomography (CT) revealed marked bowel dilatation with partial pneumatosis intestinalis, and obstructive sigmoid colon cancer was diagnosed. Because abdominal findings, inflammatory markers, and CT did not suggest perforation, peritonitis, or irreversible bowel ischemia, an uncovered self-expandable metallic colonic stent was placed as a bridge-to-surgery. The obstruction was promptly relieved, and her general condition was evaluated. Thirteen days later, she underwent laparoscopic sigmoid colectomy with D1 lymph node dissection under general anesthesia. Pathological examination revealed stage IIA tubular adenocarcinoma. Although postoperative neurogenic bladder and pyuria required temporary urinary catheter reinsertion and pharmacologic treatment, the symptoms improved. At 16 months after surgery, blood tests and CT scan performed during hospitalization for heart failure showed no recurrence. She died of age-related decline more than 2 years after surgery.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43163556/",
+    "doi_url": "https://doi.org/10.1093/jscr/rjag1137",
+    "created_at": "2026-12-11T10:53:50.346502+00:00"
+  },
+  {
+    "pmid": "43166574",
+    "doi": "10.1016/j.actbio.2026.12.029",
+    "category": "カテーテル新技術",
+    "title_en": "Fluorophenoxy-Substituted Poly[bis(octafluoropentoxy) phosphazene] Coatings for Blood-Contacting Medical Devices with Enhanced Antimicrobial and Antithrombogenic Properties.",
+    "title_ja": "",
+    "authors": "Parker Myddelton C, Gregorits Bryan M, Wu Yi, Chen Chen, Yeager Eric, Martinez Isabel, Lancaster Meghan L, Schmiedt Chad, Handa Hitesh, Allcock Harry R, Siedlecki Christopher A, Xu Li-Chong",
+    "journal": "Acta biomaterialia",
+    "publication_date": "2026-12-10",
+    "entry_date": "2026-12-10",
+    "study_design": "動物実験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「coating」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [
+      "coating"
+    ],
+    "abstract_en": "Blood-contacting cardiovascular catheters are susceptible to thrombus formation and microbial infection. To address this ever-persistent challenge, we developed multifunctional polyphosphazene coatings (termed LS02 and LS03) for polyurethane (PU) catheters, which are created by incorporating antimicrobial fluorophenoxy-substituted side groups into cross-linkable poly[bis(octafluoropentoxy) phosphazene] (X-OFP) backbones. This approach adds robust antimicrobial capabilities to the strong mechanical and hemocompatible foundation of the previously established X-OFP. The coatings were evaluated for surface properties, bacterial adhesion and biofilm formation, hemocompatibility, and protein adsorption. All fluorinated polyphosphazenes (PP) coatings exhibited favorable cytocompatibility and nonhemolytic properties while reducing plasma coagulation, platelet activation, and fibrinogen adsorption compared with bare PU catheters. LS02 and LS03 showed the greatest reduction in fibrinogen adsorption and fibrinogen-surface interaction forces. Specifically, the new coatings significantly reduced adhesion and biofilm formation of P. aeruginosa and S. aureus. LS02 reduced bacterial adhesion by 98.4% and 78.7% for P. aeruginosa and S. aureus, respectively. Under 7-day dynamic flow conditions in a CDC (the Center for Disease Control) biofilm reactor, LS02 reduced biofilm bacteria by 99.8% and 98.6% against P. aeruginosa and S. aureus, respectively. A 7-day rabbit implantation study further demonstrated that fluorinated PP coatings, especially LS02, substantially reduced thrombus formation without significant adverse changes in circulating blood cell profiles. Overall, fluorophenoxy-substituted X-OFP (LS02 and LS03) coatings provide promising thromboresistant and infection-resistant coatings for blood-contacting cardiovascular catheters. STATEMENT OF SIGNIFICANCE: Biomaterial-associated thrombosis and microbial infection are major complications of blood-contacting medical devices. Here, we developed multifunctional fluorinated polyphosphazene coatings, LS02 and LS03, based on a crosslinkable poly[bis(octafluoropentoxy)phosphazene] (X-OFP) platform. Both coatings exhibited favorable cytocompatibility and hemocompatibility, significantly reducing plasma coagulation, platelet activation, and fibrinogen adsorption compared with bare polyurethane catheters. They also demonstrated antibacterial and antibiofilm activities against Pseudomonas aeruginosa and Staphylococcus aureus. Furthermore, 7-day rabbit implantation demonstrated substantial reductions in thrombus formation. These findings demonstrate that fluorophenoxy substitution is a promising strategy for introducing antibacterial functionality while maintaining the favorable hemocompatibility and mechanical properties of the X-OFP coating platform, offering a potential approach for developing blood-contacting medical devices with combined antithrombotic and antimicrobial properties.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "割合",
+        "value": "98.4%",
+        "source": "LS02 reduced bacterial adhesion by 98.4% and 78.7% for P."
+      },
+      {
+        "item": "割合",
+        "value": "78.7%",
+        "source": "LS02 reduced bacterial adhesion by 98.4% and 78.7% for P."
+      },
+      {
+        "item": "割合",
+        "value": "99.8%",
+        "source": "Under 7-day dynamic flow conditions in a CDC (the Center for Disease Control) biofilm reactor, LS02 reduced biofilm bacteria by 99.8% and 98.6% against P."
+      },
+      {
+        "item": "割合",
+        "value": "98.6%",
+        "source": "Under 7-day dynamic flow conditions in a CDC (the Center for Disease Control) biofilm reactor, LS02 reduced biofilm bacteria by 99.8% and 98.6% against P."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43166574/",
+    "doi_url": "https://doi.org/10.1016/j.actbio.2026.12.029",
+    "created_at": "2026-12-11T10:53:57.454291+00:00"
+  },
+  {
+    "pmid": "43163441",
+    "doi": "10.1155/ijm/7991785",
+    "category": "カテーテル新技術",
+    "title_en": "Antibiofilm Properties of Mentha piperita Essential Oils Loaded in Chitosan Hydrogel Against Acinetobacter baumannii on a Catheter Surface.",
+    "title_ja": "",
+    "authors": "Shakib Pegah, Ashrafi Behnam, Rezaei Faranak, Rashidipour Marzieh, Marzban Abdolrazagh, Delfani Somayeh",
+    "journal": "International journal of microbiology",
+    "publication_date": "2026-01-01",
+    "entry_date": "2026-12-10",
+    "study_design": "動物実験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「hydrogel、coating」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [
+      "hydrogel",
+      "coating"
+    ],
+    "abstract_en": "BACKGROUND: Acinetobacter baumannii biofilms on medical devices, particularly catheters, are a major cause of healthcare-associated infections. The emergence of multidrug-resistant strains has limited conventional antibiotic therapy, creating an urgent need for alternative antibiofilm strategies.\nAIM: This study aimed to evaluate the antibiofilm properties of Mentha piperita essential oils (MPEOs) loaded into chitosan hydrogel (CHG) against A. baumannii on catheter surfaces and to assess the mutagenic potential of the formulation.\nMETHODS: We synthesized the MPEO-CHG nanoformulation through ionic gelation, confirming its physical properties by scanning electron microscopy (SEM) and differential scanning calorimetry (DSC). Testing against Acinetobacter baumannii ATCC 19606 compared the antibacterial and antibiofilm responses of this formulation with free CHG. Following CLSI protocols, we performed broth microdilution to record minimum inhibitory concentration (MIC), minimum bactericidal concentration (MBC), and minimum biofilm inhibitory concentration (MBIC) values. Bacterial attachment on silicone catheter sections was tracked using viable colony counts alongside safranin staining, while real-time PCR measured changes in biofilm-associated protein (bap) gene expression. Mutagenicity was screened via the standard Ames test on Salmonella typhimurium TA100, checking revertant colony counts with and without S9 metabolic activation.\nRESULTS: Against A. baumannii, MPEO-CHG gave an MIC of 312 μg/mL and an MBC of 1250 μg/mL. Biofilm inhibition differed markedly between formulations: MPEO-CHG reached an MBIC of 270 μg/mL, whereas free CHG required 740 μg/mL for the same endpoint-roughly a 2.7-fold improvement. At 400 μg/mL, the nanoformulation cleared visible bacterial growth on catheter pieces, performing similarly to 200 μg/mL gentamicin. This same concentration (400 μg/mL) produced the strongest downregulation of bap expression relative to untreated controls. In the Ames assay, MPEO-CHG maintained mutagenicity index values under 2.0 at every dose tested (0.5-4.0 μg/plate), showing no genotoxic response regardless of S9 addition.\nCONCLUSION: MPEO-CHG is a safe, compatible, and effective antibiofilm formulation that could be used as a preventive coating in the design and manufacture of hospital catheters and other medical devices.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43163441/",
+    "doi_url": "https://doi.org/10.1155/ijm/7991785",
+    "created_at": "2026-12-11T10:54:01.338143+00:00"
+  },
+  {
+    "pmid": "43163325",
+    "doi": "10.31662/jmaj.2026-0194",
+    "category": "カテーテル新技術",
+    "title_en": "Clinical Characteristics and a Predictive Scoring Model for Stenotrophomonas maltophilia Bacteremia: A Comparative Analysis with Pseudomonas aeruginosa.",
+    "title_ja": "",
+    "authors": "Hashimoto Takehiro, Tanaka Ryota, Takumi Yukie, Iwao Motoshi, Itoh Hiroki, Hiramatsu Kazufumi",
+    "journal": "JMA journal",
+    "publication_date": "2026-11-16",
+    "entry_date": "2026-12-10",
+    "study_design": "動物実験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "INTRODUCTION: Stenotrophomonas maltophilia (SM) is an important nosocomial pathogen, and its distinction from Pseudomonas aeruginosa (PA) is clinically critical because SM is intrinsically resistant to antipseudomonal β-lactams commonly used for empiric treatment. However, predicting SM bacteremia in clinical practice remains challenging. The present study sought to determine differences in their clinical characteristics and to develop a scoring system for predicting SM bacteremia.\nMATERIALS AND METHODS: We performed a retrospective analysis in patients hospitalized at a university-affiliated hospital in Japan, in whom PA or SM were identified from blood cultures collected between April 2006 and March 2025.\nRESULTS: Patients with SM bacteremia showed markedly different clinical characteristics from those with PA bacteremia, including higher rates of hospital-acquired infection, hematologic malignancy, neutropenia, prior broad-spectrum antimicrobial exposure, and central venous catheter use. SM bacteremia was associated with lower rates of appropriate antimicrobial therapy and higher 7- and 30-day mortality. A predictive scoring system was developed using multivariable logistic regression and five-fold cross-validation. The combination of prior carbapenem use (score: 2), presence of a central venous catheter (score: 1), and no PA colonization within 30 days (score: 1) indicated the best discriminatory ability, with an area under the receiver operating characteristic curve of 0.892. At a cut-off score of 3, the sensitivity and specificity were 77.8% and 84.3%, respectively.\nCONCLUSIONS: The proposed scoring system could aid in the early identification of SM bacteremia in patients hospitalized with comorbidities.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "割合",
+        "value": "77.8%",
+        "source": "At a cut-off score of 3, the sensitivity and specificity were 77.8% and 84.3%, respectively."
+      },
+      {
+        "item": "割合",
+        "value": "84.3%",
+        "source": "At a cut-off score of 3, the sensitivity and specificity were 77.8% and 84.3%, respectively."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43163325/",
+    "doi_url": "https://doi.org/10.31662/jmaj.2026-0194",
+    "created_at": "2026-12-11T10:54:08.089108+00:00"
+  },
+  {
+    "pmid": "43167607",
+    "doi": "10.1186/s12879-026-14475-0",
+    "category": "カテーテル新技術",
+    "title_en": "Bloodstream infections caused by multidrug-resistant organisms in patients with and without cancer: clinical outcomes and resistance determinants in a southern Italian cohort.",
+    "title_ja": "",
+    "authors": "Di Gennaro Francesco, Ritacco Ilenia Annunziata, Giliberti Vincenzo, Frallonardo Luisa, Cibelli Marinella, De Gennaro Nicolo, Fiordelisi Deborah, Signorile Fabio, Brindicci Gaetano, Valenzano Alessia, Giacchetta Isabella, Lizzi Ludovica, De Iaco Giuseppina, Milano Eugenio, Sibilio Massimo, Colaizzi Chiara, Vigna Alessandra, De Santis Laura, Santoro Carmen Rita, Guido Giacomo, Saracino Annalisa",
+    "journal": "BMC infectious diseases",
+    "publication_date": "2026-09-21",
+    "entry_date": "2026-12-10",
+    "study_design": "後ろ向き研究",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "BACKGROUND: Bloodstream infections (BSIs) due to multidrug-resistant organisms (MDROs) are associated with high morbidity and mortality, especially in patients with cancer, who often have immune dysfunction, frequent healthcare exposure, central venous catheters, prior antimicrobial therapy, and disease-related frailty. We compared clinical characteristics, resistance profiles, microbiology, and outcomes of MDRO BSIs in oncologic and non-oncologic patients hospitalized at the Policlinico of Bari.\nMETHODS: We conducted a retrospective cohort study of hospitalized patients with MDRO BSIs from 1 January 2021 to 30 January 2026. Patients were classified as oncologic or non-oncologic according to the presence of solid tumors or haematologic malignancies. Demographic, clinical, microbiological, molecular, treatment-exposure, and outcome data were compared between groups. Resistance determinants were categorized as KPC, NDM, VIM, or other/undetermined, when available. MDR/carbapenem-resistant Acinetobacter spp. was analysed as a distinct high-risk phenotype. The primary outcome was 30-day all-cause mortality. Kaplan-Meier analysis and logistic regression were used to assess survival and mortality predictors.\nRESULTS: Overall, 204 patients were included: 145 non-oncologic and 59 oncologic patients, including 30 with solid tumors and 29 with haematologic malignancies. ICU admission at BSI onset was more frequent in oncologic patients (25.4% vs. 4.8%, p < 0.001). KPC-producing Enterobacterales were the leading resistance determinant (147/204, 72.1%), followed by MDR/carbapenem-resistant Acinetobacter spp. (35/204, 17.2%), NDM-producing Enterobacterales (14/204, 6.9%), and VIM-producing Enterobacterales (6/204, 2.9%). MDR/carbapenem-resistant Acinetobacter spp. was more common among oncologic patients, although not significantly (25.4% vs. 13.8%, p = 0.07). Seven-day mortality did not differ significantly (13.6% vs. 8.3%, p = 0.30), whereas 30-day mortality was higher among oncologic patients (30.5% vs. 11.7%, p = 0.002). Kaplan-Meier analysis confirmed reduced 30-day survival in oncologic patients (log-rank p = 0.020). In multivariable analysis, oncologic status (aOR 3.19, 95% CI 1.92-5.21, p = 0.010) and MDR/carbapenem-resistant Acinetobacter spp. BSI (aOR 2.41, 95% CI 1.12-5.18, p = 0.020) were independently associated with mortality.\nCONCLUSIONS: Oncologic patients with MDRO BSIs experienced significantly higher 30-day mortality. These findings suggest that outcomes after MDR bloodstream infection are associated with the interplay of host vulnerability, oncologic status, comorbidity burden, and molecular or microbiological resistance profiles, particularly MDR/carbapenem-resistant Acinetobacter spp.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "対象数",
+        "value": "204 patients",
+        "source": "RESULTS: Overall, 204 patients were included: 145 non-oncologic and 59 oncologic patients, including 30 with solid tumors and 29 with haematologic malignancies."
+      },
+      {
+        "item": "割合",
+        "value": "25.4%",
+        "source": "ICU admission at BSI onset was more frequent in oncologic patients (25.4% vs."
+      },
+      {
+        "item": "割合",
+        "value": "4.8%",
+        "source": "4.8%, p < 0.001)."
+      },
+      {
+        "item": "割合",
+        "value": "72.1%",
+        "source": "KPC-producing Enterobacterales were the leading resistance determinant (147/204, 72.1%), followed by MDR/carbapenem-resistant Acinetobacter spp."
+      },
+      {
+        "item": "割合",
+        "value": "17.2%",
+        "source": "(35/204, 17.2%), NDM-producing Enterobacterales (14/204, 6.9%), and VIM-producing Enterobacterales (6/204, 2.9%)."
+      },
+      {
+        "item": "割合",
+        "value": "6.9%",
+        "source": "(35/204, 17.2%), NDM-producing Enterobacterales (14/204, 6.9%), and VIM-producing Enterobacterales (6/204, 2.9%)."
+      },
+      {
+        "item": "割合",
+        "value": "2.9%",
+        "source": "(35/204, 17.2%), NDM-producing Enterobacterales (14/204, 6.9%), and VIM-producing Enterobacterales (6/204, 2.9%)."
+      },
+      {
+        "item": "割合",
+        "value": "13.8%",
+        "source": "13.8%, p = 0.07)."
+      },
+      {
+        "item": "割合",
+        "value": "13.6%",
+        "source": "Seven-day mortality did not differ significantly (13.6% vs."
+      },
+      {
+        "item": "P値",
+        "value": "p < 0.001",
+        "source": "4.8%, p < 0.001)."
+      },
+      {
+        "item": "P値",
+        "value": "p = 0.07",
+        "source": "13.8%, p = 0.07)."
+      },
+      {
+        "item": "P値",
+        "value": "p = 0.30",
+        "source": "8.3%, p = 0.30), whereas 30-day mortality was higher among oncologic patients (30.5% vs."
+      },
+      {
+        "item": "P値",
+        "value": "p = 0.002",
+        "source": "11.7%, p = 0.002)."
+      },
+      {
+        "item": "P値",
+        "value": "p = 0.020",
+        "source": "Kaplan-Meier analysis confirmed reduced 30-day survival in oncologic patients (log-rank p = 0.020)."
+      },
+      {
+        "item": "P値",
+        "value": "p = 0.010",
+        "source": "In multivariable analysis, oncologic status (aOR 3.19, 95% CI 1.92-5.21, p = 0.010) and MDR/carbapenem-resistant Acinetobacter spp."
+      },
+      {
+        "item": "95%信頼区間",
+        "value": "95% CI 1",
+        "source": "In multivariable analysis, oncologic status (aOR 3.19, 95% CI 1.92-5.21, p = 0.010) and MDR/carbapenem-resistant Acinetobacter spp."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43167607/",
+    "doi_url": "https://doi.org/10.1186/s12879-026-14475-0",
+    "created_at": "2026-12-11T10:54:14.591967+00:00"
+  },
+  {
     "pmid": "43157267",
     "doi": "10.1039/d6ra05389k",
     "category": "尿路結石・メタボローム",
@@ -276,6 +611,80 @@
     "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43158723/",
     "doi_url": "https://doi.org/10.1007/s00203-026-05322-6",
     "created_at": "2026-12-10T09:31:15.855936+00:00"
+  },
+  {
+    "pmid": "43161772",
+    "doi": "10.1186/s12882-026-05478-9",
+    "category": "カテーテル新技術",
+    "title_en": "An updated systematic review and meta-analysis of citrate versus heparin lock solutions in hemodialysis catheters.",
+    "title_ja": "",
+    "authors": "Hemdan Khaled, Gabr Abdelrahman, Hamdan Sara, Ghanem Abdelrahman, Vallejo Renée Sophia, Gomaa Omar, Oun Ahmed",
+    "journal": "BMC nephrology",
+    "publication_date": "2026-12-07",
+    "entry_date": "2026-12-09",
+    "study_design": "系統的レビュー／メタ解析",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "BACKGROUND: Central venous catheters (CVCs) are essential for hemodialysis patients but are associated with significant complications, particularly catheter-related bloodstream infections (CRBSI). Heparin has been the traditional lock solution, but concerns regarding bleeding and lack of antimicrobial activity have led to the exploration of alternatives like citrate. This updated systematic review and meta-analysis aims to synthesize the latest evidence on the comparative efficacy and safety of citrate-based versus heparin lock solutions in hemodialysis catheters.\nMETHODS: This review was reported in accordance with PRISMA 2020 and conducted with reference to the Cochrane Handbook. PubMed, Scopus, Web of Science, and the Cochrane Central Register of Controlled Trials were searched from inception through July 2026. Randomized or reportedly randomized comparisons of citrate-based and heparin locks in adults with hemodialysis or acute kidney replacement therapy catheters were eligible. Random-effects meta-analyses used restricted maximum likelihood estimation of between-study variance and Hartung-Knapp-Sidik-Jonkman confidence intervals. Binary patient- or catheter-level outcomes were analysed as risk ratios; studies reporting catheter-day or session-based rates were considered separately and were not pooled with binary risks.\nRESULTS: A total of 19 comparative reports were incorporated into the qualitative evidence synthesis, representing 2,955 participants; studies reporting catheter-level data included 943 catheters, and studies reporting exact exposure totals contributed 171,325 catheter-days. Overall, citrate-based locks demonstrated a statistically significant reduction in CRBSI risk compared to heparin locks (risk ratio [RR] 0.35, 95% confidence interval [CI] 0.23-0.54; 37/919 vs. 117/918 events; 12 studies; P = 0.0003). In contrast, analysis of the pure-citrate subgroup yielded imprecise results, failing to demonstrate a conclusive reduction in CRBSI (RR 0.64, 95% CI 0.20-2.02; six studies; P = 0.34). Furthermore, citrate-based lock solutions showed no conclusive differences relative to heparin regarding catheter dysfunction (RR 0.85, 95% CI 0.68-1.07; 184/1184 vs. 214/1183 events; 16 studies; P = 0.16), exit-site infections (RR 0.69, 95% CI 0.43-1.13; 41/570 vs. 67/565 events; eight informative studies; P = 0.12), or all-cause mortality (RR 0.92, 95% CI 0.76-1.12; 144/1119 vs. 156/1089 events; P = 0.36).\nCONCLUSION: Our study showed that Citrate-plus-antibiotic lock solutions significantly reduced CRBSI, whereas pure citrate alone showed no conclusive benefit over heparin. No conclusive differences were found in catheter dysfunction, exit-site infection, or all-cause mortality.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "対象数",
+        "value": "955 participants",
+        "source": "RESULTS: A total of 19 comparative reports were incorporated into the qualitative evidence synthesis, representing 2,955 participants; studies reporting catheter-level data included 943 catheters, and studies reporting exact exposure totals contributed 171,325 catheter-days."
+      },
+      {
+        "item": "対象数",
+        "value": "943 catheters",
+        "source": "RESULTS: A total of 19 comparative reports were incorporated into the qualitative evidence synthesis, representing 2,955 participants; studies reporting catheter-level data included 943 catheters, and studies reporting exact exposure totals contributed 171,325 catheter-days."
+      },
+      {
+        "item": "割合",
+        "value": "95%",
+        "source": "Overall, citrate-based locks demonstrated a statistically significant reduction in CRBSI risk compared to heparin locks (risk ratio [RR] 0.35, 95% confidence interval [CI] 0.23-0.54; 37/919 vs."
+      },
+      {
+        "item": "P値",
+        "value": "P = 0.0003",
+        "source": "117/918 events; 12 studies; P = 0.0003)."
+      },
+      {
+        "item": "P値",
+        "value": "P = 0.34",
+        "source": "In contrast, analysis of the pure-citrate subgroup yielded imprecise results, failing to demonstrate a conclusive reduction in CRBSI (RR 0.64, 95% CI 0.20-2.02; six studies; P = 0.34)."
+      },
+      {
+        "item": "P値",
+        "value": "P = 0.16",
+        "source": "214/1183 events; 16 studies; P = 0.16), exit-site infections (RR 0.69, 95% CI 0.43-1.13; 41/570 vs."
+      },
+      {
+        "item": "P値",
+        "value": "P = 0.12",
+        "source": "67/565 events; eight informative studies; P = 0.12), or all-cause mortality (RR 0.92, 95% CI 0.76-1.12; 144/1119 vs."
+      },
+      {
+        "item": "P値",
+        "value": "P = 0.36",
+        "source": "156/1089 events; P = 0.36)."
+      },
+      {
+        "item": "95%信頼区間",
+        "value": "95% CI 0",
+        "source": "In contrast, analysis of the pure-citrate subgroup yielded imprecise results, failing to demonstrate a conclusive reduction in CRBSI (RR 0.64, 95% CI 0.20-2.02; six studies; P = 0.34)."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43161772/",
+    "doi_url": "https://doi.org/10.1186/s12882-026-05478-9",
+    "created_at": "2026-12-11T10:54:04.800562+00:00"
   },
   {
     "pmid": "43152876",
