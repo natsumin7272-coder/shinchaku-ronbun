@@ -1,5 +1,37 @@
 [
   {
+    "pmid": "43175946",
+    "doi": "10.3390/ijms272310504",
+    "category": "尿路結石・細菌叢",
+    "title_en": "Unexpected Effects of Nitroxoline During the Early Stages of Proteus mirabilis-Induced Urinary Stone Formation.",
+    "title_ja": "",
+    "authors": "Torzewska Agnieszka, Stolarek Paulina, Łykowski Antoni",
+    "journal": "International journal of molecular sciences",
+    "publication_date": "2026-11-21",
+    "entry_date": "2026-12-12",
+    "study_design": "in vitro研究",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "尿路結石・細菌叢に関連し、特に「struvite、proteus mirabilis、urease」の観点から確認価値があります。",
+    "relevance_score": 5,
+    "keywords": [
+      "struvite",
+      "proteus mirabilis",
+      "urease"
+    ],
+    "abstract_en": "Urinary tract infections caused by urease-producing bacteria, predominantly Proteus mirabilis, often lead to urinary stone formation. Urease, which hydrolyzes urea, releases ammonia and raises urine pH. The reactions resulting from this process lead to urine supersaturation and the crystallization of calcium and magnesium phosphates as apatite and struvite, respectively. Treatment is complex and can be ineffective, leading to disease recurrence. A new therapeutic approach may involve the use of an antibiotic with chelating properties, such as nitroxoline. The aim of this study was to determine the effect of nitroxoline on P. mirabilis-induced crystallization and to compare its activity with that of known chelating agents (e.g., EDTA and EGTA) and antibiotics such as ciprofloxacin and levofloxacin. Using an in vitro model, the effect of the compounds on P. mirabilis growth, enzymatic activity, and the degree of crystallization was determined. The results showed that the compounds under investigation affect the degree of crystallization, urease activity, and bacterial viability to varying degrees. Under the proposed experimental conditions, ciprofloxacin exhibited the strongest antimicrobial effect and therefore limits the crystallization process. Interestingly, nitroxoline demonstrated an effect on several factors involved in crystallization, completely inhibiting the process.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43175946/",
+    "doi_url": "https://doi.org/10.3390/ijms272310504",
+    "created_at": "2026-12-12T11:01:28.539360+00:00"
+  },
+  {
     "pmid": "43168408",
     "doi": "",
     "category": "尿路結石・細菌叢",
@@ -75,6 +107,109 @@
     "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43167798/",
     "doi_url": "https://doi.org/10.1186/s13256-026-06538-2",
     "created_at": "2026-12-11T10:54:10.756911+00:00"
+  },
+  {
+    "pmid": "43171529",
+    "doi": "10.1097/JU.0000000000005440",
+    "category": "カテーテル新技術",
+    "title_en": "Intravesical Aminoglycoside Instillations in Patients with Neurogenic Bladder Are Not Associated with Gentamicin or Tobramycin Resistance.",
+    "title_ja": "",
+    "authors": "Tsai Randy G, Singer Jennifer, Malhotra Sanchi, Chen Lucia, Martin Shannon C, Lerman Steven E, Huen Kathy H",
+    "journal": "The Journal of urology",
+    "publication_date": "2026-12-11",
+    "entry_date": "2026-12-11",
+    "study_design": "後ろ向き研究",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "PURPOSE: We evaluated antimicrobial susceptibility changes in symptomatic urinary tract infection (UTI) isolates from patients with neurogenic bladder (NGB) on clean intermittent catheterization (CIC) before and after initiation of prophylactic intravesical antibiotic instillations using quantitative minimum inhibitory concentration (MIC).\nMATERIALS AND METHODS: We performed a retrospective cohort study of patients in a pediatric urology clinic with NGB receiving daily intravesical antibiotic instillations from 2013-2023. Organisms were grouped as Enterobacterales, Pseudomonas species, or Enterococcus species. The primary outcome was change in MIC values of symptomatic UTI isolates before and after intravesical antibiotic initiation. Categorical laboratory-reported susceptibility was extracted.\nRESULTS: Sixty of 83 patients comprised the paired microbiologic cohort, contributing 404 isolates from symptomatic urine cultures. Among non-extended-spectrum beta-lactamase (ESBL) Enterobacterales, no significant increase was detected in gentamicin MIC (log2 difference -0.12, 95% CI -0.50 to 0.27; adjusted p=1.00), tobramycin MIC (+1.22, 95% CI 0.01 to 2.44; adjusted p=0.5), or amikacin MIC (+0.09, 95% CI -0.19 to 0.37; adjusted p=1). Among ESBL Enterobacterales, gentamicin MIC did not significantly increase (+0.50, 95% CI -0.49 to 1.49; adjusted p=1). Amikacin MIC increased (+1.40, 95% CI 0.71 to 2.09; adjusted p=0.012), although all tested isolates remained categorically susceptible. Among Pseudomonas, gentamicin, tobramycin and amikacin MICs did not significantly increase. Symptomatic, multidrug-resistant, and gentamicin-resistant UTIs were lower post-instillation (rate ratios 0.48, 0.46, and 0.45, respectively).\nCONCLUSIONS: Intravesical aminoglycoside instillations were not associated with increased gentamicin or tobramycin MIC among non-ESBL Enterobacterales and Pseudomonas isolated from symptomatic UTIs in patients with NGB on CIC.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "対象数",
+        "value": "83 patients",
+        "source": "RESULTS: Sixty of 83 patients comprised the paired microbiologic cohort, contributing 404 isolates from symptomatic urine cultures."
+      },
+      {
+        "item": "対象数",
+        "value": "404 isolates",
+        "source": "RESULTS: Sixty of 83 patients comprised the paired microbiologic cohort, contributing 404 isolates from symptomatic urine cultures."
+      },
+      {
+        "item": "割合",
+        "value": "95%",
+        "source": "Among non-extended-spectrum beta-lactamase (ESBL) Enterobacterales, no significant increase was detected in gentamicin MIC (log2 difference -0.12, 95% CI -0.50 to 0.27; adjusted p=1.00), tobramycin MIC (+1.22, 95% CI 0.01 to 2.44; adjusted p=0.5), or amikacin MIC (+0.09, 95% CI -0.19 to 0.37; adjusted p=1)."
+      },
+      {
+        "item": "P値",
+        "value": "p=0.5",
+        "source": "Among non-extended-spectrum beta-lactamase (ESBL) Enterobacterales, no significant increase was detected in gentamicin MIC (log2 difference -0.12, 95% CI -0.50 to 0.27; adjusted p=1.00), tobramycin MIC (+1.22, 95% CI 0.01 to 2.44; adjusted p=0.5), or amikacin MIC (+0.09, 95% CI -0.19 to 0.37; adjusted p=1)."
+      },
+      {
+        "item": "P値",
+        "value": "p=0.012",
+        "source": "Amikacin MIC increased (+1.40, 95% CI 0.71 to 2.09; adjusted p=0.012), although all tested isolates remained categorically susceptible."
+      },
+      {
+        "item": "95%信頼区間",
+        "value": "95% CI -0",
+        "source": "Among non-extended-spectrum beta-lactamase (ESBL) Enterobacterales, no significant increase was detected in gentamicin MIC (log2 difference -0.12, 95% CI -0.50 to 0.27; adjusted p=1.00), tobramycin MIC (+1.22, 95% CI 0.01 to 2.44; adjusted p=0.5), or amikacin MIC (+0.09, 95% CI -0.19 to 0.37; adjusted p=1)."
+      },
+      {
+        "item": "95%信頼区間",
+        "value": "95% CI 0",
+        "source": "Among non-extended-spectrum beta-lactamase (ESBL) Enterobacterales, no significant increase was detected in gentamicin MIC (log2 difference -0.12, 95% CI -0.50 to 0.27; adjusted p=1.00), tobramycin MIC (+1.22, 95% CI 0.01 to 2.44; adjusted p=0.5), or amikacin MIC (+0.09, 95% CI -0.19 to 0.37; adjusted p=1)."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43171529/",
+    "doi_url": "https://doi.org/10.1097/JU.0000000000005440",
+    "created_at": "2026-12-12T11:01:32.123599+00:00"
+  },
+  {
+    "pmid": "43170469",
+    "doi": "10.1128/spectrum.02296-26",
+    "category": "カテーテル新技術",
+    "title_en": "Recombinant endolysin LysSA10 exhibits broad lytic and anti-biofilm activity against staphylococci and oral streptococci.",
+    "title_ja": "",
+    "authors": "Abdurahman Mujib Abdulkadir, Pektas Serap, Dinçer Tuba, Aydin Ebru Guney, Ertunga Nagihan Sağlam, Egin Mine, Sezen Kazim, Toraman Bayram, Kiliç Ali Osman",
+    "journal": "Microbiology spectrum",
+    "publication_date": "2026-12-11",
+    "entry_date": "2026-12-11",
+    "study_design": "動物実験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "UNLABELLED: The increasing prevalence of multidrug-resistant and biofilm-forming bacteria associated with medical devices and the cavity necessitates the development of alternative antimicrobial strategies. In this study, prophage endolysin genes were screened in clinical Staphylococcus aureus isolates, leading to the identification of a temperate phage, TRSA10, which encodes a previously uncharacterized endolysin. The TRSA10 endolysin gene (LysSA10, 1,446 bp) was cloned, heterologously expressed in Escherichia coli, and purified as a soluble recombinant protein. LysSA10 exhibited broad lytic activity against 86% of tested S. aureus strains, including methicillin-resistant isolates, and displayed cross-species activity against several gram-positive bacteria. Importantly, LysSA10 efficiently lysed selected oral streptococci associated with dental caries and biofilm-related infections, including Streptococcus mutans, S. sanguinis, S. gordonii, S. anginosus, and S. intermedius. The enzyme retained more than 80% of its activity between 30°C and 50°C and exhibited maximal activity at pH 8.0. LysSA10 rapidly reduced planktonic bacterial populations and significantly disrupted mature S. aureus and Staphylococcus epidermidis biofilms that formed on microtiter plates and catheter surfaces. Structural modeling and evolutionary conservation analyses revealed a modular architecture comprising CHAP and Ami-2 catalytic domains together with a conserved SH3b cell wall-binding domain, features associated with efficient peptidoglycan recognition and broad lytic activity. Collectively, these findings support LysSA10 as a promising, thermally stable, and broadly active antimicrobial enzyme with potential applications in oral healthcare and the management of biofilm-associated infections.\nIMPORTANCE: The global rise of multidrug-resistant staphylococci and persistent biofilm-associated infections underscores the urgent need for antimicrobial agents with mechanisms distinct from those of conventional antibiotics. In this study, we identified and characterized LysSA10, a previously unreported prophage-derived endolysin from a clinical Staphylococcus aureus strain and demonstrated its potent antibacterial and anti-biofilm activities. Unlike many endolysins with narrow host specificity, LysSA10 efficiently lysed methicillin-resistant S. aureus, as well as several clinically relevant oral streptococci, suggesting broader therapeutic applicability against gram-positive pathogens. Its ability to disrupt mature biofilms formed on medically relevant surfaces, together with its thermal stability and modular catalytic architecture, further supports its translational potential. These findings highlight prophages as an underexplored reservoir of novel enzybiotics and identify LysSA10 as a promising candidate for the prevention and treatment of biofilm-associated infections involving both indwelling medical devices and the oral cavity, where conventional antibiotic therapies are often inadequate.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "割合",
+        "value": "86%",
+        "source": "LysSA10 exhibited broad lytic activity against 86% of tested S."
+      },
+      {
+        "item": "割合",
+        "value": "80%",
+        "source": "The enzyme retained more than 80% of its activity between 30°C and 50°C and exhibited maximal activity at pH 8.0."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43170469/",
+    "doi_url": "https://doi.org/10.1128/spectrum.02296-26",
+    "created_at": "2026-12-12T11:01:36.018959+00:00"
   },
   {
     "pmid": "43163556",
