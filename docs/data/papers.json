@@ -32,6 +32,120 @@
     "created_at": "2026-12-12T11:01:28.539360+00:00"
   },
   {
+    "pmid": "43178611",
+    "doi": "10.24908/pocusj.v11i02.21566",
+    "category": "尿道カテーテル閉塞",
+    "title_en": "POCUS with Colour Doppler Used to Diagnose a Prostatic Urethral Stone.",
+    "title_ja": "",
+    "authors": "Kaushal Sanchit, Fiaes Karlina, Chawla Karan",
+    "journal": "POCUS journal",
+    "publication_date": "2026-11-01",
+    "entry_date": "2026-12-12",
+    "study_design": "動物実験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "尿道カテーテル閉塞に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "Urethral stones are exceedingly rare, accounting for fewer than 1% of urinary calculi, and can mimic other causes of lower urinary tract obstruction, such as clot retention. The colour Doppler twinkling artifact improves ultrasound-based detection of renal and ureteral stones; however, its utility for identifying stones within the prostatic urethra has not been previously demonstrated. We report a 38-year-old man who presented to the emergency department (ED) with acute urinary retention, gross hematuria, and suprapubic discomfort following a self-reported passage of a kidney stone. After multiple failed catheterization attempts and rising post-void residual volumes, point of care ultrasound (POCUS) with colour Doppler revealed a prominent twinkling artifact within the prostatic urethra, consistent with an obstructing urethral calculus. This prompted reconsultation with urology and revision of the plan from discharge with an indwelling catheter and outpatient follow-up to same-visit bedside manual litholapaxy. This included extraction of impacted stone material, symptom improvement, and likely avoidance of a return visit for persistent stone impaction. To our knowledge, this is the first reported use of the twinkling artifact on POCUS examination to identify a prostatic urethral stone in the ED, which changed clinical management. This report highlights the potential of POCUS with colour Doppler to narrow the differential diagnosis in undifferentiated lower urinary tract obstruction and to facilitate expedited urologic intervention.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "割合",
+        "value": "1%",
+        "source": "Urethral stones are exceedingly rare, accounting for fewer than 1% of urinary calculi, and can mimic other causes of lower urinary tract obstruction, such as clot retention."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43178611/",
+    "doi_url": "https://doi.org/10.24908/pocusj.v11i02.21566",
+    "created_at": "2026-12-14T09:28:52.459400+00:00"
+  },
+  {
+    "pmid": "43179308",
+    "doi": "10.1007/s00240-026-02094-y",
+    "category": "尿路結石・細菌叢",
+    "title_en": "Bladder stone formation in augmented pediatric bladders: modifiable risks and insights from a retrospective cohort.",
+    "title_ja": "",
+    "authors": "Abdelmohsen Ahmed",
+    "journal": "Urolithiasis",
+    "publication_date": "2026-12-12",
+    "entry_date": "2026-12-12",
+    "study_design": "後ろ向き研究",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "尿路結石・細菌叢に関連し、特に「struvite、urease」の観点から確認価値があります。",
+    "relevance_score": 5,
+    "keywords": [
+      "struvite",
+      "urease"
+    ],
+    "abstract_en": "Bladder stone formation is a well-recognized long-term complication of augmentation ileocystoplasty in children, yet the relative contributions of potentially modifiable risk factors remain incompletely characterized. This study aimed to describe, as its principal novel observation, giant calculi arising on Prolene pubic-approximation sutures in children with bladder exstrophy, and to identify factors associated with stone formation. A retrospective cohort study included 162 children who underwent augmentation ileocystoplasty (January 2010-June 2025). Factors contributing to stone formation were investigated, and stone characteristics and recurrence were examined through descriptive analyses. Of 162 children (median follow-up 74 months), 35 (21.6%) developed bladder stones; median time to first stone was 38 months and five-year stone-free survival was 76.2%. The most distinctive finding was that three of 35 exstrophy patients (8.6%) developed giant calculi (48-84 mm) with Prolene pubic-approximation suture material as the apparent nidus, diagnosed 4.5-6.3 years after augmentation; in the largest (8.4 cm), symptoms had been reported for only two months before diagnosis. Two of the three patients had a recurrence; in one, a 3 × 2 cm recurrence at six months was associated with a residual Prolene thread overlooked at index surgery. These observations are based on three patients and are hypothesis-generating. Five factors were associated with stone formation: poor clean intermittent catheterization (CIC) adherence (adjusted hazard ratio [aHR] 3.45), exposed intravesical foreign material (aHR 2.88), recurrent urinary tract infections (UTIs) with urease-producing organisms (aHR 2.41), bladder exstrophy (aHR 2.24), and bladder neck reconstruction (aHR 2.15); CIC use itself was not significantly associated with stone formation. Stones were predominantly struvite, with mucus identified as a matrix in most specimens examined histologically. Overall recurrence was 28.6%. Retained Prolene pubic-approximation suture is an under-recognized contributor to giant calculi in exstrophy, and complete removal of all suture material at stone surgery is recommended. More broadly, bladder stone formation after ileocystoplasty was associated mainly with potentially modifiable factors; attention to CIC adherence, infection control, and avoidance of intravesical foreign material is reasonable.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "割合",
+        "value": "21.6%",
+        "source": "Of 162 children (median follow-up 74 months), 35 (21.6%) developed bladder stones; median time to first stone was 38 months and five-year stone-free survival was 76.2%."
+      },
+      {
+        "item": "割合",
+        "value": "76.2%",
+        "source": "Of 162 children (median follow-up 74 months), 35 (21.6%) developed bladder stones; median time to first stone was 38 months and five-year stone-free survival was 76.2%."
+      },
+      {
+        "item": "割合",
+        "value": "8.6%",
+        "source": "The most distinctive finding was that three of 35 exstrophy patients (8.6%) developed giant calculi (48-84 mm) with Prolene pubic-approximation suture material as the apparent nidus, diagnosed 4.5-6.3 years after augmentation; in the largest (8.4 cm), symptoms had been reported for only two months before diagnosis."
+      },
+      {
+        "item": "割合",
+        "value": "28.6%",
+        "source": "Overall recurrence was 28.6%."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43179308/",
+    "doi_url": "https://doi.org/10.1007/s00240-026-02094-y",
+    "created_at": "2026-12-14T09:28:56.181141+00:00"
+  },
+  {
+    "pmid": "43178937",
+    "doi": "10.36519/idcm.2026.1037",
+    "category": "カテーテル新技術",
+    "title_en": "Ochrobactrum intermedium Catheter-Related Bloodstream Infection in a Patient with Pancreatic Cancer: A Case Report.",
+    "title_ja": "",
+    "authors": "Osman Mazen, Awada Bassem",
+    "journal": "Infectious diseases & clinical microbiology",
+    "publication_date": "2026-11-01",
+    "entry_date": "2026-12-12",
+    "study_design": "Abstractから明確に判定できません",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "Ochrobactrum spp. are aerobic, non-fermenting Gram-negative bacilli that are increasingly recognized as causes of healthcare-associated infections. Among them, Ochrobactrum intermedium remains a rare human pathogen and poses therapeutic challenges due to its resistance to multiple antimicrobial agents. This report describes a case of hospital-acquired sepsis caused by O. intermedium bacteremia in an 82-year-old woman with advanced pancreatic cancer. Clinical resolution was achieved following central venous catheter removal and a seven-day course of intravenous meropenem. This case underscores O. intermedium as an emerging opportunistic pathogen in immunocompromised patients.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43178937/",
+    "doi_url": "https://doi.org/10.36519/idcm.2026.1037",
+    "created_at": "2026-12-14T09:28:59.403950+00:00"
+  },
+  {
     "pmid": "43168408",
     "doi": "",
     "category": "尿路結石・細菌叢",
