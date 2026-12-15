@@ -1,5 +1,352 @@
 [
   {
+    "pmid": "43189883",
+    "doi": "10.3389/fmicb.2026.2008178",
+    "category": "尿路結石・細菌叢",
+    "title_en": "The microbiome in kidney stone disease: mechanistic insights across gut, urinary, and stone-associated niches.",
+    "title_ja": "",
+    "authors": "Zhang Qian, Ren Wei, Tian Renli",
+    "journal": "Frontiers in microbiology",
+    "publication_date": "2026-01-01",
+    "entry_date": "2026-12-15",
+    "study_design": "動物実験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "尿路結石・細菌叢に関連し、特に「microbiome」の観点から確認価値があります。",
+    "relevance_score": 3,
+    "keywords": [
+      "microbiome"
+    ],
+    "abstract_en": "Kidney stone disease (KSD) is a common recurrent disorder whose conventional pathophysiological framework centers on urinary supersaturation, crystal nucleation, growth, aggregation, and retention. Increasing evidence indicates that microbial ecosystems across several anatomical sites may influence this process. These include the gut, urinary tract, kidney tissue, stone-associated biofilms, and the oral cavity. The gut microbiome currently has the most extensive mechanistic support, with proposed pathways involving microbial oxalate degradation, short-chain fatty acid (SCFA) signaling, intestinal transport and barrier regulation, bile-acid and tryptophan metabolism, and immune modulation. In the urinary tract, human studies have identified microbial and functional features associated with KSD, although interpretation remains dependent on sampling strategy, infection status, antibiotic exposure, and rigorous control of low-biomass contamination. Local microbial signals have also been detected in experimental kidney-tissue studies and spatial analyses of calcium-based stones, including biofilm-mineral interfaces; however, these observations do not establish a resident human kidney microbiome or resolve the temporal relationship between microbial colonization and mineralization. Oral and salivary microbiome patterns may offer complementary stratification information, but current evidence does not support direct oral-to-kidney transmission. This narrative review therefore organizes the field around three interacting domains: remote gut-derived metabolic and immune effects, local urinary and stone-associated processes, and shared host or environmental exposures. Microbiome-directed interventions are considered according to their current evidence level, ranging from mechanistically supported experimental approaches to early translational and conceptual strategies, while established metabolic and stone-specific care remains the clinical foundation. The microbiome is best supported at present as a modifier of KSD, with clinical implementation requiring longitudinal human evidence and mechanism-matched trials demonstrating incremental benefit over established management.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43189883/",
+    "doi_url": "https://doi.org/10.3389/fmicb.2026.2008178",
+    "created_at": "2026-12-15T15:23:23.241070+00:00"
+  },
+  {
+    "pmid": "43189881",
+    "doi": "10.1002/hsr2.73659",
+    "category": "カテーテル新技術",
+    "title_en": "In Vitro Evaluation of Chlorhexidine-EDTA Synergism Against Gram-Negative Bacilli Isolated From Hemodialysis Patients With Catheter-Related Bloodstream Infections: A Cross-Sectional Study.",
+    "title_ja": "",
+    "authors": "Kiaheyrati Niloofar, Fardsanei Fatemeh, Charkhchian Maliheh, Mohammadi Mahnaz, Nikkhahi Farhad, Bahari Mohammad Mahdi",
+    "journal": "Health science reports",
+    "publication_date": "2026-12-01",
+    "entry_date": "2026-12-15",
+    "study_design": "in vitro研究",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "BACKGROUND AND AIMS: Catheter-related bloodstream infections (CRBSIs) are a major cause of morbidity and mortality in hemodialysis patients. This study aimed to evaluate the in vitro synergistic antibacterial activity of chlorhexidine and EDTA against Gram-negative bacilli isolated from CRBSI cases.\nMETHODS: This study included 120 hemodialysis patients with temporary or permanent catheters. Blood and catheter tip cultures were analyzed. Antimicrobial susceptibility testing was performed using the disk diffusion method according to CLSI guidelines (2025). Biofilm formation was assessed using the crystal violet microtiter plate assay. The antibacterial activity of chlorhexidine, EDTA, and their combination was evaluated using the broth microdilution method to determine MIC and MBC values.\nRESULTS: Among 120 patients, 61.7% developed CRBSIs. Gram-negative bacteria accounted for 52.7% of isolates. Klebsiella pneumoniae (53.8%) and Pseudomonas aeruginosa (23.1%) were the most common Gram-negative pathogens. Overall, 59% of isolates were multidrug-resistant, and 69.2% showed strong biofilm formation. The MIC90 of chlorhexidine alone was 0.03%, which significantly decreased to 0.004% when combined with EDTA (p < 0.05), indicating enhanced antibacterial activity.\nCONCLUSION: The combination of chlorhexidine and EDTA demonstrated strong in vitro synergistic activity against multidrug-resistant Gram-negative bacilli isolated from CRBSI cases in hemodialysis patients, suggesting its potential as an effective and cost-efficient catheter disinfectant strategy.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "対象数",
+        "value": "120 patients",
+        "source": "RESULTS: Among 120 patients, 61.7% developed CRBSIs."
+      },
+      {
+        "item": "割合",
+        "value": "61.7%",
+        "source": "RESULTS: Among 120 patients, 61.7% developed CRBSIs."
+      },
+      {
+        "item": "割合",
+        "value": "52.7%",
+        "source": "Gram-negative bacteria accounted for 52.7% of isolates."
+      },
+      {
+        "item": "割合",
+        "value": "53.8%",
+        "source": "Klebsiella pneumoniae (53.8%) and Pseudomonas aeruginosa (23.1%) were the most common Gram-negative pathogens."
+      },
+      {
+        "item": "割合",
+        "value": "23.1%",
+        "source": "Klebsiella pneumoniae (53.8%) and Pseudomonas aeruginosa (23.1%) were the most common Gram-negative pathogens."
+      },
+      {
+        "item": "割合",
+        "value": "59%",
+        "source": "Overall, 59% of isolates were multidrug-resistant, and 69.2% showed strong biofilm formation."
+      },
+      {
+        "item": "割合",
+        "value": "69.2%",
+        "source": "Overall, 59% of isolates were multidrug-resistant, and 69.2% showed strong biofilm formation."
+      },
+      {
+        "item": "割合",
+        "value": "0.03%",
+        "source": "The MIC90 of chlorhexidine alone was 0.03%, which significantly decreased to 0.004% when combined with EDTA (p < 0.05), indicating enhanced antibacterial activity."
+      },
+      {
+        "item": "割合",
+        "value": "0.004%",
+        "source": "The MIC90 of chlorhexidine alone was 0.03%, which significantly decreased to 0.004% when combined with EDTA (p < 0.05), indicating enhanced antibacterial activity."
+      },
+      {
+        "item": "P値",
+        "value": "p < 0.05",
+        "source": "The MIC90 of chlorhexidine alone was 0.03%, which significantly decreased to 0.004% when combined with EDTA (p < 0.05), indicating enhanced antibacterial activity."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43189881/",
+    "doi_url": "https://doi.org/10.1002/hsr2.73659",
+    "created_at": "2026-12-15T15:23:27.061641+00:00"
+  },
+  {
+    "pmid": "43184674",
+    "doi": "10.4081/aiua.2026.16477",
+    "category": "尿道カテーテル閉塞",
+    "title_en": "Urinary acidification for the treatment of urinary tract infections: a puzzle not yet solved.",
+    "title_ja": "",
+    "authors": "Trinchieri Alberto, Wagenlehner Florian",
+    "journal": "Archivio italiano di urologia, andrologia : organo ufficiale [di] Societa italiana di ecografia urologica e nefrologica",
+    "publication_date": "2026-12-11",
+    "entry_date": "2026-12-14",
+    "study_design": "ランダム化比較試験／臨床試験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "尿道カテーテル閉塞に関連し、特に「encrustation、crystalline biofilm」の観点から確認価値があります。",
+    "relevance_score": 4,
+    "keywords": [
+      "encrustation",
+      "crystalline biofilm"
+    ],
+    "abstract_en": "Urine acidification has traditionally been used for the prevention and treatment of urinary tract infections, although the theoretical basis for this treatment remains uncertain. In the pre-antibiotic era, acidifying therapies for the treatment of UTIs (benzoic acid, hippuric acid, ammonium chloride, acidifying diets) were used on the basis of in vitro microbiological observations without being validated by appropriate clinical trials. Following the introduction of antibiotics, acidifiers (ascorbic acid, cranberry juice) were mainly used as complementary therapy to antibiotics. No largescale studies to further evaluate the effect of acidifiers for the treatment of urinary tract infections were conducted, and current guidelines no longer mention acidifying treatment for urinary tract infections. Conversely, attention is still being given to the use of urinary acidification in the treatment of kidney stones caused by infection and urinary catheter encrustation. Acidification is intended to prevent the formation of phosphate crystalline phases, which are responsible for maintaining infection in crystalline biofilms and whose dissolution can be achieved at pH values around 6 that are easily achieved with acidifying agents such as methionine. Furthermore, attention has been paid to the effects of urinary acidification on the effectiveness of antibiotics. Fosfomycin, tetracycline, nitrofurantoin and some β-lactams are more active in acidic urine, whereas fluoroquinolones, aminoglycosides, trimethoprim showed their highest activity in alkaline environment. Finally, ongoing research is highlighting a close correlation between acidification and the defense of the urinary tract against infections, because the mechanisms of urinary acidification and defense against urinary tract infections are in the same anatomical structures of the kidney's collecting ducts.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43184674/",
+    "doi_url": "https://doi.org/10.4081/aiua.2026.16477",
+    "created_at": "2026-12-15T15:23:18.543262+00:00"
+  },
+  {
+    "pmid": "43187462",
+    "doi": "10.4103/aam.aam_1547_26",
+    "category": "カテーテル新技術",
+    "title_en": "Emerging Trends in Neonatal Candidemia: Rise in Candida Parapsilosis Complex and Antifungal Resistance in India.",
+    "title_ja": "",
+    "authors": "Siddiqui Tasneem, Marak Rungmei S K, Naranje Kirti M, Verma Akanksha, Shamim Rafat, Kumar Anup",
+    "journal": "Annals of African medicine",
+    "publication_date": "2026-12-14",
+    "entry_date": "2026-12-14",
+    "study_design": "動物実験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "BACKGROUND: Neonatal candidemia causes late-onset sepsis, prolonged hospitalization, and mortality in neonatal intensive care units (NICUs), especially in preterm and low-birth-weight infants. Local data on species, risk factors, and antifungal susceptibility are vital to guide treatment and infection control.\nMATERIALS AND METHODS: This prospective observational study was conducted in the NICU of a tertiary care university hospital in India from January 2025 to June 2026. All neonates with at least one blood culture positive for Candida species were included. Demographic, clinical, and risk factor data were collected using a standardized pro forma. Yeast identification was done by matrix-assisted laser desorption/ionization time-of-flight mass spectrometry. Antifungal susceptibility testing for fluconazole, voriconazole, amphotericin B, and echinocandins was performed following Clinical and Laboratory Standards Institute broth microdilution guidelines.\nRESULTS: Among 987 blood cultures from neonates with suspected sepsis, 60 (7%) yielded Candida species. The median birth weight was 1.3 kg, and median age at onset of candidemia was 11 days. Non-albicans Candida species accounted for 97% of isolates, predominantly Candida parapsilosis complex (30%), Candida tropicalis (22%), and Candida pelliculosa (15%). Significant risk factors included prematurity (80%), low birth weight (83%), prolonged antimicrobial exposure (70%), central venous catheterization (60%), mechanical ventilation (55%), and total parenteral nutrition (50%). Elevated minimum inhibitory concentrations to fluconazole, amphotericin B, and echinocandin were observed in 25%, 6.7%, and 5% of Candida isolates, respectively. The 28-day all-cause mortality among candidemia cases was 25%.\nCONCLUSION: There is an increasing incidence of neonatal candidemia caused by C. parapsilosis complex. Effective management requires accurate species identification and antifungal susceptibility testing.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "割合",
+        "value": "7%",
+        "source": "RESULTS: Among 987 blood cultures from neonates with suspected sepsis, 60 (7%) yielded Candida species."
+      },
+      {
+        "item": "割合",
+        "value": "97%",
+        "source": "Non-albicans Candida species accounted for 97% of isolates, predominantly Candida parapsilosis complex (30%), Candida tropicalis (22%), and Candida pelliculosa (15%)."
+      },
+      {
+        "item": "割合",
+        "value": "30%",
+        "source": "Non-albicans Candida species accounted for 97% of isolates, predominantly Candida parapsilosis complex (30%), Candida tropicalis (22%), and Candida pelliculosa (15%)."
+      },
+      {
+        "item": "割合",
+        "value": "22%",
+        "source": "Non-albicans Candida species accounted for 97% of isolates, predominantly Candida parapsilosis complex (30%), Candida tropicalis (22%), and Candida pelliculosa (15%)."
+      },
+      {
+        "item": "割合",
+        "value": "15%",
+        "source": "Non-albicans Candida species accounted for 97% of isolates, predominantly Candida parapsilosis complex (30%), Candida tropicalis (22%), and Candida pelliculosa (15%)."
+      },
+      {
+        "item": "割合",
+        "value": "80%",
+        "source": "Significant risk factors included prematurity (80%), low birth weight (83%), prolonged antimicrobial exposure (70%), central venous catheterization (60%), mechanical ventilation (55%), and total parenteral nutrition (50%)."
+      },
+      {
+        "item": "割合",
+        "value": "83%",
+        "source": "Significant risk factors included prematurity (80%), low birth weight (83%), prolonged antimicrobial exposure (70%), central venous catheterization (60%), mechanical ventilation (55%), and total parenteral nutrition (50%)."
+      },
+      {
+        "item": "割合",
+        "value": "70%",
+        "source": "Significant risk factors included prematurity (80%), low birth weight (83%), prolonged antimicrobial exposure (70%), central venous catheterization (60%), mechanical ventilation (55%), and total parenteral nutrition (50%)."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43187462/",
+    "doi_url": "https://doi.org/10.4103/aam.aam_1547_26",
+    "created_at": "2026-12-15T15:23:31.236619+00:00"
+  },
+  {
+    "pmid": "43184849",
+    "doi": "10.1007/s13730-026-01215-1",
+    "category": "カテーテル新技術",
+    "title_en": "Peritoneal dialysis-related peritonitis caused by Rhodococcus sp. managed with catheter preservation: a case report and literature review.",
+    "title_ja": "",
+    "authors": "Kojima Mitsuharu, Hirahara Daichi, Ishihara Kota, Sato Yusuke, Ito Nagomi, Yoshioka Koki, Iwata Mari, Yokoi Junpei, Arata Hanayo",
+    "journal": "CEN case reports",
+    "publication_date": "2026-12-14",
+    "entry_date": "2026-12-14",
+    "study_design": "動物実験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "Peritoneal dialysis (PD)-related peritonitis caused by Rhodococcus is rare, and the optimal antimicrobial regimen and duration remain unclear. A 66-year-old Japanese man receiving automated PD presented with abdominal pain and cloudy effluent. The effluent white blood cell count was 3303/µL. Gram-positive rods were detected on day 3, and matrix-assisted laser desorption/ionization time-of-flight mass spectrometry identified Rhodococcus sp. on day 5 without definitive species identification. Empirical intraperitoneal cefazolin and ceftazidime were initiated. Cefazolin was replaced with vancomycin on day 4. Following genus-level identification on day 5, ceftazidime was discontinued and oral levofloxacin was added based on previous reports. Vancomycin was increased from 1.5 to 2.0 g weekly on day 9. The effluent white blood cell count fell below 100/µL on day 13. Combination therapy was continued for approximately 6 weeks and stopped on day 48. Symptoms resolved, the catheter was retained, and no relapse occurred during at least 4 weeks after treatment. Previous reports describe variable responses, including relapse requiring catheter removal. This case adds clinical experience of a favorable short-term outcome with catheter preservation in Rhodococcus sp. peritonitis. It does not establish the superiority of this regimen or the required treatment duration; longer follow-up is needed to assess sustained success.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43184849/",
+    "doi_url": "https://doi.org/10.1007/s13730-026-01215-1",
+    "created_at": "2026-12-15T15:23:34.595220+00:00"
+  },
+  {
+    "pmid": "43184689",
+    "doi": "10.1021/acs.langmuir.6c05712",
+    "category": "カテーテル新技術",
+    "title_en": "Density-Dependent Long-Term Antifouling Performance of Zwitterionic Coating on Polyurethane Substrates/Catheters.",
+    "title_ja": "",
+    "authors": "Qian Weijian, Zhu Qixian, Lei Lei, Liu Ziyuan, Geng Baozhang, Peng Wan, Liu Pingsheng",
+    "journal": "Langmuir : the ACS journal of surfaces and colloids",
+    "publication_date": "2026-12-14",
+    "entry_date": "2026-12-14",
+    "study_design": "動物実験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「coating」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [
+      "coating"
+    ],
+    "abstract_en": "Surface antifouling modification is an effective strategy to suppress biofouling on biomedical devices. However, conventional chemical \"grafting-to\" approaches face challenges in constructing polymer coatings with long-lasting biofouling resistance due to an intrinsic compositional trade-off in engineering reactive anchoring and functional antifouling motifs in copolymers. Here, we develop a sequential covalent grafting strategy to construct a bilayer zwitterionic polymer coating onto polyurethane (PU) substrates. Two random zwitterionic copolymers bearing coupled reactive motifs were rationally designed: 1) a zwitterionic/active ester copolymer (p(MPC-co-NHSMA), molar ratio of 70:30), enabling covalent binding to polydopamine-coated PU surfaces, and 2) a zwitterionic/amine copolymer (p(MPC-co-AMA), molar ratio of 80:20), capable of reacting with residual NHS esters in p(MPC-co-NHSMA) coating. Compared to only p(MPC-co-NHSMA)-coated substrates, their stepwise covalent grafting yielded denser zwitterionic motifs and fewer NHS residues on PU surfaces, leading to significant suppression of protein adsorption (40.6%) and platelet adhesion (>99%), as well as markedly superior resistance to bacterial biofilm formation (up to 14 days) and cell adhesion (up to 7 days). Moreover, this coating can be easily applied to PU catheters, substantially improving their surface lubricity & antibacterial ability. These findings provide new insights into constructing dense surface-functional coatings on diverse substrates for long-term applications.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "割合",
+        "value": "40.6%",
+        "source": "Compared to only p(MPC-co-NHSMA)-coated substrates, their stepwise covalent grafting yielded denser zwitterionic motifs and fewer NHS residues on PU surfaces, leading to significant suppression of protein adsorption (40.6%) and platelet adhesion (>99%), as well as markedly superior resistance to bacterial biofilm formation (up to 14 days) and cell adhesion (up to 7 days)."
+      },
+      {
+        "item": "割合",
+        "value": "99%",
+        "source": "Compared to only p(MPC-co-NHSMA)-coated substrates, their stepwise covalent grafting yielded denser zwitterionic motifs and fewer NHS residues on PU surfaces, leading to significant suppression of protein adsorption (40.6%) and platelet adhesion (>99%), as well as markedly superior resistance to bacterial biofilm formation (up to 14 days) and cell adhesion (up to 7 days)."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43184689/",
+    "doi_url": "https://doi.org/10.1021/acs.langmuir.6c05712",
+    "created_at": "2026-12-15T15:23:38.808075+00:00"
+  },
+  {
+    "pmid": "43181818",
+    "doi": "10.1186/s12916-026-05472-w",
+    "category": "カテーテル新技術",
+    "title_en": "Bacteriophage loss to medical surfaces and production devices: a hidden barrier in phage therapy.",
+    "title_ja": "",
+    "authors": "Banda Patricia B, Persy Vivien, Graiff Jan, Özdemir Esra, Tyc Olaf, Terfort Andreas, Higgins Paul G, Vehreschild Maria J G T, Classen Annika Y, Würstle Silvia",
+    "journal": "BMC medicine",
+    "publication_date": "2026-12-12",
+    "entry_date": "2026-12-13",
+    "study_design": "動物実験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "BACKGROUND: Bacteriophage (phage) therapy is re-emerging as a targeted antimicrobial strategy. Current dosing paradigms assume that formulation concentration determines delivered dose, without accounting for phage loss to clinical devices. Although retention on laboratory plastics is known, its impact on clinical and manufacturing materials remains poorly quantified.\nMETHODS: Here, we systematically assessed phage loss across two clinically relevant delivery devices-intravenous (IV) infusion tubes and urinary catheters-as well as during agitated incubation with bioreactor materials. Four phages targeting Escherichia coli, Staphylococcus aureus, Pseudomonas aeruginosa and Acinetobacter baumannii were analysed by plaque-based infectivity assays and fluorescence measurements to quantify viable and total phage retention.\nRESULTS: In IV infusion models, only 3-25% of input phages ΦA-C were recovered, with ΦB exhibiting the highest loss (3-6% recovery). In contrast, ΦD showed minimal loss (70-94% recovery). Urinary catheter models yielded recoveries of 17-84% while bioreactor materials had material-dependent recoveries ranging from 80 to 110% (Polycarbonate/Makrolon) and 49-67% in multilayer low-density polyethylene with an ethylene vinyl alcohol barrier (LDPE/EVOH). Preconditioning IV infusion tubes with human albumin partially mitigated losses, increasing recovery to 12-76% for ΦA-C and 65-98% for ΦD.\nCONCLUSIONS: Clinical device-mediated loss is a phage- and surface-dependent determinant of effective dose delivery, and accounting for such losses may improve the reproducibility of phage therapy.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "割合",
+        "value": "25%",
+        "source": "RESULTS: In IV infusion models, only 3-25% of input phages ΦA-C were recovered, with ΦB exhibiting the highest loss (3-6% recovery)."
+      },
+      {
+        "item": "割合",
+        "value": "6%",
+        "source": "RESULTS: In IV infusion models, only 3-25% of input phages ΦA-C were recovered, with ΦB exhibiting the highest loss (3-6% recovery)."
+      },
+      {
+        "item": "割合",
+        "value": "94%",
+        "source": "In contrast, ΦD showed minimal loss (70-94% recovery)."
+      },
+      {
+        "item": "割合",
+        "value": "84%",
+        "source": "Urinary catheter models yielded recoveries of 17-84% while bioreactor materials had material-dependent recoveries ranging from 80 to 110% (Polycarbonate/Makrolon) and 49-67% in multilayer low-density polyethylene with an ethylene vinyl alcohol barrier (LDPE/EVOH)."
+      },
+      {
+        "item": "割合",
+        "value": "110%",
+        "source": "Urinary catheter models yielded recoveries of 17-84% while bioreactor materials had material-dependent recoveries ranging from 80 to 110% (Polycarbonate/Makrolon) and 49-67% in multilayer low-density polyethylene with an ethylene vinyl alcohol barrier (LDPE/EVOH)."
+      },
+      {
+        "item": "割合",
+        "value": "67%",
+        "source": "Urinary catheter models yielded recoveries of 17-84% while bioreactor materials had material-dependent recoveries ranging from 80 to 110% (Polycarbonate/Makrolon) and 49-67% in multilayer low-density polyethylene with an ethylene vinyl alcohol barrier (LDPE/EVOH)."
+      },
+      {
+        "item": "割合",
+        "value": "76%",
+        "source": "Preconditioning IV infusion tubes with human albumin partially mitigated losses, increasing recovery to 12-76% for ΦA-C and 65-98% for ΦD."
+      },
+      {
+        "item": "割合",
+        "value": "98%",
+        "source": "Preconditioning IV infusion tubes with human albumin partially mitigated losses, increasing recovery to 12-76% for ΦA-C and 65-98% for ΦD."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43181818/",
+    "doi_url": "https://doi.org/10.1186/s12916-026-05472-w",
+    "created_at": "2026-12-15T15:23:42.750349+00:00"
+  },
+  {
     "pmid": "43175946",
     "doi": "10.3390/ijms272310504",
     "category": "尿路結石・細菌叢",
