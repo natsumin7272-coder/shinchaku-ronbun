@@ -109,6 +109,74 @@
     "created_at": "2026-12-15T15:23:27.061641+00:00"
   },
   {
+    "pmid": "43190991",
+    "doi": "10.1021/acs.langmuir.6c05034",
+    "category": "尿道カテーテル閉塞",
+    "title_en": "Linking Liquid-Solid Friction to Biofilm and Salt Encrustation Resistance on Molecularly Capped Liquid-like SOCAL Surfaces.",
+    "title_ja": "",
+    "authors": "Han Rui, Barrio-Zhang Hernán, Yaseen Kinza, Dawson Jack, Wei Huidong, Zhu Yufeng, Wells Gary G, Jakubovics Nicholas, McHale Glen, Chen Jinju",
+    "journal": "Langmuir : the ACS journal of surfaces and colloids",
+    "publication_date": "2026-12-15",
+    "entry_date": "2026-12-15",
+    "study_design": "in vitro研究",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "尿道カテーテル閉塞に関連し、特に「encrustation、proteus mirabilis、coating」の観点から確認価値があります。",
+    "relevance_score": 5,
+    "keywords": [
+      "encrustation",
+      "proteus mirabilis",
+      "coating"
+    ],
+    "abstract_en": "Catheter-associated urinary tract infections and mineral encrustation remain persistent clinical challenges, motivating the development of surfaces that resist bacterial and mineral accumulation. Recent studies have shown that uncapped slippery omniphobic covalently attached liquid-like (SOCAL) coatings reduce biofilm formation and that molecular capping markedly reduces kinetic liquid-solid friction. However, whether molecular capping enhances antibiofilm performance and whether SOCAL coatings resist both biofilm accumulation and mineral deposition under flow in physiologically relevant media, such as artificial urine, remain unclear. Here, we compared capped and uncapped SOCAL coatings with conventional poly(dimethylsiloxane) (PDMS) to assess droplet mobility, antibiofilm performance and mineral deposition in a model urinary environment. Biofilm accumulation was quantified using three-dimensional fluorescence imaging and image analysis, while mineral deposits were characterized using scanning electron microscopy and energy-dispersive X-ray spectroscopy. Capping produced modest changes in wettability but markedly increased droplet-sliding speed, consistent with reduced kinetic liquid-solid friction. Under static culture in tryptic soy broth and artificial urine medium (AUM), SOCAL coatings reduced initial attachment of Staphylococcus epidermidis and Pseudomonas aeruginosa by approximately 1 order of magnitude and long-term biofilm accumulation by more than 3 orders of magnitude relative to PDMS. Capping provided a modest additional antibiofilm benefit against S. epidermidis and a greater benefit against P. aeruginosa, indicating species-dependent responses to molecular modification. Dynamic-culture experiments in AUM, including with the strongly biomineralising species Proteus mirabilis, demonstrated sustained antibiofilm performance, with approximately three-order-of-magnitude reductions in biofilm formation relative to PDMS. SOCAL coatings also reduced surface mineral deposition, supporting their potential to limit encrustation. Together, these findings demonstrate that molecular capping increases droplet mobility and provides species-dependent antibiofilm benefits, while extending evidence for SOCAL performance to artificial urine under flow. Combined resistance to biofilm accumulation and mineral deposition supports further development of these coatings for urinary catheter applications.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43190991/",
+    "doi_url": "https://doi.org/10.1021/acs.langmuir.6c05034",
+    "created_at": "2026-12-16T09:29:35.343134+00:00"
+  },
+  {
+    "pmid": "43190969",
+    "doi": "10.1007/s12602-026-11325-y",
+    "category": "尿路結石・細菌叢",
+    "title_en": "Limosilactobacillus reuteri MLR-1109 Attenuated Kidney Stones Formation Through Degrading Oxalate and Enriching Short‑chain Fatty Acid-Producing Microbiota.",
+    "title_ja": "",
+    "authors": "Li Cong, Wu Yuzhuo, Zhang Shujing, Wang Yanna, Cheng Wei, Wang Yan, Tian Xiangge, Liu Shuxin, Huo Xiaokui, Ma Xiaochi",
+    "journal": "Probiotics and antimicrobial proteins",
+    "publication_date": "2026-12-15",
+    "entry_date": "2026-12-15",
+    "study_design": "in vitro研究",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "尿路結石・細菌叢に関連し、特に「microbiota」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [
+      "microbiota"
+    ],
+    "abstract_en": "Benefits of edible probiotic Limosilactobacillus reuteri covering gut microbiota regulation and renal protection are well recognized, yet its role in nephrolithiasis remains unclear. Herein, human-originated L. reuteri strains were screened for in vitro oxalate-degrading capacity, with strain MLR-1109 demonstrating 60% oxalate degradation efficiency. In ethylene glycol-induced rat and glyoxylate-induced mouse models of calcium oxalate (CaOx) nephrolithiasis, oral MLR-1109 alleviated renal CaOx deposition and inhibited mRNA expression of stone-related OPN, CD44, and Annexin A2 in kidney. It relieved renal edema and ischemic injury, improved renal function, ameliorated pathological renal lesions, normalized serum malondialdehyde and corrected superoxide dismutase activity. Renal transcriptomics confirmed that MLR-1109 alleviated glyoxylate-induced renal mitochondrial dysfunction and inflammatory cascades, downregulating renal mRNA levels of pro-inflammatory genes (Il6, Tnfα, Il1β), and reducing the infiltration of CD68⁺ macrophages and Ly6G⁺ neutrophils. MLR-1109 reshaped short-chain fatty acid (SCFA)-producing gut bacteria, such as Ligilactobacillus murinus, unclassified Muribaculaceae bacterium, and Paramuribaculum intestinale, thereby elevated fecal concentrations of propionate and butyrate. Finally, butyrate treatment restored cell viability, downregulated CD44 and Annexin A2 levels, inhibited pro-inflammatory and oxidative stress, and decreased the expression of mitochondrial respiratory chain-related genes mt-Nd2 and mt-Nd4 in a calcium oxalate monohydrate-induced HK-2 cell model. Taken together, MLR-1109 prevents CaOx nephrolithiasis via direct oxalate degradation and restoration of intestinal SCFA pools through microbiota modulation, which subsequently suppresses renal oxidative stress and inflammation. These findings support the application of MLR-1109 as a promising probiotic candidate for nutritional intervention and functional food sources.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "割合",
+        "value": "60%",
+        "source": "reuteri strains were screened for in vitro oxalate-degrading capacity, with strain MLR-1109 demonstrating 60% oxalate degradation efficiency."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43190969/",
+    "doi_url": "https://doi.org/10.1007/s12602-026-11325-y",
+    "created_at": "2026-12-16T09:29:38.129645+00:00"
+  },
+  {
     "pmid": "43184674",
     "doi": "10.4081/aiua.2026.16477",
     "category": "尿道カテーテル閉塞",
