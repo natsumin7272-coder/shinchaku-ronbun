@@ -1,5 +1,191 @@
 [
   {
+    "pmid": "43195792",
+    "doi": "10.2147/AMEP.S656295",
+    "category": "尿道カテーテル閉塞",
+    "title_en": "Improving Foundation Doctors' Confidence for Urinary Catheter-Related Complications: A Single-Cycle Quality Improvement Project of a Specialist-Led Teaching Intervention in a UK District General Hospital.",
+    "title_ja": "",
+    "authors": "Warren Alexandra, Wilcock Lucas, Ghoroghi Arash",
+    "journal": "Advances in medical education and practice",
+    "publication_date": "2026-01-01",
+    "entry_date": "2026-12-16",
+    "study_design": "動物実験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "尿道カテーテル閉塞に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "INTRODUCTION: Urinary catheterisation is a core procedural skill for newly qualified doctors, yet foundation year 1 (FY1; first postgraduate year) doctors frequently report limited exposure and low confidence, particularly in managing catheter-related complications encountered out of hours. We evaluated FY1 doctors' experience and confidence in urinary catheterisation and assessed whether a brief, specialist-led teaching intervention could improve their knowledge and preparedness for managing catheter-related complications.\nMETHODS: A single-cycle Plan-Do-Study-Act quality improvement project was conducted at the Royal Glamorgan Hospital and reported in accordance with SQUIRE 2.0. All FY1 doctors in post in May 2023, excluding those who had completed a urology placement, were invited to complete a baseline questionnaire assessing prior experience and confidence (10-point Likert scale) across five domains and a ten-item multiple-choice knowledge quiz. A one-hour session delivered by urology specialist registrars, underpinned by Kolb's experiential learning cycle, addressed practical catheterisation and the management of common complications. Assessments were repeated immediately afterwards. Pre- and post-intervention scores were compared using two-tailed paired t-tests; evaluation was framed using levels one and two of the Kirkpatrick model.\nRESULTS: Seventeen FY1 doctors completed the baseline questionnaire and eleven out of the original seventeen completed paired pre- and post-intervention assessments (35% attrition). Baseline exposure and confidence were low, especially for female catheterisation and the management of traumatic catheter removal, haematuria and blocked catheters. Confidence improved significantly across all five domains (all p<0.001), with the largest gains in management of traumatic catheter removal (mean difference +5.45) and female catheterisation (+4.91). Knowledge quiz scores rose from a mean of 4.18 to 8.00 out of 10 (mean difference +3.82; p<0.001).\nCONCLUSION: A brief, low-cost, specialist-led teaching session produced significant immediate improvements in FY1 doctors' knowledge and confidence, particularly in complication management, however long-term benefits were not assessed. The session has since been incorporated into surgical foundation induction and may offer a practical and transferable model for other training programmes.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "割合",
+        "value": "35%",
+        "source": "RESULTS: Seventeen FY1 doctors completed the baseline questionnaire and eleven out of the original seventeen completed paired pre- and post-intervention assessments (35% attrition)."
+      },
+      {
+        "item": "P値",
+        "value": "p<0.001",
+        "source": "Confidence improved significantly across all five domains (all p<0.001), with the largest gains in management of traumatic catheter removal (mean difference +5.45) and female catheterisation (+4.91)."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43195792/",
+    "doi_url": "https://doi.org/10.2147/AMEP.S656295",
+    "created_at": "2026-12-17T01:46:10.587541+00:00"
+  },
+  {
+    "pmid": "43197082",
+    "doi": "10.1007/s00192-026-07028-1",
+    "category": "カテーテル新技術",
+    "title_en": "Are Prophylactic Antibiotics Necessary for Urethral Bulking with Polyacrylamide Hydrogel? A Randomized Controlled Trial.",
+    "title_ja": "",
+    "authors": "Gao Tess, Khin Kaythi, Ow Rena, Holubyeva Anastasiya, McKevitt Mariah, Botros Carolyn, Adair Shaun, Dhariwal Laura, Caraballo Ricardo, Chiu Stephanie, Wasenda Erika",
+    "journal": "International urogynecology journal",
+    "publication_date": "2026-12-16",
+    "entry_date": "2026-12-16",
+    "study_design": "ランダム化比較試験／臨床試験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「hydrogel」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [
+      "hydrogel"
+    ],
+    "abstract_en": "INTRODUCTION AND HYPOTHESIS: The aim of this study was to evaluate the effectiveness of prophylactic antibiotics in decreasing urinary tract infection (UTI) rates after urethral bulking. We hypothesized that prophylactic antibiotics would not significantly decrease UTI rates.\nMETHODS: This was a randomized controlled trial performed at a single institution from November 2023 to October 2025. Participants were randomized to either receive an oral antibiotic (Abx) or no antibiotic (No Abx). The primary objective was to compare UTI rates with and without a prophylactic antibiotic for urethral bulking. UTI was defined as UTI symptoms with a positive urine culture of ≥ 103 CFU/mL. Secondary objectives included other procedural complications, stress urinary incontinence (SUI) symptom improvement, and desire for further SUI treatment. Given reported UTI rates of 24.8% without antibiotics and 1.6% with antibiotics and allowing for 10% dropout, a power analysis determined 35 participants per group would provide 80% power with a two-sided 5% significance level.\nRESULTS: The overall UTI rate was low, 2.9%, and was not statistically significant between the Abx and No Abx groups, 0% vs 5.7% (p = 0.49). Median time to developing a UTI was 4 days. Improvement of SUI symptoms were similar between groups (94.3% vs 97.1%, p > 0.99). Urinary retention requiring indwelling catheterization was the only other procedural complication, with rates similar between the two groups (8.6% vs 2.9%, p = 0.61).\nCONCLUSIONS: UTI rates after urethral bulking are low, and pre-procedural antibiotic administration did not demonstrate significant reduction in UTI rates.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "対象数",
+        "value": "35 participants",
+        "source": "Given reported UTI rates of 24.8% without antibiotics and 1.6% with antibiotics and allowing for 10% dropout, a power analysis determined 35 participants per group would provide 80% power with a two-sided 5% significance level."
+      },
+      {
+        "item": "割合",
+        "value": "24.8%",
+        "source": "Given reported UTI rates of 24.8% without antibiotics and 1.6% with antibiotics and allowing for 10% dropout, a power analysis determined 35 participants per group would provide 80% power with a two-sided 5% significance level."
+      },
+      {
+        "item": "割合",
+        "value": "1.6%",
+        "source": "Given reported UTI rates of 24.8% without antibiotics and 1.6% with antibiotics and allowing for 10% dropout, a power analysis determined 35 participants per group would provide 80% power with a two-sided 5% significance level."
+      },
+      {
+        "item": "割合",
+        "value": "10%",
+        "source": "Given reported UTI rates of 24.8% without antibiotics and 1.6% with antibiotics and allowing for 10% dropout, a power analysis determined 35 participants per group would provide 80% power with a two-sided 5% significance level."
+      },
+      {
+        "item": "割合",
+        "value": "80%",
+        "source": "Given reported UTI rates of 24.8% without antibiotics and 1.6% with antibiotics and allowing for 10% dropout, a power analysis determined 35 participants per group would provide 80% power with a two-sided 5% significance level."
+      },
+      {
+        "item": "割合",
+        "value": "5%",
+        "source": "Given reported UTI rates of 24.8% without antibiotics and 1.6% with antibiotics and allowing for 10% dropout, a power analysis determined 35 participants per group would provide 80% power with a two-sided 5% significance level."
+      },
+      {
+        "item": "割合",
+        "value": "2.9%",
+        "source": "RESULTS: The overall UTI rate was low, 2.9%, and was not statistically significant between the Abx and No Abx groups, 0% vs 5.7% (p = 0.49)."
+      },
+      {
+        "item": "割合",
+        "value": "0%",
+        "source": "Given reported UTI rates of 24.8% without antibiotics and 1.6% with antibiotics and allowing for 10% dropout, a power analysis determined 35 participants per group would provide 80% power with a two-sided 5% significance level."
+      },
+      {
+        "item": "割合",
+        "value": "5.7%",
+        "source": "RESULTS: The overall UTI rate was low, 2.9%, and was not statistically significant between the Abx and No Abx groups, 0% vs 5.7% (p = 0.49)."
+      },
+      {
+        "item": "P値",
+        "value": "p = 0.49",
+        "source": "RESULTS: The overall UTI rate was low, 2.9%, and was not statistically significant between the Abx and No Abx groups, 0% vs 5.7% (p = 0.49)."
+      },
+      {
+        "item": "P値",
+        "value": "p > 0.99",
+        "source": "Improvement of SUI symptoms were similar between groups (94.3% vs 97.1%, p > 0.99)."
+      },
+      {
+        "item": "P値",
+        "value": "p = 0.61",
+        "source": "Urinary retention requiring indwelling catheterization was the only other procedural complication, with rates similar between the two groups (8.6% vs 2.9%, p = 0.61)."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43197082/",
+    "doi_url": "https://doi.org/10.1007/s00192-026-07028-1",
+    "created_at": "2026-12-17T01:46:14.960725+00:00"
+  },
+  {
+    "pmid": "43194832",
+    "doi": "10.7759/cureus.121163",
+    "category": "カテーテル新技術",
+    "title_en": "Sepsis Mimic: Aquaporin-4-Positive Neuromyelitis Optica With Longitudinally Extensive Transverse Myelitis (LETM).",
+    "title_ja": "",
+    "authors": "Shetty Mahika, Pantangi Vivekanand, Chamarthi Venkata Sushma, Patri Jyothi R",
+    "journal": "Cureus",
+    "publication_date": "2026-12-01",
+    "entry_date": "2026-12-16",
+    "study_design": "動物実験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "Neuromyelitis optica spectrum disorder (NMOSD) is a rare autoimmune astrocytopathy that can mimic infectious and inflammatory conditions. We report a man in his 30s with congenital intellectual disability and a previously established diagnosis of aquaporin-4 immunoglobulin G (AQP4-IgG)-positive neuromyelitis optica spectrum disorder (NMOSD) who presented with a disease relapse characterized by acute bilateral lower extremity weakness, sensory deficits, and urinary retention, along with tachycardia, leukocytosis, and elevated inflammatory markers, initially concerning for severe sepsis. Initial evaluation focused on infectious meningoencephalitis; however, magnetic resonance imaging (MRI) revealed longitudinally extensive T2/short tau inversion recovery (STIR) hyperintensity extending from the cervical cord to T8-T9 with circumferential enhancement. Cerebrospinal fluid (CSF) analysis demonstrated elevated immunoglobulin G (IgG) synthesis without oligoclonal bands, and serum testing confirmed aquaporin-4 immunoglobulin G positivity. The patient was treated with high-dose intravenous methylprednisolone, plasma exchange, and eculizumab, resulting in partial motor improvement. However, he remained unable to stand independently and continued to require urinary catheterization at the time of transfer. This case highlights the diagnostic complexity of NMOSD and emphasizes the importance of early recognition and targeted immunotherapy to prevent irreversible neurological disability.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43194832/",
+    "doi_url": "https://doi.org/10.7759/cureus.121163",
+    "created_at": "2026-12-17T01:46:18.537923+00:00"
+  },
+  {
+    "pmid": "43195897",
+    "doi": "10.31486/toj.26.0003",
+    "category": "カテーテル新技術",
+    "title_en": "From Commensal to Catastrophic: Coagulase-Negative Staphylococcus Infection to Cardiac Transplantation.",
+    "title_ja": "",
+    "authors": "Gigi Josna, Sanford Corry Bryce, Fan Jerry",
+    "journal": "Ochsner journal",
+    "publication_date": "2026-01-01",
+    "entry_date": "2026-12-16",
+    "study_design": "動物実験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "BACKGROUND: Infective endocarditis caused by coagulase-negative staphylococci (CoNS) is increasingly recognized in patients with prosthetic valves and intracardiac devices. Although traditionally considered low-virulence organisms, CoNS-particularly Staphylococcus epidermidis-can cause destructive prosthetic valve infective endocarditis through biofilm formation, antimicrobial resistance, and periannular extension. Management is challenging, and outcomes are poor when infection is refractory to medical and surgical therapies.\nCASE REPORT: A 47-year-old female with a bioprosthetic mitral valve and multiple comorbidities, including stage 3B invasive ductal carcinoma, presented with cardiogenic shock, complete heart block, and multiorgan hypoperfusion. Echocardiography revealed severe biventricular dysfunction, severe aortic stenosis with regurgitation, and mobile echodensities on both the aortic and bioprosthetic mitral valves, as well as on intracardiac catheters. Blood cultures grew S epidermidis, confirming prosthetic valve infective endocarditis. Despite broad-spectrum antibiotics, mechanical circulatory support, and multidisciplinary evaluation, the patient remained in refractory cardiogenic shock and developed multiple cardioembolic cerebral infarcts, precluding definitive valve surgery. Given the extensive valvular involvement, neurologic complications, and failure of conventional therapies, orthotopic heart transplantation was pursued as a salvage strategy. The patient underwent successful transplantation on hospital day 40, followed by prolonged postoperative antimicrobial therapy and carefully tailored immunosuppression in the setting of active malignancy.\nCONCLUSION: This case highlights the aggressive potential of CoNS prosthetic valve infective endocarditis and underscores its diagnostic and therapeutic challenges. In select patients with intractable infection, extensive valvular destruction, and refractory cardiogenic shock, orthotopic heart transplantation may be a lifesaving option for definitive infection eradication when standard surgical approaches are not feasible.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43195897/",
+    "doi_url": "https://doi.org/10.31486/toj.26.0003",
+    "created_at": "2026-12-17T01:46:21.673663+00:00"
+  },
+  {
     "pmid": "43189883",
     "doi": "10.3389/fmicb.2026.2008178",
     "category": "尿路結石・細菌叢",
