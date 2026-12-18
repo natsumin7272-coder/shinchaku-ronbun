@@ -1,5 +1,108 @@
 [
   {
+    "pmid": "43201193",
+    "doi": "10.1007/s40203-026-00813-2",
+    "category": "PICRUSt2・機能予測",
+    "title_en": "Mechanistic insights into the diuretic activity of Brassica rapa leaves hydroalcoholic extract through network pharmacology, molecular docking, molecular dynamics, and in vivo evaluation.",
+    "title_ja": "",
+    "authors": "Dhondsekar Dipil, Mandlik Satish, Nilewar Shrikant, Mandlik Deepa",
+    "journal": "In silico pharmacology",
+    "publication_date": "2027-01-01",
+    "entry_date": "2026-12-17",
+    "study_design": "動物実験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "PICRUSt2・機能予測に関連し、特に「kegg」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [
+      "kegg"
+    ],
+    "abstract_en": "Brassica rapa L. (BRL) is traditionally used for the management of renal disorders; however, its diuretic potential and underlying mechanisms remain unclear. This study investigated the diuretic activity of Brassica rapa leaves hydroalcoholic extract (BRLHE) using network pharmacology, molecular docking, molecular dynamics simulation, and in vivo evaluation. Phytoconstituents were screened based on drug-likeness and pharmacokinetic properties, and their potential targets were identified through network pharmacology. Protein-protein interaction and functional enrichment analyses were performed to elucidate the molecular mechanisms associated with diuretic activity. Network pharmacology identified 53 overlapping targets between BRL phytoconstituents and diuretic-related genes, with TNF, PTGS2, PPARG, EGFR, and MAPK1 emerging as key hub targets. GO and KEGG enrichment analyses indicated the involvement of pathways related to inflammatory signalling, oxidative stress regulation, endothelial function, and renal homeostasis. Molecular docking demonstrated strong binding affinities of rutin, apigenin, quercetin, and β-sitosterol toward the selected targets, while molecular dynamics simulations supported the stability of the predicted protein-ligand interactions. The in vivo diuretic activity of BRLHE was evaluated in male Wistar rats (n = 6/group) at doses of 100, 200, and 400 mg/kg using a 24-h metabolic cage model, with furosemide as the standard. BRLHE significantly increased urine volume, urinary Na⁺ and Cl⁻ excretion, saluretic activity, and diuretic index, particularly at 200 and 400 mg/kg (P < 0.05-0.001). Additionally, BRLHE at 200 and 400 mg/kg significantly increased serum creatinine, uric acid, and BUN levels compared with the normal control group, while preserving normal renal histopathology. These findings demonstrate significant diuretic and saluretic activities of BRLHE through a multi-target mechanism, supporting its potential as a plant-derived diuretic agent.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "対象数",
+        "value": "n = 6",
+        "source": "The in vivo diuretic activity of BRLHE was evaluated in male Wistar rats (n = 6/group) at doses of 100, 200, and 400 mg/kg using a 24-h metabolic cage model, with furosemide as the standard."
+      },
+      {
+        "item": "P値",
+        "value": "P < 0.05",
+        "source": "BRLHE significantly increased urine volume, urinary Na⁺ and Cl⁻ excretion, saluretic activity, and diuretic index, particularly at 200 and 400 mg/kg (P < 0.05-0.001)."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43201193/",
+    "doi_url": "https://doi.org/10.1007/s40203-026-00813-2",
+    "created_at": "2026-12-18T00:29:59.315101+00:00"
+  },
+  {
+    "pmid": "43200963",
+    "doi": "10.3389/fmolb.2026.1995128",
+    "category": "PICRUSt2・機能予測",
+    "title_en": "Effects of storage conditions and freeze-thaw cycles on the stability of the urine metabolome.",
+    "title_ja": "",
+    "authors": "Luo Qikai, Yan Na, He Ran, Wang Shaoting, Zhang Lei, Shang Yiwei, He Qing, Jin Juan, He Qiang",
+    "journal": "Frontiers in molecular biosciences",
+    "publication_date": "2026-01-01",
+    "entry_date": "2026-12-17",
+    "study_design": "動物実験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "PICRUSt2・機能予測に関連し、特に「lc-ms、kegg」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [
+      "lc-ms",
+      "kegg"
+    ],
+    "abstract_en": "OBJECTIVE: This study describes the time and storage-dependent changes in the urinary metabolome of a single pooled specimen, using untargeted LC-MS/MS, as a descriptive, hypothesis-generating characterization of pre-analytical stability.\nMETHODS: A pooled morning urine sample from 16 healthy volunteers was aliquoted and subjected to varying storage conditions: room temperature (0, 2, 4, 6, and 8 h), up to five freeze-thaw cycles, and storage at -20 °C vs. -80 °C for 1, 6, and 12 months. Untargeted metabolomic analysis was performed using LC-MS/MS, and metabolite changes were described via principal component analysis, differential metabolite analysis, and KEGG pathway enrichment.\nRESULTS: In this single pooled specimen, changes in metabolite abundance were detectable after 2 h of room-temperature storage and became more pronounced by 4-6 h, with glutamate and aspartate showing the largest individual increases among the endogenous metabolites, and most changes being increases in abundance. Up to five freeze-thaw cycles altered fewer than 1% (5 of 910, 0.55%) of metabolites, with oxalate and a small number of freeze- or light-sensitive compounds as exceptions. Storage at -20 °C diverged progressively from -80 °C over 12 months; the largest single-metabolite changes were losses of oxalate (84%-92%), ascorbate/D-glucuronolactone (99% at 6 months) and N-acetylcysteine (92% at 6 months) and a gain of histamine (+491% at 12 months), whereas pathway-level enrichment was dominated by amino-acid and central-energy pathways.\nCONCLUSION: In this single pooled specimen from 16 healthy young adults, urine metabolome integrity was sensitive to room-temperature holding and storage temperature, and only minimally affected by freeze-thaw cycles. These descriptive observations can inform pre-analytical practice but require confirmation in independent pools and patient samples, and motivate targeted validation of the most sensitive metabolites identified here.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "割合",
+        "value": "1%",
+        "source": "Up to five freeze-thaw cycles altered fewer than 1% (5 of 910, 0.55%) of metabolites, with oxalate and a small number of freeze- or light-sensitive compounds as exceptions."
+      },
+      {
+        "item": "割合",
+        "value": "0.55%",
+        "source": "Up to five freeze-thaw cycles altered fewer than 1% (5 of 910, 0.55%) of metabolites, with oxalate and a small number of freeze- or light-sensitive compounds as exceptions."
+      },
+      {
+        "item": "割合",
+        "value": "84%",
+        "source": "Storage at -20 °C diverged progressively from -80 °C over 12 months; the largest single-metabolite changes were losses of oxalate (84%-92%), ascorbate/D-glucuronolactone (99% at 6 months) and N-acetylcysteine (92% at 6 months) and a gain of histamine (+491% at 12 months), whereas pathway-level enrichment was dominated by amino-acid and central-energy pathways."
+      },
+      {
+        "item": "割合",
+        "value": "92%",
+        "source": "Storage at -20 °C diverged progressively from -80 °C over 12 months; the largest single-metabolite changes were losses of oxalate (84%-92%), ascorbate/D-glucuronolactone (99% at 6 months) and N-acetylcysteine (92% at 6 months) and a gain of histamine (+491% at 12 months), whereas pathway-level enrichment was dominated by amino-acid and central-energy pathways."
+      },
+      {
+        "item": "割合",
+        "value": "99%",
+        "source": "Storage at -20 °C diverged progressively from -80 °C over 12 months; the largest single-metabolite changes were losses of oxalate (84%-92%), ascorbate/D-glucuronolactone (99% at 6 months) and N-acetylcysteine (92% at 6 months) and a gain of histamine (+491% at 12 months), whereas pathway-level enrichment was dominated by amino-acid and central-energy pathways."
+      },
+      {
+        "item": "割合",
+        "value": "491%",
+        "source": "Storage at -20 °C diverged progressively from -80 °C over 12 months; the largest single-metabolite changes were losses of oxalate (84%-92%), ascorbate/D-glucuronolactone (99% at 6 months) and N-acetylcysteine (92% at 6 months) and a gain of histamine (+491% at 12 months), whereas pathway-level enrichment was dominated by amino-acid and central-energy pathways."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43200963/",
+    "doi_url": "https://doi.org/10.3389/fmolb.2026.1995128",
+    "created_at": "2026-12-18T00:30:03.348691+00:00"
+  },
+  {
     "pmid": "43195792",
     "doi": "10.2147/AMEP.S656295",
     "category": "尿道カテーテル閉塞",
@@ -184,6 +287,115 @@
     "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43195897/",
     "doi_url": "https://doi.org/10.31486/toj.26.0003",
     "created_at": "2026-12-17T01:46:21.673663+00:00"
+  },
+  {
+    "pmid": "43199120",
+    "doi": "10.1177/10926429261516811",
+    "category": "尿道カテーテル閉塞",
+    "title_en": "Association Between Preoperative Urethral Catheterization and Urethral Stricture After Bipolar TUR-P: A Propensity Score-Matched Study.",
+    "title_ja": "",
+    "authors": "Ayten Ali, Tercan Mehmet, Kahraman Mert, Yıldız Oguzhan, Fakir Ali Emre, Ozlu Deniz Noyan, Gelmis Mucahit",
+    "journal": "Journal of laparoendoscopic & advanced surgical techniques. Part A",
+    "publication_date": "2026-12-16",
+    "entry_date": "2026-12-16",
+    "study_design": "ランダム化比較試験／臨床試験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "尿道カテーテル閉塞に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "BACKGROUND: To evaluate whether short-term preoperative urethral catheterization (PUC) influences the risk of postoperative urethral stricture (US) following bipolar transurethral resection of the prostate (TUR-P).\nMETHODS: A total of 996 patients who underwent bipolar TUR-P between January 2017 and March 2025 were retrospectively evaluated. Patients who were catheterized for 5-30 days due to acute preoperative urinary retention were classified as the catheter group (n = 175), while the others were classified as the control group (n = 821). A 1:1 propensity score matching (PSM) was performed between the groups, and the primary endpoint was defined as the development of postoperative US.\nRESULTS: After PSM, each group included 170 patients. The US rate was found to be 4.7% in the catheter group and 12.3% in the control group (P = .002). In a conditional logistic regression analysis, PUC significantly reduced the development of US. Results were confirmed by an inverse probability of treatment weighting sensitivity analysis (odds ratio [OR]: 0.37; P = .010) and a multivariate analysis conducted on the entire cohort (OR: 0.44; P = .026).\nCONCLUSIONS: PUC may significantly reduce the risk of developing US following bipolar TUR-P. The efficacy of this low-cost and easily implementable approach should be validated by prospective, randomized trials.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "対象数",
+        "value": "996 patients",
+        "source": "METHODS: A total of 996 patients who underwent bipolar TUR-P between January 2017 and March 2025 were retrospectively evaluated."
+      },
+      {
+        "item": "対象数",
+        "value": "n = 175",
+        "source": "Patients who were catheterized for 5-30 days due to acute preoperative urinary retention were classified as the catheter group (n = 175), while the others were classified as the control group (n = 821)."
+      },
+      {
+        "item": "対象数",
+        "value": "n = 821",
+        "source": "Patients who were catheterized for 5-30 days due to acute preoperative urinary retention were classified as the catheter group (n = 175), while the others were classified as the control group (n = 821)."
+      },
+      {
+        "item": "対象数",
+        "value": "170 patients",
+        "source": "RESULTS: After PSM, each group included 170 patients."
+      },
+      {
+        "item": "割合",
+        "value": "4.7%",
+        "source": "The US rate was found to be 4.7% in the catheter group and 12.3% in the control group (P = .002)."
+      },
+      {
+        "item": "割合",
+        "value": "12.3%",
+        "source": "The US rate was found to be 4.7% in the catheter group and 12.3% in the control group (P = .002)."
+      },
+      {
+        "item": "P値",
+        "value": "P = .002",
+        "source": "The US rate was found to be 4.7% in the catheter group and 12.3% in the control group (P = .002)."
+      },
+      {
+        "item": "P値",
+        "value": "P = .010",
+        "source": "Results were confirmed by an inverse probability of treatment weighting sensitivity analysis (odds ratio [OR]: 0.37; P = .010) and a multivariate analysis conducted on the entire cohort (OR: 0.44; P = .026)."
+      },
+      {
+        "item": "P値",
+        "value": "P = .026",
+        "source": "Results were confirmed by an inverse probability of treatment weighting sensitivity analysis (odds ratio [OR]: 0.37; P = .010) and a multivariate analysis conducted on the entire cohort (OR: 0.44; P = .026)."
+      },
+      {
+        "item": "オッズ比",
+        "value": "OR: 0.44",
+        "source": "Results were confirmed by an inverse probability of treatment weighting sensitivity analysis (odds ratio [OR]: 0.37; P = .010) and a multivariate analysis conducted on the entire cohort (OR: 0.44; P = .026)."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43199120/",
+    "doi_url": "https://doi.org/10.1177/10926429261516811",
+    "created_at": "2026-12-18T00:29:54.671571+00:00"
+  },
+  {
+    "pmid": "43199428",
+    "doi": "10.1038/s41467-026-79370-3",
+    "category": "カテーテル新技術",
+    "title_en": "Biological pacemaker enables device-free rhythm restoration and rescue of syncope-like episodes.",
+    "title_ja": "",
+    "authors": "Liu Chih-Min, Weng Ching-Hui, Chou Pei-Chun, Tsai Peng-Chin, Cheng Tzu-Hao, Lin Min-Yi, Tseng Jou-Yi, Su Yu-Cheng, Hsu Chih-Sin, Lin Yu-Hong, Chen Shih-Ann, Hu Yu-Feng",
+    "journal": "Nature communications",
+    "publication_date": "2026-12-16",
+    "entry_date": "2026-12-16",
+    "study_design": "動物実験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「hydrogel」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [
+      "hydrogel"
+    ],
+    "abstract_en": "Biological pacemakers offer a promising alternative to electronic devices for life-threatening bradycardia, avoiding risks of infection, lead failure, and absent autonomic responsiveness. Biomaterials can reprogram quiescent ventricular cardiomyocytes into pacemaker cells without viral vectors, genetic modification, or exogenous cell therapy. Here we show that intracardiac injection of silk fibroin hydrogel generates a functional, device-free biological pacemaker in a porcine model of complete heart block with syncope. This intervention restores physiological, autonomically regulated rhythms and prevents syncope-like episodes. Induced pacemaker cells show distinct morphology and HCN4 expression at injection sites in treated animals, but not in controls. The biological pacemaker meets clinically relevant pacing thresholds, fully replaces electronic pacing, and demonstrates a favorable safety profile. Intracardiac echocardiography-guided catheter delivery enables precise, titratable administration while minimizing off-target effects. These findings establish silk fibroin hydrogel as a clinically scalable platform for device-free rhythm restoration and provide a foundation for future clinical translation.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43199428/",
+    "doi_url": "https://doi.org/10.1038/s41467-026-79370-3",
+    "created_at": "2026-12-18T00:30:05.411330+00:00"
   },
   {
     "pmid": "43189883",
