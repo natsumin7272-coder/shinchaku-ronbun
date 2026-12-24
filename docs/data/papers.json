@@ -34,6 +34,157 @@
     "created_at": "2026-12-23T01:20:27.737988+00:00"
   },
   {
+    "pmid": "43227747",
+    "doi": "10.1016/j.micres.2026.128904",
+    "category": "カテーテル新技術",
+    "title_en": "Glucose-derived lactate promotes Staphylococcus aureus biofilm formation through SarA K72 lactylation-mediated matrix remodeling.",
+    "title_ja": "",
+    "authors": "Wei Yujie, Nie Zhengchao, Lu Bing, Liu Gan, Liu Xueer, Zhang Shanshan, Shi Lan, Dai Yuanyuan, Ma Xiaoling, Chang Wenjiao",
+    "journal": "Microbiological research",
+    "publication_date": "2026-12-21",
+    "entry_date": "2026-12-22",
+    "study_design": "動物実験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「lc-ms」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [
+      "lc-ms"
+    ],
+    "abstract_en": "Staphylococcus aureus biofilm formation is a critical driver of persistent infections in diabetic patients, yet the metabolic cues that link hyperglycemia to biofilm structural remodeling remain incompletely understood. Here, we demonstrate that glucose-derived lactate accumulation enhances global protein lysine lactylation and biofilm matrix accumulation, whereas pharmacological inhibition of lactate production attenuates these effects. Screening of lactylated proteins identified staphylococcal accessory regulator A (SarA) as a key functional target. Site-directed mutagenesis pinpointed K72 within the winged-helix DNA-binding domain as a key residue contributing to the full glucose-induced biofilm response. LC-MS/MS directly identified endogenous SarA K72 lactylation in MW2 under both TSB and glucose-supplemented conditions. The K72Q substitution strengthened SarA binding to the icaA and fnbA promoters and increased the transcript levels of both genes. It also promoted the accumulation of polysaccharide intercellular adhesin (PIA) and extracellular proteins, thereby remodeling the biofilm matrix and enhancing biofilm formation. Conversely, the K72R substitution impaired promoter binding and biofilm formation. In a subcutaneous catheter infection model in diabetic mice, both inhibition of lactate production and infection with the SarA K72R mutant strain significantly reduced catheter-associated bacterial burden and attenuated biofilm-like structures in vivo. Collectively, our findings support a role for SarA K72 lactylation in glucose-driven biofilm matrix remodeling and highlight this modification as a potential target for anti-biofilm strategies in diabetes-associated S. aureus infections.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43227747/",
+    "doi_url": "https://doi.org/10.1016/j.micres.2026.128904",
+    "created_at": "2026-12-24T01:24:22.711885+00:00"
+  },
+  {
+    "pmid": "43229114",
+    "doi": "10.1186/s12893-026-04233-z",
+    "category": "カテーテル新技術",
+    "title_en": "Multimodal analgesic approach using poloxamer 407-based ropivacaine hydrogel and scheduled intravenous acetaminophen following totally laparoscopic distal gastrectomy: a retrospective cohort study.",
+    "title_ja": "",
+    "authors": "Lim Dongwon, Chung Jae Hun, Kim Hyun Sung, Kim Hyun Yul, Choi Byung Hyun, Hwang Sun-Hwi, Lee Si-Hak",
+    "journal": "BMC surgery",
+    "publication_date": "2026-10-03",
+    "entry_date": "2026-12-22",
+    "study_design": "前向き研究",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「hydrogel」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [
+      "hydrogel"
+    ],
+    "abstract_en": "BACKGROUND: For laparoscopic gastrectomy, patient-controlled intravenous analgesia (PCIA) alone is often insufficient and may contribute to excessive opioid consumption. Current Enhanced Recovery After Surgery (ERAS) guidelines recommend multimodal analgesia (MMA). This study evaluated whether an MMA regimen-PCIA combined with poloxamer 407-based ropivacaine hydrogel and scheduled intravenous (IV) acetaminophen-improves postoperative outcomes compared to conventional PCIA.\nMETHODS: This single-center retrospective cohort study (March 2022-February 2024) included patients undergoing totally laparoscopic distal gastrectomy (TLDG) for gastric cancer. The PCIA group (n = 168) received PCIA with additional analgesics as needed; the MMA group (n = 131) additionally received poloxamer 407-based ropivacaine hydrogel wound infiltration and scheduled IV acetaminophen. The primary endpoint was postoperative pain intensity from the Post-Anesthesia Care Unit (PACU) to postoperative day (POD) 5. Secondary endpoints included additional rescue opioid consumption, clinical pathway (CP) completion, recovery parameters, opioid-related adverse events (ORAEs), and postoperative complications.\nRESULTS: NRS scores were significantly lower in the MMA group from POD 0 through POD 3, and on the morning of POD 4 (all p < 0.05); the difference at PACU admission was small and did not reach statistical significance (p = 0.184). Additional rescue opioid consumption was consistently reduced, most pronounced on POD 0 (p < 0.001). The MMA group showed higher CP completion (79.4% vs. 63.1%, p = 0.002), shorter hospital stay (6.7 vs. 7.7 days, p = 0.014). ORAEs were lower (nausea 6.9% vs. 25.6%, p < 0.001; urinary retention 3.8% vs. 11.3%, p = 0.018). Overall complications were fewer in the MMA group (3.1% vs. 20.8%, p < 0.001), particularly delayed gastric emptying (0.8% vs. 9.5%, p = 0.001) and pneumonia (0% vs. 3.6%, p = 0.037). No significant difference in liver enzyme elevations was detected within the limits of this single-center cohort.\nCONCLUSIONS: This MMA protocol provided statistically superior, though clinically modest, analgesia, reduced additional rescue opioid requirements and ORAEs, and facilitated faster recovery with fewer complications after TLDG. Given the large relative magnitude of the complication reductions, particularly for DGE, these findings represent an exploratory association rather than a confirmed causal effect of the analgesic protocol and should be interpreted with appropriate caution pending confirmation in a prospective study. This simple, catheter-free, opioid-sparing regimen may represent a safe and effective ERAS strategy for gastric cancer surgery.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "対象数",
+        "value": "n = 168",
+        "source": "The PCIA group (n = 168) received PCIA with additional analgesics as needed; the MMA group (n = 131) additionally received poloxamer 407-based ropivacaine hydrogel wound infiltration and scheduled IV acetaminophen."
+      },
+      {
+        "item": "対象数",
+        "value": "n = 131",
+        "source": "The PCIA group (n = 168) received PCIA with additional analgesics as needed; the MMA group (n = 131) additionally received poloxamer 407-based ropivacaine hydrogel wound infiltration and scheduled IV acetaminophen."
+      },
+      {
+        "item": "割合",
+        "value": "79.4%",
+        "source": "The MMA group showed higher CP completion (79.4% vs."
+      },
+      {
+        "item": "割合",
+        "value": "63.1%",
+        "source": "63.1%, p = 0.002), shorter hospital stay (6.7 vs."
+      },
+      {
+        "item": "割合",
+        "value": "6.9%",
+        "source": "ORAEs were lower (nausea 6.9% vs."
+      },
+      {
+        "item": "割合",
+        "value": "25.6%",
+        "source": "25.6%, p < 0.001; urinary retention 3.8% vs."
+      },
+      {
+        "item": "割合",
+        "value": "3.8%",
+        "source": "25.6%, p < 0.001; urinary retention 3.8% vs."
+      },
+      {
+        "item": "割合",
+        "value": "11.3%",
+        "source": "11.3%, p = 0.018)."
+      },
+      {
+        "item": "割合",
+        "value": "3.1%",
+        "source": "63.1%, p = 0.002), shorter hospital stay (6.7 vs."
+      },
+      {
+        "item": "割合",
+        "value": "20.8%",
+        "source": "20.8%, p < 0.001), particularly delayed gastric emptying (0.8% vs."
+      },
+      {
+        "item": "P値",
+        "value": "p < 0.05",
+        "source": "RESULTS: NRS scores were significantly lower in the MMA group from POD 0 through POD 3, and on the morning of POD 4 (all p < 0.05); the difference at PACU admission was small and did not reach statistical significance (p = 0.184)."
+      },
+      {
+        "item": "P値",
+        "value": "p = 0.184",
+        "source": "RESULTS: NRS scores were significantly lower in the MMA group from POD 0 through POD 3, and on the morning of POD 4 (all p < 0.05); the difference at PACU admission was small and did not reach statistical significance (p = 0.184)."
+      },
+      {
+        "item": "P値",
+        "value": "p < 0.001",
+        "source": "Additional rescue opioid consumption was consistently reduced, most pronounced on POD 0 (p < 0.001)."
+      },
+      {
+        "item": "P値",
+        "value": "p = 0.002",
+        "source": "63.1%, p = 0.002), shorter hospital stay (6.7 vs."
+      },
+      {
+        "item": "P値",
+        "value": "p = 0.014",
+        "source": "7.7 days, p = 0.014)."
+      },
+      {
+        "item": "P値",
+        "value": "p = 0.018",
+        "source": "11.3%, p = 0.018)."
+      },
+      {
+        "item": "P値",
+        "value": "p = 0.001",
+        "source": "9.5%, p = 0.001) and pneumonia (0% vs."
+      },
+      {
+        "item": "P値",
+        "value": "p = 0.037",
+        "source": "3.6%, p = 0.037)."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43229114/",
+    "doi_url": "https://doi.org/10.1186/s12893-026-04233-z",
+    "created_at": "2026-12-24T01:24:25.858373+00:00"
+  },
+  {
     "pmid": "43224410",
     "doi": "10.1186/s12951-026-05080-z",
     "category": "カテーテル新技術",
