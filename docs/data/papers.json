@@ -1,5 +1,126 @@
 [
   {
+    "pmid": "43237560",
+    "doi": "10.1093/molecular-omics/aaiag029",
+    "category": "尿路結石・メタボローム",
+    "title_en": "Enhanced Protein Sequence Coverage Using MaxQuant and PowerNovo2 in Blood Plasma from Men with Urological Diseases.",
+    "title_ja": "",
+    "authors": "Nikolsky Kirill S, Butkova Tatiana V, Nakhod Valeria I, Petrovskiy Denis V, Kopylov Arthur T, Rudnev Vladimir R, Kulikova Liudmila I, Malsagova Kristina A, Merkusheva Liudmila I, Dudinskaya Ekaterina N, Enikeev Dmitry V, Potoldykova Natalia V, Izotov Alexander A, Kaysheva Anna L",
+    "journal": "Molecular omics",
+    "publication_date": "2026-12-24",
+    "entry_date": "2026-12-24",
+    "study_design": "コホート研究",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "尿路結石・メタボロームに関連し、特に「urolithiasis、lc-ms」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [
+      "urolithiasis",
+      "lc-ms"
+    ],
+    "abstract_en": "Urological diseases, including kidney cancer, prostate cancer, benign prostatic hyperplasia, and urolithiasis, represent a significant medical and social burden due to their high prevalence among elderly men, while their noninvasive differential diagnosis remains a challenging task. In the present study, a comparative proteomic analysis of blood plasma was performed across five male cohorts: patients with kidney cancer (n = 31), prostate cancer (n = 50), benign prostatic hyperplasia (n = 18), benign kidney diseases, including urolithiasis and kidney cysts (combined group, n = 13), and healthy male donors (n = 19). Samples were analyzed by LC-MS/MS in data-dependent acquisition mode using a dual identification strategy: conventional database searching with MaxQuant and de novo sequencing with the PowerNovo2 algorithm - a non-autoregressive model based on generative normalizing flows. Combining the results of the two approaches did not lead to a substantial increase in the number of protein identifications; however, it improved the reliability of protein annotations and increased the median amino acid sequence coverage compared with either method alone. A total of 140 common protein identifications were found for the two algorithms. Differentially expressed proteins were predominantly associated with complement activation and acute-phase response, lipid transport and metabolism, angiogenesis, cell adhesion, and the coagulation cascade. These functional categories enabled partial stratification of the disease groups in multivariate statistical analysis. The obtained results demonstrate that incorporating de novo sequencing into the routine workflow of clinical plasma proteomic profiling enhances the informativeness of the analysis.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "対象数",
+        "value": "n = 31",
+        "source": "In the present study, a comparative proteomic analysis of blood plasma was performed across five male cohorts: patients with kidney cancer (n = 31), prostate cancer (n = 50), benign prostatic hyperplasia (n = 18), benign kidney diseases, including urolithiasis and kidney cysts (combined group, n = 13), and healthy male donors (n = 19)."
+      },
+      {
+        "item": "対象数",
+        "value": "n = 50",
+        "source": "In the present study, a comparative proteomic analysis of blood plasma was performed across five male cohorts: patients with kidney cancer (n = 31), prostate cancer (n = 50), benign prostatic hyperplasia (n = 18), benign kidney diseases, including urolithiasis and kidney cysts (combined group, n = 13), and healthy male donors (n = 19)."
+      },
+      {
+        "item": "対象数",
+        "value": "n = 18",
+        "source": "In the present study, a comparative proteomic analysis of blood plasma was performed across five male cohorts: patients with kidney cancer (n = 31), prostate cancer (n = 50), benign prostatic hyperplasia (n = 18), benign kidney diseases, including urolithiasis and kidney cysts (combined group, n = 13), and healthy male donors (n = 19)."
+      },
+      {
+        "item": "対象数",
+        "value": "n = 13",
+        "source": "In the present study, a comparative proteomic analysis of blood plasma was performed across five male cohorts: patients with kidney cancer (n = 31), prostate cancer (n = 50), benign prostatic hyperplasia (n = 18), benign kidney diseases, including urolithiasis and kidney cysts (combined group, n = 13), and healthy male donors (n = 19)."
+      },
+      {
+        "item": "対象数",
+        "value": "n = 19",
+        "source": "In the present study, a comparative proteomic analysis of blood plasma was performed across five male cohorts: patients with kidney cancer (n = 31), prostate cancer (n = 50), benign prostatic hyperplasia (n = 18), benign kidney diseases, including urolithiasis and kidney cysts (combined group, n = 13), and healthy male donors (n = 19)."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43237560/",
+    "doi_url": "https://doi.org/10.1093/molecular-omics/aaiag029",
+    "created_at": "2026-12-25T01:17:16.362157+00:00"
+  },
+  {
+    "pmid": "43237977",
+    "doi": "10.3390/diseases14120486",
+    "category": "カテーテル新技術",
+    "title_en": "Urinary Tract and Gastrointestinal Infections: Parallel Epidemiology, the Intestinal Reservoir and Sex Differences in Prevention and Treatment.",
+    "title_ja": "",
+    "authors": "Shorabaev Erik, Sadanov Amankeldi, Orasymbet Saltanat, Ratnikova Irina, Baimakhanova Baiken, Xetayeva Gulzakira, Tanirbergenova Ainur, Rabandiyarov Marat, Maimakova Akmaral, Turgumbayeva Aknur",
+    "journal": "Diseases (Basel, Switzerland)",
+    "publication_date": "2026-12-09",
+    "entry_date": "2026-12-24",
+    "study_design": "動物実験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「microbiota」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [
+      "microbiota"
+    ],
+    "abstract_en": "BACKGROUND: Urogenital and gastrointestinal infections are usually examined separately, although both show marked sex differences and the gut is the principal reservoir of uropathogens. The two groups are connected through the intestinal microbial community and through antimicrobial exposure, not through a shared spectrum of enteric pathogens: the organisms causing urinary tract infection (UTI) are recruited from commensal gut microbiota.\nMETHODS: Narrative review of 89 publications identified in PubMed, Scopus and Web of Science up to October 2026; estimates were not pooled, and the two sites were compared only where measured comparably.\nRESULTS: The two burdens are not directly comparable. For intestinal infections, the age-standardised DALY rate fell between 1990 and 2021, whereas absolute case numbers did not fall proportionally because of population growth and ageing; for UTI, the rise up to 2050 is a model-based projection rather than an observed trend. Both estimates are global and all-age. Female predominance in UTI incidence reverses for mortality. In intestinal infections, the sex difference depends on pathogen and age and reverses in favour of women between 15 and 44 years, partly overlapping the peak of UTI incidence in women, for which exposure, ascertainment and hormonal explanations cannot be distinguished on present data. Gut dysbiosis and antibiotic therapy act as shared upstream determinants rather than as a causal bridge between the two diseases; catheterisation attenuates the sex difference without equalising risk; whether diabetes modifies it is not established.\nCONCLUSIONS: The two systems are better treated as interrelated through the intestinal reservoir and antimicrobial exposure. Empirical therapy should account for sex and age, avoid treating asymptomatic bacteriuria, and limit antibacterial load so as to preserve the gut microbiota.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43237977/",
+    "doi_url": "https://doi.org/10.3390/diseases14120486",
+    "created_at": "2026-12-25T01:17:19.970847+00:00"
+  },
+  {
+    "pmid": "43235650",
+    "doi": "10.3760/cma.j.cn112150-20251226-01227",
+    "category": "カテーテル新技術",
+    "title_en": "[Antibacterial activity of the antimalarial drug INE963 against Staphylococcus epidermidis].",
+    "title_ja": "",
+    "authors": "Hong Y L, Lu L H, Liu Y Q, Li M N, Sun Y P, Liu M Q, Li J X, Li L H, Wu Y",
+    "journal": "Zhonghua yu fang yi xue za zhi [Chinese journal of preventive medicine]",
+    "publication_date": "2026-12-06",
+    "entry_date": "2026-12-24",
+    "study_design": "in vitro研究",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "Objective: To investigate the antibacterial activity of the antimalarial drug INE963 against Staphylococcus epidermidis(S. epidermidis). Methods: This was an experimental study of the antibacterial and anti-biofilm effects against S. epidermidis. The S. epidermidis standard strain RP62A and clinical strains were isolated from ocular secretion samples of ophthalmology outpatients at the First Hospital of Changsha between January 2022 and January 2024. Broth microdilution assays were used to assess the susceptibility of S. epidermidis to INE963 and the risk of resistance induction. Time-growth curve was used to evaluate the time-and concentration-dependent antibacterial activity Crystal violet and XTT staining were used to determine biofilm formation inhibition and mature biofilm eradication. Titanium disc and urinary catheter biofilm models were established in vitro to evaluate the capacity of INE963 to eradicate mature biofilms on medical material surfaces, and a mouse skin abscess model was used to assess its in vivo antibacterial activity. Results: The minimum inhibitory concentration (MIC) of INE963 against the standard S. epidermidis strain RP62A was 1 μg/ml, and the MICs against clinical S. epidermidis strains ranged from 0.5 to 1 μg/ml. Time-growth curves showed that INE963 at concentrations of ≥1 μg/ml significantly inhibited bacterial proliferation. After continuous exposure to sub-MIC INE963 for 14 days, no resistant S. epidermidis mutants were detected. In vitro biofilm experiments showed that INE963 at 1/4×MIC significantly inhibited biofilm formation, reducing the biofilm biomass A570 nm from 3.75±0.02 to 1.20±0.22, F(7, 16)=97.03, P<0.01; INE963 at 32×MIC effectively eradicated mature biofilms, with the A570 nm decreasing from 3.61±0.03 to 2.04±0.71, F(6, 14)=25.02, P<0.01. The titanium disc biofilm model showed that INE963 at 8×MIC effectively eradicated mature biofilms on the titanium surface, reducing the biofilm biomass A570 nm from 2.92±0.09 to 0.93±0.20, F(7, 16)=121.90, P<0.01. The urinary catheter biofilm model showed that INE963 at 64×MIC reduced the bacterial load within the biofilm from (7.32±0.05) lg CFU/ml to (4.86±0.21) lg CFU/ml, F(4, 10)=138.90, P<0.01. The mouse skin abscess model showed that INE963 at 15 mg/kg reduced the viable bacterial count in abscesses from (6.35±0.46) lg (CFU/abscess) to (2.45±0.07) lg (CFU/abscess), F(2, 15)=274.10, P<0.01. Conclusion: The antimalarial drug INE963 may exhibit significant in vitro and in vivo antibacterial activity against S. epidermidis, particularly in effectively inhibiting and eradicating the biofilms formed by the bacterium, and shows a low propensity for resistance induction.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "P値",
+        "value": "P<0.01",
+        "source": "In vitro biofilm experiments showed that INE963 at 1/4×MIC significantly inhibited biofilm formation, reducing the biofilm biomass A570 nm from 3.75±0.02 to 1.20±0.22, F(7, 16)=97.03, P<0.01; INE963 at 32×MIC effectively eradicated mature biofilms, with the A570 nm decreasing from 3.61±0.03 to 2.04±0.71, F(6, 14)=25.02, P<0.01."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43235650/",
+    "doi_url": "https://doi.org/10.3760/cma.j.cn112150-20251226-01227",
+    "created_at": "2026-12-25T01:17:22.854038+00:00"
+  },
+  {
     "pmid": "43225381",
     "doi": "10.21037/gpm-25-26",
     "category": "尿道カテーテル閉塞",
