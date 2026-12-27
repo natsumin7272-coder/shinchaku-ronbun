@@ -1,5 +1,79 @@
 [
   {
+    "pmid": "43241912",
+    "doi": "10.1016/j.ijid.2026.109391",
+    "category": "カテーテル新技術",
+    "title_en": "Multidrug-resistant Enterobacterales in long-term care facilities in Italy (April-June 2024): a prospective genomic point-prevalence study.",
+    "title_ja": "",
+    "authors": "Asperges Erika, Pagani MDElisabetta, Cambieri Patrizia, Mileto Irene, Kuka Angela, Petazzoni Greta, Corbella Marta, Merla Cristina, Bono Enrica, Marvulli Lea Nadia, Giordani Paola, Puci Flavia, Salvaderi Andrea, Sangani Aurelia, Sangaletti Gloria, Maffezzoni Marcello, Gerola Margherita, Minucci Rita, Lerta Sonia, Celsi Alessia, Arcuri Alessia, Tavano Angelo, Cecconami Lorella, Paiano Anna, Scudiero Ylenia, Klersy Catherine, Sacchi Paolo, Bruno Raffaele",
+    "journal": "International journal of infectious diseases : IJID : official publication of the International Society for Infectious Diseases",
+    "publication_date": "2026-12-25",
+    "entry_date": "2026-12-25",
+    "study_design": "動物実験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "BACKGROUND: Residents of long-term care facilities (LTCFs) often accumulate risk factors for multidrug-resistant organisms (MDRO) colonisation. We assessed the point prevalence of MDRO colonisation across the LTCFs of an Italian province, identified risk factors and used genomics to explore transmission.\nMETHODS: In a prospective point-prevalence study (Pavia, April-June 2024), stool samples from LTCF residents were screened for ESBL-producing and carbapenem-resistant Enterobacterales (CRE). Risk factors for colonisation were analysed using mixed-effects logistic regression with a random intercept for facility to account for LTCF heterogeneity; a subset of ESBL isolates and all CRE were whole-genome sequenced.\nFINDINGS: We analysed data from 13 LTCFs and 578 patients (median age 87.0 years, IQR 83.0-92.0, 439 (76.0%) female). Colonisation by MDROs was detected in 289 residents (50.0%), mainly by ESBL-producers (275, 95.2%), followed by CRE (23, 8.0%). Urinary catheter use was the only independent risk factor (OR 4.40, 95% CI 1.58-12.29, p=0.005). Escherichia coli ST131 was the dominant clone, and several LTCF isolates were genomically related to carbapenemase- and ESBL-producing clones circulating in the provincial hospital.\nINTERPRETATION: Half of these LTCF residents carried MDROs, and genomic links to hospital clones indicate that LTCFs are embedded in a regional transmission network. Infection-control and antimicrobial-stewardship interventions should be shared across levels of care.\nFUNDING: This research was supported by EU funding within the NextGenerationEU-MUR PNRR Extended Partnership initiative on Emerging Infectious Diseases (Project no. PE13 INF-ACT - PE_0000007 - F13C22001220007 - M33, INF-ACT).",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "対象数",
+        "value": "578 patients",
+        "source": "FINDINGS: We analysed data from 13 LTCFs and 578 patients (median age 87.0 years, IQR 83.0-92.0, 439 (76.0%) female)."
+      },
+      {
+        "item": "割合",
+        "value": "76.0%",
+        "source": "FINDINGS: We analysed data from 13 LTCFs and 578 patients (median age 87.0 years, IQR 83.0-92.0, 439 (76.0%) female)."
+      },
+      {
+        "item": "割合",
+        "value": "50.0%",
+        "source": "Colonisation by MDROs was detected in 289 residents (50.0%), mainly by ESBL-producers (275, 95.2%), followed by CRE (23, 8.0%)."
+      },
+      {
+        "item": "割合",
+        "value": "95.2%",
+        "source": "Colonisation by MDROs was detected in 289 residents (50.0%), mainly by ESBL-producers (275, 95.2%), followed by CRE (23, 8.0%)."
+      },
+      {
+        "item": "割合",
+        "value": "8.0%",
+        "source": "Colonisation by MDROs was detected in 289 residents (50.0%), mainly by ESBL-producers (275, 95.2%), followed by CRE (23, 8.0%)."
+      },
+      {
+        "item": "割合",
+        "value": "95%",
+        "source": "Urinary catheter use was the only independent risk factor (OR 4.40, 95% CI 1.58-12.29, p=0.005)."
+      },
+      {
+        "item": "P値",
+        "value": "p=0.005",
+        "source": "Urinary catheter use was the only independent risk factor (OR 4.40, 95% CI 1.58-12.29, p=0.005)."
+      },
+      {
+        "item": "95%信頼区間",
+        "value": "95% CI 1",
+        "source": "Urinary catheter use was the only independent risk factor (OR 4.40, 95% CI 1.58-12.29, p=0.005)."
+      },
+      {
+        "item": "オッズ比",
+        "value": "OR 4.40",
+        "source": "Urinary catheter use was the only independent risk factor (OR 4.40, 95% CI 1.58-12.29, p=0.005)."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43241912/",
+    "doi_url": "https://doi.org/10.1016/j.ijid.2026.109391",
+    "created_at": "2026-12-27T00:41:12.943448+00:00"
+  },
+  {
     "pmid": "43237560",
     "doi": "10.1093/molecular-omics/aaiag029",
     "category": "尿路結石・メタボローム",
