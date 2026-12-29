@@ -1,5 +1,35 @@
 [
   {
+    "pmid": "43248307",
+    "doi": "10.5527/wjn.127297",
+    "category": "尿路結石・細菌叢",
+    "title_en": "Roselle-chia seed oil nutraceutical mitigates ethylene glycol-induced nephrolithiasis: Associations with renin gene expression and gut microbiota.",
+    "title_ja": "",
+    "authors": "Mohamed Doha Abdou, Mabrok Hoda Bakr, Al-Siedy Enas Sabry Kotb, Mohammed Shaimaa ElSayed, Ramadan Asmaa Abdelmohsen",
+    "journal": "World journal of nephrology",
+    "publication_date": "2026-12-25",
+    "entry_date": "2026-12-28",
+    "study_design": "動物実験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "尿路結石・細菌叢に関連し、特に「microbiota」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [
+      "microbiota"
+    ],
+    "abstract_en": "BACKGROUND: Kidney stone disease is a common urological disorder associated with calcium oxalate (CaOx) crystalluria, oxidative stress, inflammation, and renal dysfunction.\nAIM: To investigate the effects of a roselle-chia seed oil nutraceutical (RCSN) on ethylene glycol (EG)-induced renal injury and examined its associations with gut microbiota composition and renal renin gene expression.\nMETHODS: RCSN was formulated from freeze-dried roselle aqueous extract, chia seed oil, and fructooligosaccharides. Male rats were assigned to five groups: (1) Normal control; (2) EG control; (3) RCSN (200 mg/kg); (4) RCSN (400 mg/kg); and (5) Lasix (20 mg/kg). Phytochemical composition, 24-hour urine volume, renal function, urinary and plasma biochemical parameters, oxidative stress, inflammatory biomarkers, renal renin gene expression, and gut microbiota composition were evaluated. Gut microbiota was characterized by 16S rRNA gene sequencing.\nRESULTS: RCSN was rich in anthocyanins, phenolic compounds, omega-3 fatty acids, and α-tocopherol. EG exposure impaired renal function, reduced 24-hour urine volume, disrupted electrolyte and mineral homeostasis, increased oxidative stress and interleukin-6, upregulated renal renin expression, and altered gut microbial composition. RCSN treatment significantly improved renal function and urinary parameters, increased urine volume, improved electrolyte and mineral disturbances, reduced oxidative stress and interleukin-6, and downregulated renal renin expression. Urinary microscopy showed an apparent reduction in CaOx crystalluria following RCSN treatment. The high dose showed more pronounced improvements for several measured parameters, while the observed gut microbiota changes were considered exploratory.\nCONCLUSION: RCSN treatment was associated with improvements in renal function, urinary parameters, oxidative stress, inflammation, and renal renin gene expression in EG-exposed rats, together with changes in gut microbial composition. These findings suggest that RCSN may exert antioxidant, anti-inflammatory, renin-related, and microbiota-associated effects; however, the present study does not establish causal mechanisms or a reduction in intrarenal CaOx deposition. RCSN warrants further investigation as a potential nutraceutical approach for EG-associated renal injury and urinary CaOx crystalluria.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43248307/",
+    "doi_url": "https://doi.org/10.5527/wjn.127297",
+    "created_at": "2026-12-29T03:41:04.674298+00:00"
+  },
+  {
     "pmid": "43241912",
     "doi": "10.1016/j.ijid.2026.109391",
     "category": "カテーテル新技術",
