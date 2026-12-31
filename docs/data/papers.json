@@ -1,5 +1,150 @@
 [
   {
+    "pmid": "43255491",
+    "doi": "10.1177/19418744261521463",
+    "category": "尿道カテーテル閉塞",
+    "title_en": "Posterior Reversible Encephalopathy Syndrome Secondary to Severe Bladder Outlet Obstruction From Benign Prostatic Hypertrophy: A Case Report.",
+    "title_ja": "",
+    "authors": "Azzedin Muhammad, Joza Stephen, Nathoo Nabeela",
+    "journal": "The Neurohospitalist",
+    "publication_date": "2026-12-28",
+    "entry_date": "2026-12-30",
+    "study_design": "動物実験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "尿道カテーテル閉塞に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "Posterior reversible encephalopathy syndrome (PRES) is a clinical-radiologic syndrome associated with hypertension, preeclampsia, renal failure, cytotoxic agents and autoimmune conditions. Post-renal causes are rarely recognized. We present a case of a 63-year-old man with benign prostatic hypertrophy who presented with vomiting, headache, gait instability, visuospatial impairment, and new-onset hypertension. Blood pressure was 172/93 mmHg, and cognitive testing demonstrated prominent visuospatial impairment with a Montreal Cognitive Assessment score of 17/30. Ultrasound demonstrated severe bladder outlet obstruction with moderate-to-severe bilateral hydronephrosis. Brain MRI revealed symmetric parieto-occipital white matter hyperintensities consistent with PRES, with additional subcortical microhaemorrhages. Treatment included bladder decompression with Foley catheterization and antihypertensive therapy, resulting in rapid clinical improvement. At three-month follow-up, the patient had returned to functional baseline and repeat MRI demonstrated near-complete resolution of vasogenic oedema. Obstructive uropathy may contribute to secondary hypertension through activation of the renin-angiotensin-aldosterone system (RAAS). Additionally, angiotensin II may promote oxidative stress, endothelial dysfunction, and increased blood-brain barrier permeability, potentially increasing susceptibility to PRES. This case highlights obstructive uropathy as a rare, reversible cause of secondary hypertension and PRES, even in the absence of severe hypertension or overt renal failure.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43255491/",
+    "doi_url": "https://doi.org/10.1177/19418744261521463",
+    "created_at": "2026-12-31T01:41:56.409564+00:00"
+  },
+  {
+    "pmid": "43257735",
+    "doi": "10.1002/cbdv.72060",
+    "category": "尿路結石・メタボローム",
+    "title_en": "Phytochemical Analysis and In Vitro Pharmacological Evaluation of Agricultural Weed Phalaris minor Retz.",
+    "title_ja": "",
+    "authors": "Chaudhary Nishtha, Kumar Devendra, Gupta Rajinder K",
+    "journal": "Chemistry & biodiversity",
+    "publication_date": "2027-01-01",
+    "entry_date": "2026-12-30",
+    "study_design": "動物実験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "尿路結石・メタボロームに関連し、特に「struvite」の観点から確認価値があります。",
+    "relevance_score": 4,
+    "keywords": [
+      "struvite"
+    ],
+    "abstract_en": "This study investigates the phytochemical and pharmacological potential of Phalaris minor Retz. using comprehensive metabolite profiling and biological assays. The analyses unveiled the presence of numerous bioactive constituents, including phenolic acids, hydrocarbons, terpenoids, fatty acids, sterols and other secondary metabolites. The biological potential of the P. minor ethanolic extract was investigated through a series of biological assays. The extract demonstrated moderate antioxidant potential (73.91 ± 0.33%) and antimicrobial activity. It also exhibited moderate antidiabetic effect, inhibiting α-amylase (70.53 ± 0.61%) and α-glucosidase (74.75 ± 1.77 %). MTT assay revealed low cytotoxic effect of ethanolic extract against MCF-7 cell line with IC50 of 149.25 µg/mL. The extract showed anti-arthritic and anti-inflammatory potential with maximum inhibition of 75.86 ± 0.38% and 71.69 ± 1.47% respectively. The extract also showed inhibition of struvite crystal growth by reducing the weight of crystals from 2.38 ± 0.081 g to 0.43 ± 0.075 g. Furthermore, the extract was also tested for antiobesity (71.92 ± 0.85%), anti-Alzheimer (71.69 ± 1.41%), antihypertensive (65.71 ± 1.84%), anticholesterol (65.51 ± 1.75%), antiageing (71.81 ± 1.07%) and anti-hemolytic (69.49 ± 1.42%) activities. Overall, the P. minor ethanolic extract showcased various biological activities, underscoring its potential as a valuable source.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "割合",
+        "value": "0.33%",
+        "source": "The extract demonstrated moderate antioxidant potential (73.91 ± 0.33%) and antimicrobial activity."
+      },
+      {
+        "item": "割合",
+        "value": "0.61%",
+        "source": "It also exhibited moderate antidiabetic effect, inhibiting α-amylase (70.53 ± 0.61%) and α-glucosidase (74.75 ± 1.77 %)."
+      },
+      {
+        "item": "割合",
+        "value": "1.77 %",
+        "source": "It also exhibited moderate antidiabetic effect, inhibiting α-amylase (70.53 ± 0.61%) and α-glucosidase (74.75 ± 1.77 %)."
+      },
+      {
+        "item": "割合",
+        "value": "0.38%",
+        "source": "The extract showed anti-arthritic and anti-inflammatory potential with maximum inhibition of 75.86 ± 0.38% and 71.69 ± 1.47% respectively."
+      },
+      {
+        "item": "割合",
+        "value": "1.47%",
+        "source": "The extract showed anti-arthritic and anti-inflammatory potential with maximum inhibition of 75.86 ± 0.38% and 71.69 ± 1.47% respectively."
+      },
+      {
+        "item": "割合",
+        "value": "0.85%",
+        "source": "Furthermore, the extract was also tested for antiobesity (71.92 ± 0.85%), anti-Alzheimer (71.69 ± 1.41%), antihypertensive (65.71 ± 1.84%), anticholesterol (65.51 ± 1.75%), antiageing (71.81 ± 1.07%) and anti-hemolytic (69.49 ± 1.42%) activities."
+      },
+      {
+        "item": "割合",
+        "value": "1.41%",
+        "source": "Furthermore, the extract was also tested for antiobesity (71.92 ± 0.85%), anti-Alzheimer (71.69 ± 1.41%), antihypertensive (65.71 ± 1.84%), anticholesterol (65.51 ± 1.75%), antiageing (71.81 ± 1.07%) and anti-hemolytic (69.49 ± 1.42%) activities."
+      },
+      {
+        "item": "割合",
+        "value": "1.84%",
+        "source": "Furthermore, the extract was also tested for antiobesity (71.92 ± 0.85%), anti-Alzheimer (71.69 ± 1.41%), antihypertensive (65.71 ± 1.84%), anticholesterol (65.51 ± 1.75%), antiageing (71.81 ± 1.07%) and anti-hemolytic (69.49 ± 1.42%) activities."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43257735/",
+    "doi_url": "https://doi.org/10.1002/cbdv.72060",
+    "created_at": "2026-12-31T01:41:59.937683+00:00"
+  },
+  {
+    "pmid": "43255424",
+    "doi": "10.3389/fcimb.2026.2054493",
+    "category": "カテーテル新技術",
+    "title_en": "Genomic analysis of Corynebacterium nuruki strain BL37802 isolated from human bronchoalveolar lavage fluid.",
+    "title_ja": "",
+    "authors": "Zhang Yingmiao, Shi Lifeng, Zheng Fangxiong, Lu Zhongxin",
+    "journal": "Frontiers in cellular and infection microbiology",
+    "publication_date": "2026-01-01",
+    "entry_date": "2026-12-30",
+    "study_design": "動物実験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「urease」の観点から確認価値があります。",
+    "relevance_score": 3,
+    "keywords": [
+      "urease"
+    ],
+    "abstract_en": "BACKGROUND: Corynebacterium nuruki is a Gram-positive, catalase-positive coryneform bacterium originally isolated in 2011 from a traditional Korean alcohol fermentation starter. For more than a decade, this species was considered an exclusively environmental and commensal organism. However, a recent report described the first human infection with catheter-related bacteremia in an immunocompromised patient in 2025. Herein, we describe, to our knowledge, the first isolation of C. nuruki from human respiratory tract, recovered as the predominant organism from a patient with community-acquired pneumonia.\nMETHODS: The isolate, designated BL37802, was recovered from bronchoalveolar lavage fluid (BALF) obtained bronchoscopically from an area with purulent secretions. It was identified by 16S rRNA gene sequencing and whole-genome sequencing, and characterized phenotypically by antimicrobial susceptibility testing, virulence factor profiling (VFDB), and antibiotic resistance gene (CARD) profiling. A comparative genomic analysis was also conducted against the type strain S6-4T and the clinical isolate HUPM2.\nRESULTS: The strain BL37802 clustered with C. nuruki S6-4T with 100% bootstrap support and 99.93% 16S rRNA identity, and showed an ANI of 98.14% against the type strain, definitively identifying it as C. nuruki. The isolate carried iron-acquisition, urease, and type VII secretion system determinants but lacked diphtheria toxin (tox) and phospholipase D (pld) genes. It is resistant to erythromycin and tetracycline, and its genome carries tet42 and macrolide efflux determinants that are candidate correlates of these phenotypes rather than their demonstrated cause. It remains susceptible to meropenem, cefotaxime, cefepime, linezolid, vancomycin, and trimethoprim-sulfamethoxazole. A whole-genome comparison of C. nuruki genomes with related type strains showed that the two clinical isolates BL37802 and HUPM2 occupy distinct positions within a sharply delineated C. nuruki species cluster, representing independent acquisitions, and that HUPM2 lies close to the species boundary.\nCONCLUSIONS: To our knowledge, this is the first report of C. nuruki isolated from the human respiratory tract and its association with pneumonia.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "割合",
+        "value": "100%",
+        "source": "nuruki S6-4T with 100% bootstrap support and 99.93% 16S rRNA identity, and showed an ANI of 98.14% against the type strain, definitively identifying it as C."
+      },
+      {
+        "item": "割合",
+        "value": "99.93%",
+        "source": "nuruki S6-4T with 100% bootstrap support and 99.93% 16S rRNA identity, and showed an ANI of 98.14% against the type strain, definitively identifying it as C."
+      },
+      {
+        "item": "割合",
+        "value": "98.14%",
+        "source": "nuruki S6-4T with 100% bootstrap support and 99.93% 16S rRNA identity, and showed an ANI of 98.14% against the type strain, definitively identifying it as C."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43255424/",
+    "doi_url": "https://doi.org/10.3389/fcimb.2026.2054493",
+    "created_at": "2026-12-31T01:42:03.309747+00:00"
+  },
+  {
     "pmid": "43252869",
     "doi": "10.1097/JXX.0000000000001433",
     "category": "カテーテル新技術",
