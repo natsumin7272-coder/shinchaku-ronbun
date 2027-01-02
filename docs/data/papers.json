@@ -1,5 +1,84 @@
 [
   {
+    "pmid": "43264895",
+    "doi": "10.1016/j.ijregi.2026.101053",
+    "category": "カテーテル新技術",
+    "title_en": "Outpatient parenteral antimicrobial therapy in a Mexican tertiary hospital: safety, effectiveness, and costs.",
+    "title_ja": "",
+    "authors": "Nuzzolo-Shihadeh Laura, Mata-Cruz Luis, Hernández-Guedea Marco Antonio, Bocanegra-Ibarias Paola, Camacho-Ortiz Adrián",
+    "journal": "IJID regions",
+    "publication_date": "2027-03-01",
+    "entry_date": "2027-01-01",
+    "study_design": "コホート研究",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "OBJECTIVES: To evaluate the safety and clinical effectiveness of a structured outpatient parenteral antimicrobial therapy (OPAT) program and, secondarily, to assess patient satisfaction and compare costs with conventional inpatient management.\nMETHODS: An ambispective descriptive cohort study included adults treated at the OPAT Clinic of the University Hospital in Monterrey, Mexico, from August 2021 to May 2025. Clinical characteristics, adverse events, readmissions, satisfaction, and costs were analyzed.\nRESULTS: A total of 103 patients were included in the OPAT cohort and 31 patients in the comparator group. The mean age was 50.39 ± 18.91 years; 57.30% were male and 60.19% had comorbidities. The most common infections were urinary tract (41.74%) and osteoarticular (31.06%). The clinical resolution rate was 99.03%, with a 0.97% 30-day readmission rate. The mean OPAT duration was 12.87 ± 12.52 days, saving 1753 bed-days. Drug-related adverse events occurred in 10.67%, and catheter complications occurred in 13.59%. Among the 25 survey respondents, 96% would choose OPAT again. The median daily cost was US$58.79 for OPAT vs $528.56 for hospitalization (88.88% daily cost reduction). Accounting for the prior inpatient stay (mean 19.58 days), the net episode-level cost reduction was 35.20%.\nCONCLUSION: OPAT was safe, effective, and well received by survey respondents, with substantial savings in cost and hospitalization compared with conventional in-hospital treatment in this setting.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "対象数",
+        "value": "103 patients",
+        "source": "RESULTS: A total of 103 patients were included in the OPAT cohort and 31 patients in the comparator group."
+      },
+      {
+        "item": "対象数",
+        "value": "31 patients",
+        "source": "RESULTS: A total of 103 patients were included in the OPAT cohort and 31 patients in the comparator group."
+      },
+      {
+        "item": "割合",
+        "value": "57.30%",
+        "source": "The mean age was 50.39 ± 18.91 years; 57.30% were male and 60.19% had comorbidities."
+      },
+      {
+        "item": "割合",
+        "value": "60.19%",
+        "source": "The mean age was 50.39 ± 18.91 years; 57.30% were male and 60.19% had comorbidities."
+      },
+      {
+        "item": "割合",
+        "value": "41.74%",
+        "source": "The most common infections were urinary tract (41.74%) and osteoarticular (31.06%)."
+      },
+      {
+        "item": "割合",
+        "value": "31.06%",
+        "source": "The most common infections were urinary tract (41.74%) and osteoarticular (31.06%)."
+      },
+      {
+        "item": "割合",
+        "value": "99.03%",
+        "source": "The clinical resolution rate was 99.03%, with a 0.97% 30-day readmission rate."
+      },
+      {
+        "item": "割合",
+        "value": "0.97%",
+        "source": "The clinical resolution rate was 99.03%, with a 0.97% 30-day readmission rate."
+      },
+      {
+        "item": "割合",
+        "value": "10.67%",
+        "source": "Drug-related adverse events occurred in 10.67%, and catheter complications occurred in 13.59%."
+      },
+      {
+        "item": "割合",
+        "value": "13.59%",
+        "source": "Drug-related adverse events occurred in 10.67%, and catheter complications occurred in 13.59%."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43264895/",
+    "doi_url": "https://doi.org/10.1016/j.ijregi.2026.101053",
+    "created_at": "2027-01-02T01:58:13.193519+00:00"
+  },
+  {
     "pmid": "43261982",
     "doi": "10.3791/73923",
     "category": "カテーテル新技術",
@@ -72,6 +151,129 @@
     "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43261982/",
     "doi_url": "https://doi.org/10.3791/73923",
     "created_at": "2027-01-01T01:53:42.796130+00:00"
+  },
+  {
+    "pmid": "43262785",
+    "doi": "10.1016/j.clinsp.2026.101271",
+    "category": "尿道カテーテル閉塞",
+    "title_en": "Development and temporal external validation of an interpretable random forest model for predicting 48-hour progression to sepsis in elderly emergency department patients with urinary tract infection.",
+    "title_ja": "",
+    "authors": "Chen Shuo, Jiang BaoHu, Xu Chen, Zheng Peng, Zhou Ji",
+    "journal": "Clinics (Sao Paulo, Brazil)",
+    "publication_date": "2026-12-31",
+    "entry_date": "2026-12-31",
+    "study_design": "コホート研究",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "尿道カテーテル閉塞に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "BACKGROUND: Elderly patients with Urinary Tract Infection (UTI) often lack typical symptoms and overt organ dysfunction at initial Emergency Department (ED) presentation, yet may progress to urosepsis or even septic shock. Existing sepsis screening tools mainly identify established organ failure and cannot detect ED patients who do not yet meet Sepsis-3 criteria but remain at risk of subsequent deterioration.\nOBJECTIVE: This study aimed to develop and temporally validate an interpretable machine learning model using routine data available at a prespecified early-ED prediction landmark, to predict incident sepsis (primary outcome) within 48 h, and incident septic shock (secondary outcome), in elderly patients with UTI, and to translate the locked model into a research-prototype web application.\nMETHODS: This was a single-center observational prediction-model study reported in accordance with the TRIPOD+AI statement. The prediction landmark was set at 2 hs after ED arrival; patients already meeting Sepsis-3 or septic-shock criteria at or before the landmark were excluded. A total of 1056 elderly patients with UTI were included: 709 admitted from January 2016 to December 2023 were split at the patient level into a development cohort (n = 496) and an internal validation cohort (n = 213), and 347 consecutive patients admitted from January 2024 to January 2026 formed a temporal validation cohort from the same center. All predictors were measured before the landmark and before targeted treatment. Eighteen candidates were reduced using LASSO and Boruta, fitted exclusively within the development cohort. Seven algorithms were compared, and qSOFA, NEWS2 and SIRS were evaluated as benchmarks. Discrimination, calibration, decision-curve net benefit and SHapley Additive exPlanations (SHAP) were assessed; the model was locked before any temporal-cohort analysis.\nRESULTS: Overall, 298 of 1056 patients (28.2%) developed incident sepsis within 48-h; 64 (6.1%) developed septic shock. Eight predictors were selected: urinary tract stones with obstructive hydronephrosis, initial temperature > 39 °C, CRP, NLR, age, diabetes mellitus, indwelling urinary catheter, and degree of urine leukocytes. The random forest model performed best, with AUCs of 0.947 (95% CI 0.929-0.966), 0.926 (0.888-0.964) and 0.910 (0.888-0.932) in the development, internal and temporal cohorts, respectively, with good calibration. At the prespecified 0.366 threshold, temporal-cohort sensitivity was 99.1%, specificity 93.3%, PPV 86.9% and NPV 99.6%, exceeding qSOFA (AUC = 0.705), NEWS2 (0.776) and SIRS (0.663). SHAP identified obstructive hydronephrosis, high initial temperature, CRP and NLR as the strongest predictive associations.\nCONCLUSIONS: Using routine data available at an early-ED landmark, an interpretable random forest model identified elderly UTI patients at risk of subsequent sepsis more accurately than established bedside scores within this single-center temporal validation. Because no geographically distinct multicenter validation has been performed and the calculator remains a research prototype, its clinical benefit and health-economic value require prospective, multicenter implementation studies.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "対象数",
+        "value": "n = 496",
+        "source": "A total of 1056 elderly patients with UTI were included: 709 admitted from January 2016 to December 2023 were split at the patient level into a development cohort (n = 496) and an internal validation cohort (n = 213), and 347 consecutive patients admitted from January 2024 to January 2026 formed a temporal validation cohort from the same center."
+      },
+      {
+        "item": "対象数",
+        "value": "n = 213",
+        "source": "A total of 1056 elderly patients with UTI were included: 709 admitted from January 2016 to December 2023 were split at the patient level into a development cohort (n = 496) and an internal validation cohort (n = 213), and 347 consecutive patients admitted from January 2024 to January 2026 formed a temporal validation cohort from the same center."
+      },
+      {
+        "item": "対象数",
+        "value": "1056 patients",
+        "source": "RESULTS: Overall, 298 of 1056 patients (28.2%) developed incident sepsis within 48-h; 64 (6.1%) developed septic shock."
+      },
+      {
+        "item": "割合",
+        "value": "28.2%",
+        "source": "RESULTS: Overall, 298 of 1056 patients (28.2%) developed incident sepsis within 48-h; 64 (6.1%) developed septic shock."
+      },
+      {
+        "item": "割合",
+        "value": "6.1%",
+        "source": "RESULTS: Overall, 298 of 1056 patients (28.2%) developed incident sepsis within 48-h; 64 (6.1%) developed septic shock."
+      },
+      {
+        "item": "割合",
+        "value": "95%",
+        "source": "The random forest model performed best, with AUCs of 0.947 (95% CI 0.929-0.966), 0.926 (0.888-0.964) and 0.910 (0.888-0.932) in the development, internal and temporal cohorts, respectively, with good calibration."
+      },
+      {
+        "item": "割合",
+        "value": "99.1%",
+        "source": "At the prespecified 0.366 threshold, temporal-cohort sensitivity was 99.1%, specificity 93.3%, PPV 86.9% and NPV 99.6%, exceeding qSOFA (AUC = 0.705), NEWS2 (0.776) and SIRS (0.663)."
+      },
+      {
+        "item": "割合",
+        "value": "93.3%",
+        "source": "At the prespecified 0.366 threshold, temporal-cohort sensitivity was 99.1%, specificity 93.3%, PPV 86.9% and NPV 99.6%, exceeding qSOFA (AUC = 0.705), NEWS2 (0.776) and SIRS (0.663)."
+      },
+      {
+        "item": "割合",
+        "value": "86.9%",
+        "source": "At the prespecified 0.366 threshold, temporal-cohort sensitivity was 99.1%, specificity 93.3%, PPV 86.9% and NPV 99.6%, exceeding qSOFA (AUC = 0.705), NEWS2 (0.776) and SIRS (0.663)."
+      },
+      {
+        "item": "割合",
+        "value": "99.6%",
+        "source": "At the prespecified 0.366 threshold, temporal-cohort sensitivity was 99.1%, specificity 93.3%, PPV 86.9% and NPV 99.6%, exceeding qSOFA (AUC = 0.705), NEWS2 (0.776) and SIRS (0.663)."
+      },
+      {
+        "item": "95%信頼区間",
+        "value": "95% CI 0",
+        "source": "The random forest model performed best, with AUCs of 0.947 (95% CI 0.929-0.966), 0.926 (0.888-0.964) and 0.910 (0.888-0.932) in the development, internal and temporal cohorts, respectively, with good calibration."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43262785/",
+    "doi_url": "https://doi.org/10.1016/j.clinsp.2026.101271",
+    "created_at": "2027-01-02T01:58:10.056780+00:00"
+  },
+  {
+    "pmid": "43262874",
+    "doi": "10.1016/j.archoralbio.2026.106844",
+    "category": "カテーテル新技術",
+    "title_en": "Antifungal peptides against Candida spp. in vivo: A scoping review.",
+    "title_ja": "",
+    "authors": "Calili Luana, Dias Luana Mendonca, Cilli Eduardo M, Pavarina Ana Claudia",
+    "journal": "Archives of oral biology",
+    "publication_date": "2026-12-24",
+    "entry_date": "2026-12-31",
+    "study_design": "動物実験",
+    "purpose": "",
+    "methods": "",
+    "results": "",
+    "conclusion": "",
+    "limitations": "無料版ではAbstractに明記された内容のみ確認できます。本文にのみ記載された限界は反映されません。",
+    "research_relevance": "カテーテル新技術に関連し、特に「関連テーマ」の観点から確認価値があります。",
+    "relevance_score": 2,
+    "keywords": [],
+    "abstract_en": "OBJECTIVE: This scoping review explores the use of antimicrobial peptides (AMPs) against Candida spp. in vivo, with the aim of mapping the available evidence and identifying knowledge gaps.\nDESIGN: A systematic search was performed in PubMed and Scopus following the Joanna Briggs Institute (JBI) methodological guidance for scoping reviews and reported according to the PRISMA Extension for Scoping Reviews (PRISMA-ScR). AMPs were defined as peptides investigated for their potential activity against microorganisms. Data were extracted in two blocks: peptide-related (sequence origin, structural modification, concentration, vehicle, route of administration and treatment regimen) and infection-related characteristics (Candida species, route of infection, fungal growth organization, animal model, outcome measures).\nRESULTS: Sixty-six studies were included, most of which investigated Candida albicans infections. The investigated AMPs included synthetic analogues derived from naturally occurring AMPs, particularly chromogranin A (CGA)-derived peptides, histatin-derived peptides, and lactoferrin-derived peptides, as well as octominin and killer peptide (KP). Reported mechanisms included membrane permeabilization, inhibition of filamentation, oxidative stress and mitochondrial dysfunction, and interaction with cell-wall β-glucans. Only 15.2% (n = 10) of the included studies evaluated non-albicans species. Systemic, cutaneous, and vulvovaginal candidiasis were the predominant infection models, whereas catheter-associated biofilm infections, pulmonary candidiasis, and oropharyngeal candidiasis were considerably less investigated. Increasing attention has been given to combining AMPs with conventional antifungal agents to achieve synergistic effects.\nCONCLUSIONS: The mapped evidence identifies candidate peptides that merit further standardized preclinical testing. Protocols varied widely in dose, treatment regimen and follow-up; few studies addressed established biofilms, and non-albicans species remain under-represented.",
+    "abstract_ja": "",
+    "detail_methods": "",
+    "detail_results": "",
+    "result_table": [
+      {
+        "item": "対象数",
+        "value": "n = 10",
+        "source": "Only 15.2% (n = 10) of the included studies evaluated non-albicans species."
+      },
+      {
+        "item": "割合",
+        "value": "15.2%",
+        "source": "Only 15.2% (n = 10) of the included studies evaluated non-albicans species."
+      }
+    ],
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43262874/",
+    "doi_url": "https://doi.org/10.1016/j.archoralbio.2026.106844",
+    "created_at": "2027-01-02T01:58:16.493543+00:00"
   },
   {
     "pmid": "43255491",
